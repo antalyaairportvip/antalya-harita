@@ -1,0 +1,28 @@
+{
+ "surum": 3,
+ "nokta_alan": 20,
+ "tarih": "2026-12-09",
+ "kaynak": "antalya-bbbike-2026-12-08.osm.pbf",
+ "kayit": 31039,
+ "capa": 998,
+ "havalimani": 28376,
+ "lisans": "© OpenStreetMap katkıda bulunanları, ODbL 1.0",
+ "dosyalar": {
+  "ara.tsv": {
+   "boyut": 3648141,
+   "sha256": "bfb80458d0d5133317cc9f74ebee308af66cc3e5bcd3a2d7787a2d36bd6ac8b1"
+  },
+  "ara.idx": {
+   "boyut": 124156,
+   "sha256": "87f003eca714b57d3ae929b4ebc67fe3299dcf01732921ab3592f5fcc64ebaec"
+  },
+  "nokta.bin": {
+   "boyut": 1241560,
+   "sha256": "ceee01487b6f1c30965f00ffc634a6a22a45182ab7ca9ae98aa7d31238fb8d81"
+  },
+  "matris.bin": {
+   "boyut": 7968032,
+   "sha256": "81b1dab176de633bf937978e3f8519465e8a56e1bffd32e86100735c7db19732"
+  }
+ }
+}
