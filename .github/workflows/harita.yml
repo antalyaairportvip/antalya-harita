@@ -1,0 +1,55 @@
+# Her ayın 1'inde Antalya harita verisini OpenStreetMap'ten yeniden hazırlar, "veri" dalına koyar
+# ve siteye haber verir (site yeni sürümü kendisi indirip doğrular). Elle çalıştırmak için: Actions → Aylık harita verisi → Run workflow.
+name: Aylık harita verisi
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: harita
+  cancel-in-progress: false
+jobs:
+  veri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Araçları kur
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q osmium-tool
+          pip install -q -r requirements.txt
+      - name: Türkiye verisini indir, Antalya'yı kes
+        run: |
+          set -e
+          TARIH=$(date -u +%Y-%m-%d)
+          curl -fsSL --retry 3 --retry-delay 30 -o turkey.osm.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
+          osmium extract -b 29.03,35.70,32.92,37.88 --strategy smart --overwrite -o "antalya-$TARIH.osm.pbf" turkey.osm.pbf
+          rm -f turkey.osm.pbf
+          echo "PBF=antalya-$TARIH.osm.pbf" >> "$GITHUB_ENV"
+      - name: Arama ve mesafe verisini hazırla
+        run: |
+          set -e
+          python3 betik/antalya_veri.py "$PBF" cikti/antalya-veri
+          python3 betik/ag_matris.py "$PBF" cikti/antalya-veri cikti/site-veri 1000
+      - name: Doğrula
+        run: python3 betik/dogrula.py cikti/site-veri
+      - name: veri dalına yükle
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          cd cikti/site-veri
+          git init -q -b veri
+          git config user.name "harita-bot"
+          git config user.email "harita-bot@users.noreply.github.com"
+          git add ara.tsv ara.idx nokta.bin matris.bin meta.json
+          git commit -qm "Harita verisi $(date -u +%Y-%m-%d)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" veri
+      - name: Siteye haber ver
+        run: curl -fsS --max-time 300 "https://antalyaairportvip.com/harita.php?islem=guncelle" || true
