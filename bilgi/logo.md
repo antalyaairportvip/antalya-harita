@@ -44,4 +44,9 @@ Dosya: `reklam/logo/logo-taslak-5.png` (betik `taslaklar-5.js`, yazılar `reklam
 | F2 | Cinzel 800 (Roma imparatorluk harfleri) |
 | F3 | Playfair Display SC 900 (klasik, kalın) |
 
-Durum: kullanıcının seçimi bekleniyor. Seçimden sonra: şeffaf PNG, siyah/beyaz zemin, profil resmi, SVG; `reklam/marka.json` logo alanı.
+Durum: kullanıcı F1'i seçti (bkz. 6. tur). Sonra: şeffaf PNG, siyah/beyaz zemin, profil resmi, SVG; `reklam/marka.json` logo alanı.
+
+## 6. tur (2026-12-11) — F1 SEÇİLDİ
+Kullanıcı: F1 (Cinzel Decorative) seçildi. TÜRSAB numarası silindi, kırmızı banda site adresi yazıldı (ANTALYAAIRPORTVIP.COM). Arka plan yok (şeffaf). Alt yazılar da altın renginde (her zeminde görünsün diye).
+Dosyalar: `reklam/logo/logo-F1-seffaf.png` (şeffaf), `logo-F1-seffaf.svg`, önizleme `logo-taslak-6.png`, betik `taslaklar-6.js`.
+Durum: kullanıcının onayı bekleniyor. Onaydan sonra: profil resmi dosyası, `reklam/marka.json` logo alanı, reklam şablonlarına ekleme.
