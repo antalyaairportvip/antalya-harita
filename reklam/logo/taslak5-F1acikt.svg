@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" data-k="F1" data-id="F1acikt">
+<defs><linearGradient id="gF1acikt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DFA6"></stop><stop offset=".5" stop-color="#D9B36C"></stop><stop offset="1" stop-color="#A9823F"></stop></linearGradient>
+<linearGradient id="rF1acikt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A32626"></stop><stop offset="1" stop-color="#6E1212"></stop></linearGradient></defs>
+<rect x="0" y="0" width="500" height="500" fill="#FFFFFF"></rect>
+<g class="tac" fill="url(#gF1acikt)" transform="translate(249.28880310058594 116.1199720110212) scale(0.9961299351283482)"><path d="M-50 18 L-56 -22 L-30 0 L-14 -32 L0 -6 L14 -32 L30 0 L56 -22 L50 18 Z"></path><rect x="-50" y="22" width="100" height="9" rx="3"></rect><circle cx="-56" cy="-26" r="6"></circle><circle cx="-14" cy="-36" r="6"></circle><circle cx="14" cy="-36" r="6"></circle><circle cx="56" cy="-26" r="6"></circle><circle cx="0" cy="-48" r="7"></circle></g>
+<text class="vip" x="250" y="250" text-anchor="middle" font-family="Cinzel Decorative" font-weight="900" font-size="140" fill="url(#gF1acikt)">VIP</text>
+<rect class="bant" x="98.35546875" y="250" width="303.2890625" height="40" fill="url(#rF1acikt)" stroke="url(#gF1acikt)" stroke-width="2"></rect>
+<text class="bantyazi" x="250" y="277" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="19" fill="url(#gF1acikt)" letter-spacing="4">TÜRSAB 13848</text>
+<text x="250" y="390" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="34" fill="#0A0A0B" letter-spacing="4">ANTALYA AIRPORT</text>
+<text x="250" y="428" text-anchor="middle" font-family="Montserrat" font-weight="500" font-size="16" fill="#A9823F" letter-spacing="9">VIP TRANSFER</text></svg>

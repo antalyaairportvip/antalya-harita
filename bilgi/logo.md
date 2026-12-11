@@ -33,3 +33,15 @@ Altın renkli "VIP", üstünde TAÇ, altında dekupe "TÜRSAB 13848". Canva'da 2
 | E2 | Karşılama tabelası (D) + üstte taç + tabelada TÜRSAB 13848 |
 Seçim: (bekleniyor — D1/D2/D3/E1/E2)
 Seçildikten sonra: ince ayar → yazılar çizgiye çevrilmiş son SVG + PNG (şeffaf, siyah zemin, profil yuvarlağı) → `reklam/marka.json` "logo" alanı.
+
+## 5. tur (2026-12-11) — E1 düzenlemesi
+Kullanıcı isteği: taç I harfinin noktası gibi ve biraz küçük; TÜRSAB bandı kırmızı, yazısı altın; VIP ile bant arasında boşluk yok; daha gösterişli/krallara layık yazı.
+Dosya: `reklam/logo/logo-taslak-5.png` (betik `taslaklar-5.js`, yazılar `reklam/fontlar/`).
+
+| Kod | Yazı tipi |
+|---|---|
+| F1 | Cinzel Decorative 900 (en süslü) |
+| F2 | Cinzel 800 (Roma imparatorluk harfleri) |
+| F3 | Playfair Display SC 900 (klasik, kalın) |
+
+Durum: kullanıcının seçimi bekleniyor. Seçimden sonra: şeffaf PNG, siyah/beyaz zemin, profil resmi, SVG; `reklam/marka.json` logo alanı.

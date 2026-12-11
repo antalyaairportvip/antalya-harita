@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500"><rect width="500" height="500" fill="#0A0A0B"/><defs><linearGradient id="D1k" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9C98A"/><stop offset=".55" stop-color="#D9B36C"/><stop offset="1" stop-color="#B8914A"/></linearGradient></defs><g transform="rotate(-7 250 175)">
-   <rect x="236" y="240" width="28" height="80" rx="8" fill="url(#D1k)"/>
-   <rect x="140" y="105" width="220" height="145" rx="20" fill="url(#D1k)"/>
-   <rect x="152" y="117" width="196" height="121" rx="12" fill="none" stroke="#0A0A0B" stroke-width="2.5" opacity=".55"/>
-   <text x="250" y="205" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="92" fill="#0A0A0B" letter-spacing="2">VIP</text>
-   <text x="250" y="228" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="14" fill="#0A0A0B" letter-spacing="7">WELCOME</text></g>
-   <path d="M96 150 Q150 70 262 58" fill="none" stroke="#F5F1E8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".9"/>
-   <g transform="translate(290 56) rotate(78) scale(1.35)" fill="#F5F1E8"><path d="M0 -20 C2 -20 3 -17 3 -14 L3 -5 L20 4 L20 8 L3 3 L3 12 L8 16 L8 19 L0 17 L-8 19 L-8 16 L-3 12 L-3 3 L-20 8 L-20 4 L-3 -5 L-3 -14 C-3 -17 -2 -20 0 -20 Z"/></g><text x="250" y="402" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="31" fill="#F5F1E8" letter-spacing="5">ANTALYA AIRPORT</text>
- <text x="250" y="440" text-anchor="middle" font-family="Montserrat" font-weight="500" font-size="17" fill="#D9B36C" letter-spacing="9">VIP TRANSFER</text></svg>
