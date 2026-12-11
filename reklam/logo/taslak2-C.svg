@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500"><rect x="0" y="0" width="500" height="500" fill="#0A0A0B"/><defs><clipPath id="cc"><circle cx="250" cy="205" r="118"/></clipPath></defs>
+    <circle cx="250" cy="205" r="118" fill="#111"/>
+    <g clip-path="url(#cc)"><circle cx="250" cy="232" r="72" fill="#D9B36C"/>
+    <rect x="120" y="232" width="260" height="120" fill="#0d2b33"/>
+    <path d="M130 248 Q170 236 210 248 T290 248 T370 248" fill="none" stroke="#3FB8AF" stroke-width="7"/>
+    <path d="M130 274 Q170 262 210 274 T290 274 T370 274" fill="none" stroke="#3FB8AF" stroke-width="6" opacity=".7"/>
+    <path d="M130 300 Q170 288 210 300 T290 300 T370 300" fill="none" stroke="#3FB8AF" stroke-width="5" opacity=".45"/></g>
+    <circle cx="250" cy="205" r="118" fill="none" stroke="#D9B36C" stroke-width="6"/><g transform="translate(238 192) rotate(-30) scale(2.1)" fill="#0A0A0B"><path d="M0 -20 C2 -20 3 -17 3 -14 L3 -5 L20 4 L20 8 L3 3 L3 12 L8 16 L8 19 L0 17 L-8 19 L-8 16 L-3 12 L-3 3 L-20 8 L-20 4 L-3 -5 L-3 -14 C-3 -17 -2 -20 0 -20 Z"/></g><text x="250" y="400" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="31" fill="#F5F1E8" letter-spacing="5">ANTALYA AIRPORT</text>
+ <text x="250" y="446" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="40" fill="#D9B36C" letter-spacing="14">VIP</text></svg>

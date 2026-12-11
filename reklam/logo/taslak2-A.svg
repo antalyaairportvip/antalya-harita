@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500"><rect x="0" y="0" width="500" height="500" fill="#0A0A0B"/><path d="M219 300 V151 A31 31 0 0 1 281 151 V300" fill="none" stroke="#D9B36C" stroke-width="14"/>
+    <path d="M145 300 V188 A23 23 0 0 1 191 188 V300" fill="none" stroke="#D9B36C" stroke-width="12"/>
+    <path d="M309 300 V188 A23 23 0 0 1 355 188 V300" fill="none" stroke="#D9B36C" stroke-width="12"/>
+    <rect x="128" y="300" width="244" height="12" fill="#D9B36C"/><g transform="translate(250 72) rotate(0) scale(1.4)" fill="#F5F1E8"><path d="M0 -20 C2 -20 3 -17 3 -14 L3 -5 L20 4 L20 8 L3 3 L3 12 L8 16 L8 19 L0 17 L-8 19 L-8 16 L-3 12 L-3 3 L-20 8 L-20 4 L-3 -5 L-3 -14 C-3 -17 -2 -20 0 -20 Z"/></g><text x="250" y="400" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="31" fill="#F5F1E8" letter-spacing="5">ANTALYA AIRPORT</text>
+ <text x="250" y="446" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="40" fill="#D9B36C" letter-spacing="14">VIP</text></svg>

@@ -31,7 +31,7 @@ Not: Drive'da 2019–2020'den kişisel fotoğraflar da var; bunlar reklamda KULL
 | `arac/vito-maybach-on-ve-kirmizi-ic-kolaj.jpg` | `1_5v60LmJMOFLBOc9SzvJwuXEOCm0Vfou` | IMG-20260626-WA0005.jpg | Kolaj (kare): siyah Vito Maybach ızgaralı stüdyo önden + 2 kırmızı ışıklı iç mekân |
 | `arac/vito-maybach-dag-nehir-kare.png` | `1ln7H2NAnvoNpeCVWhvXPfn7EGqzYxbv_` | 1782937991069.png | Kare (YZ düzenlemeli): siyah Vito, kapı açık kırmızı iç, dağ ve nehir manzarası — çok şık |
 | `arac/vito-maybach-dag-nehir-yatay.jpg` | `1D1p7XUn2dl5aoaN8uDJW7fe7CY8cAoIB` | IMG-20261202-WA0000.jpg | Aynı sahne yatay: siyah Vito, kapı açık, nehir |
-| `arac/sprinter-vip-bej-koltuk.jpg` | `1WcFSYmYK8tKf_FxG7xB3k8i61j_4zpzp` | 8f2f9195….jpg | Siyah Sprinter VIP, kapı açık bej deri koltuklar — internetten alınmış olabilir (plakada "VIP CLASS"), kendi aracınız mı SORULACAK |
+| `arac/KULLANMA-sprinter-internetten.jpg` | `1WcFSYmYK8tKf_FxG7xB3k8i61j_4zpzp` | 8f2f9195….jpg | Siyah Sprinter VIP, bej koltuklar — İNTERNETTEN alınmış (kullanıcı söyledi), firmanın aracı değil: KULLANMA |
 | `arac/vito-kapadokya-balonlar.jpg` | `1AYsXGFqQ_Z96Yry12lJI7mLYm8a6hnYq` | 20250428_061419.jpg | Gerçek foto (yatay): Vito, Kapadokya'da gün doğumu ve balonlar |
 | `arac/vito-otel-onu-aksam.jpg` | `1u5wxu2yIGg59ByIrAfXJnCitBdFeZqU-` | VideoCapture_20250518-153324.jpg | Videodan kare (yatay): siyah Vito 07 ABE 248, palmiyeli otel önü akşam |
 | `arac/vito-yan-otel-bahcesi.jpg` | `1Ox09uvYEvq_Y9JBqBmr7V-Ik_86hCuKs` | IMG_20250521-155228.jpg | Gerçek foto (yatay): siyah Vito yandan, çamlı otel bahçesi |
@@ -72,7 +72,7 @@ Not: Drive'da 2019–2020'den kişisel fotoğraflar da var; bunlar reklamda KULL
 | `hazir-ilan/bolge-kaleici-40eur.jpg` | `1CPXeSB22goXNHlYB1vAfoYweC3zWYmIp` | IMG-20260329-WA0000.jpg | Hazır ilan (YZ): Kaleiçi sokak ve Yivli Minare, €40 |
 | `hazir-ilan/bolge-side-55eur.jpg` | `1jvX49jcKl9bklxW1_YUxiD0hBMrUBEFO` | IMG-20260329-WA0001.jpg | Hazır ilan (YZ): Side Apollon tapınağı gün batımı, €55 |
 | `hazir-ilan/bolge-belek-50eur.jpg` | `18fMkeT9EhqRdzez3RvQ4I2FWer8DQDlq` | IMG-20260329-WA0002.jpg | Hazır ilan (YZ): Belek golf ve Land of Legends, €50 |
-| `hazir-ilan/havalimani-aile-vito-wifi.jpg` | `11_v2LnQaV1bvULjVufGtTVTmRN0Yy-3i` | IMG-20260329-WA0008.jpg | Hazır ilan (YZ, İngilizce): havalimanında siyah Vito, şoför ve aile; "Free WiFi, soft drinks & snacks, meet & greet, fixed price" — WiFi/ikram ONAYSIZ |
+| `hazir-ilan/havalimani-aile-vito-wifi.jpg` | `11_v2LnQaV1bvULjVufGtTVTmRN0Yy-3i` | IMG-20260329-WA0008.jpg | Hazır ilan (YZ, İngilizce): havalimanında siyah Vito, şoför ve aile; "Free WiFi, soft drinks & snacks, meet & greet, fixed price" — WiFi/ikram ONAYLI (2026-12-11) |
 | `hazir-ilan/bolge-evrenseki-50eur.jpg` | `1xmFRToQ1_Z-qPyaFUhNZ082TjrjpW_U6` | IMG-20260329-WA0010.jpg | Hazır ilan (YZ): Evrenseki plajı, gri Vito, €50 — Evrenseki sitede yok |
 | `hazir-ilan/kolaj-transfer-book-now-story.jpg` | `1yy2bdjUeYcQZ_FAIisxsuiJDnduTHaPj` | IMG-20260406-WA0000.jpg | Hazır Story ilanı (dikey): kırmızı iç mekân + "Welcome to Antalya" + otel önü Vito, "TRANSFER / BOOK NOW", doğru numara ve site |
 | `hazir-ilan/canva-airport-transfer-en-mavi.jpg` | `1tU6l8UW3ITU_RrjTDdORoX-jVrWcqQTk` | Screenshot_20260623_102945_Canva.jpg | Eski Canva ilanı (İngilizce, mavi): isimle karşılama, profesyonel şoför, araçta ödeme, doğru numara, TÜRSAB 13848 — ekran görüntüsü |
@@ -130,7 +130,7 @@ Not: Drive'da 2019–2020'den kişisel fotoğraflar da var; bunlar reklamda KULL
 
 | Ad (`reklam/medya/`) | Drive ID | Drive'daki adı | Ne gösteriyor / not |
 |---|---|---|---|
-| `logo/logo-ava-konum-pin-altin.jpg` | `1jfiNLVe_fVjN_PsRRhk1uXGsAj795R2A` | Screenshot_20261210_165346_Claude.jpg | LOGO taslağı: siyah konum iğnesi, altın çerçeve, "AVA" harfleri + uçak, altında ANTALYA AIRPORT VIP (Claude ekran görüntüsü) — seçilen logo mu SORULACAK |
+| `logo/logo-ava-konum-pin-altin.jpg` | `1jfiNLVe_fVjN_PsRRhk1uXGsAj795R2A` | Screenshot_20261210_165346_Claude.jpg | LOGO taslağı: siyah konum iğnesi, altın çerçeve, "AVA" harfleri + uçak, altında ANTALYA AIRPORT VIP (Claude ekran görüntüsü) — kullanıcının içine sinmedi, yeni logo yapılacak |
 
 ## Belgeler / rozetler — 1 dosya
 
@@ -150,8 +150,6 @@ Drive bağlantısı en fazla 10 MB indirebiliyor. Kullanıcıdan daha küçük (
 
 ## Dikkat edilecekler (kullanıcıya soruldu)
 - Hazır ilanlardaki fiyatlar kullanılmaz (fiyat kuralı). Fiyatlı bölge ilanları yerine `bolge/` klasöründeki yazısız fotoğrafları kullan.
-- `hazir-ilan/havalimani-aile-vito-wifi.jpg`: "ücretsiz WiFi, içecek ve atıştırmalık" yazıyor — bilgi/onaylar.md'de ONAYLI DEĞİL.
-- `arac/sprinter-vip-bej-koltuk.jpg`: internetten alınmış olabilir; firmanın kendi aracı mı belli değil.
 - Bölge fotoğrafları internetten; ikisinde başka sitenin filigranı var (olimpos, merkez). Bunlarda filigranlı köşeyi kırp ya da kullanma.
 - Firmanın gerçek aracı: siyah Mercedes Vito, plaka 07 ABE 248, Maybach tarzı ızgara, kırmızı ışıklı VIP iç mekân, TV ekranı.
 

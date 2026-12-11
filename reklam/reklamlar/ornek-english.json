@@ -2,8 +2,12 @@
   "ust_yazi": "AYT · PRIVATE TRANSFER",
   "baslik": "VIP Airport Transfer",
   "alt_baslik": "Your driver waits at the arrivals door with your name sign.",
-  "maddeler": ["Fixed price per vehicle", "Free waiting for delayed flights", "Pay the driver in the car"],
-  "fiyat": "Lara €40 · Belek €50 · Side €55",
-  "buton": "Book on WhatsApp",
+  "maddeler": [
+    "Fixed price per vehicle",
+    "Free waiting for delayed flights",
+    "Pay the driver in the car"
+  ],
+  "fiyat": "",
+  "buton": "Book at antalyaairportvip.com",
   "gorsel": ""
 }

@@ -12,12 +12,15 @@ Kaynaklar (kullanıcının önceki Claude çalışmaları, 2026-12-11'de okundu)
 - Telegram kullanıcı adı: @Antalyaairportvip (kullanıcı verdi 2026-12-11)
 - Diller: TR, EN, DE, RU [S]
 - Araçlar: Mercedes Vito (1–6 kişi), Mercedes Sprinter (7–11), midibüs (12–20, fiyat sorulur) [V]; deri koltuk, ambiyans ışığı, ekran [S]
-- Logo: taslaklar var [L], kesin seçilmiş logo dosyası yok.
+- Logo: "AVA konum iğnesi" taslağı geçici olarak kullanıldı ama kullanıcının içine sinmedi; YENİ LOGO birlikte tasarlanacak (bkz. bilgi/logo.md).
 
 ## Marka stili (tanıtım görseli [T])
 - Renkler: siyah #0A0A0B, altın #D9B36C, krem yazı #F5F1E8
 - Yazı tipleri: başlık Cormorant Garamond, metin Montserrat (ücretsiz Google Fonts, `reklam/fontlar/` içinde)
 - Site [S] farklı: lila zemin + altın (#d4af37), Barlow yazı tipi.
+
+## Bölge grupları (kullanıcı kararı 2026-12-11)
+- **Side reklamları**: Side, Çolaklı, Evrenseki, Ilıca, Kumköy — hepsi Manavgat'ın mahalleleri; ayrı reklam yapılmaz, Side reklamının altında birlikte yazılır (ör. "Side · Çolaklı · Evrenseki · Ilıca · Kumköy"). Fotoğraf: `bolge/side-*`, `bolge/evrenseki-*`, `bolge/kumkoy-*`, `bolge/manavgat-selale.jpg`.
 
 ## Fiyatlar (AYT ↔ bölge, tek yön, araç başı, € ) [S]
 Gidiş-dönüşte toplamdan %10 indirim.
