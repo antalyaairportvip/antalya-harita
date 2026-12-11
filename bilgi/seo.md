@@ -1,98 +1,82 @@
 # SEO (Google'da üst sıralara çıkma)
-İlk analiz: 2026-12-11. Ajanlar: `.claude/agents/seo-*.md`, akış: `.claude/skills/seo-analiz/SKILL.md`.
-Not: Rakip sitelerin sayfaları bu ortamdan açılamadı (ağ izni kapalı, kullanıcı kararı). Rakip bilgileri Google arama sonuçlarının başlık ve özetlerinden alındı.
+Son tam denetim: 2026-12-11, CANLI site antalyaairportvip.com (54 sayfa) + 12 rakip sayfa açılarak.
+Ajanlar: `.claude/agents/seo-*.md` · Akış: `.claude/skills/seo-analiz/SKILL.md` · Sitedeki düzeltme talimatı: `bilgi/seo-site-duzeltme.md`
+Ağ: "antalya-harita" ortamında siteye ve rakiplere erişim var (kullanıcı izni 2026-12-11).
 
-## Rakipler (Google ilk sayfa, 2026-12-11)
-Doğrudan operatörler:
-- ulasimtransfer.com (Duru VIP Transfer) — "Antalya Airport VIP Transfer", TÜRSAB, sabit fiyat, 7/24; HER BÖLGE ve HER OTEL için ayrı sayfa (ör. "... hotel transfer to Alanya"), filo sayfası (3 sınıf), haber/blog yazıları ("chauffeur-driven Mercedes Vito from Antalya Airport").
-- kingsworldtransfer.com — "antalya vip transfer", TR başlıklı blog ("antalya havalimanı vip transfer"), TÜRSAB, diğer Türkiye havalimanları; V-Class, Vito, Sprinter, Maybach.
-- rentotransfer.com — blog: "Antalya VIP Transfers – Luxury Vito, Private Chauffeurs & Airport Pickup"; fiyat tablosu (Vito / VIP Vito).
-- transfer4antalya — sabit fiyat, isimle karşılama, ücretsiz iptal.
-- Sixt (sixt.com/ride/antalya) — büyük marka, limuzin.
-Pazar yerleri (ilk sayfayı dolduruyor, kelime fikri verir): headout (TR/DE/RU/NL/RO/JA dil sürümleri!), aaa.com tripcanvas, pelago, welcomepickups, suntransfers (DE), holidayextras (DE), transfeero (DE), mytransfers (DE), sputnik8 / tripster / putevka (RU).
+## Sitenin durumu (özet)
+Site bir YÖNETİM PANELİ + DERLEME (build) sistemiyle üretiliyor (hosting: LiteSpeed, PHP: yonetim.php, harita.php, rezervasyon.php…).
+Sayfalar elle düzeltilirse bir sonraki derlemede ESKİYE DÖNER → düzeltmeler sitenin kaynak kodunda (derleyicide) yapılmalı.
+Kaynak kod bu depoda değil; siteyi kuran Claude çalışmasında / hosting'de. Talimat dosyası: `bilgi/seo-site-duzeltme.md`.
 
-Bölge aramaları (Belek/Side TR-EN-DE-RU, 2026-12-11):
-- Bölge aramalarında da ilk sayfa pazar yerleri: daytrip.com, kiwitaxi.com, civitatis, booking.com/attractions, suntransfers ("Antalya airport to Belek"), pelago, holidayextras ("side-airport-transfers").
-- transfeero başlık kalıbı: "Antalya Airport to Side Transfer | 64 km" → başlıkta km yazmak tıklanma getiriyor; bizde km/dk tablosu zaten var.
-- suntransfers bölge altı sayfaları: "Flughafen Antalya nach Kumköy (Side)" → Side reklam grubumuz (Çolaklı, Evrenseki, Ilıca, Kumköy) için ayrı alt sayfa fikri.
-- ulasimtransfer.com otel bazlı sayfalar ("Side Sungate hotel transfer", "Club Grand Hotel Side transfer") → otel adıyla aramalarda çıkıyor. Bizde otel listesi (OTELLER) var; popüler otellere kısa sayfa yapılabilir.
-- antalyatransfer.taxi blogu: "Antalya airport Side transfer + Apollon tapınağı, Manavgat şelalesi" → bölge + gezilecek yer içerikleri.
-- RU: vc.ru'da "Трансфер из аэропорта Анталии: ТОП-10 сервисов" listeleri var → bu tür listelere ücretsiz eklenmeyi istemek (geri link) değerli. Rusça yorumlarda en çok şikâyet: geç gelme, tabelasız karşılama → bizim "isimle karşılama, rötarda bekleme" vaadimizi öne çıkarmalıyız.
+Zaten İYİ olanlar ✔
+- Başlık "Antalya Havalimanı Transfer – VIP Otel Transfer | Antalya Airport VIP", iyi meta açıklama, canonical, Open Graph, robots.txt, sitemap.xml (54 adres)
+- 49 bölge sayfası (antalya-havalimani-<bölge>-transfer.html): her birinde H1, km/süre, fiyat, otel listesi, görülecek yerler, SSS
+- Schema: TravelAgency, Service+Offer (TRY), FAQPage, BreadcrumbList, ItemList, ContactPage
+- Resimler WebP + srcset + tembel yükleme; Vito, Sprinter, midibüs kartları; TÜRSAB doğrulama görseli
+- Hakkımızda, İletişim, İptal-İade, Gizlilik/KVKK sayfaları
 
-Rakiplerin ortak noktaları (bizde eksik olanlar kalın):
-- **Her bölge için ayrı sayfa** (Antalya Airport to Belek / Side / Kemer / Alanya…)
-- **Her dil için ayrı adres** (/de/, /ru/ …)
-- İsimle karşılama, uçuş takibi, rötarda ücretsiz bekleme, ücretsiz iptal (bizde onaylı ama sitede yazmıyor)
-- **SSS (sık sorulan sorular)**, **blog yazıları**, **müşteri yorumları / puan**
-- Mercedes Vito / V-Class / Sprinter kelimeleri
+## Bulunan HATA ve EKSİKLER (önem sırasıyla)
+| # | Sorun | Önem | Kanıt |
+|---|---|---|---|
+| 1 | EN/DE/RU sadece JavaScript ile değişiyor (data.js içindeki T sözlüğü). Ayrı adres yok, hreflang yok → Google siteyi SADECE Türkçe biliyor. Yabancı turist aramalarında (antalya airport transfer, Flughafen Antalya Transfer, трансфер аэропорт Анталья) hiç çıkamazsınız. | ÇOK YÜKSEK | Tüm sayfalarda hreflang=0; rakiplerin hepsinde de/en/ru/tr + x-default var |
+| 2 | Bölge sayfalarındaki "sayfa yolu" (BreadcrumbList) 3. adım ANA SAYFAYI gösteriyor (ör. "Belek" → https://antalyaairportvip.com/). 1. adım /index.html (canonical "/" ile çelişiyor). Google bu veriyi hatalı sayar. | YÜKSEK | 49 bölge sayfasının hepsi |
+| 3 | Hosting'in bot koruması (LiteSpeed "One moment, please…") hızlı arka arkaya isteklerde sayfa yerine bekleme ekranı veriyor. Googlebot'a da verirse sayfalar dizinden düşer. | YÜKSEK (kontrol gerekli) | Denetimde 8 sayfa ilk istekte bu ekranı döndü |
+| 4 | Bölge sayfaları birbirine %75–78 benzer (form, ek seçenekler, şablon metin). Google "ince/kopya içerik" sayabilir. Her bölgeye özgü metin az. | ORTA-YÜKSEK | Belek–Kemer %75, Belek–Serik %78 aynı |
+| 5 | Müşteri yorumu / puan yok (sitede ve schema'da). Rakiplerde "Customer Reviews", "Was Reisende sagen", "Отзывы" bölümleri var. | ORTA | — |
+| 6 | TravelAgency schema eksik: adres, logo, sameAs (Instagram, Facebook, Telegram), availableLanguage, priceRange, openingHours (7/24) yok. | ORTA | index.html JSON-LD |
+| 7 | Ana sayfada "SSS" (FAQPage) yok; SSS sadece bölge sayfalarında. | ORTA | index.html |
+| 8 | Blog / rehber yazısı yok (rakipler: "Antalya Airport VIP Transfer 2026 Guide", "Side transferi + Apollon Tapınağı"). | ORTA | — |
+| 9 | Sitemap'te lastmod hepsi 2026-12-04, dil sürümleri yok; Search Console'a gönderilip gönderilmediği bilinmiyor. | DÜŞÜK-ORTA | sitemap.xml |
+| 10 | Slayttaki 3 resimde alt metin boş (yer tutucu GIF). | DÜŞÜK | her sayfada 3 |
+| 11 | Google Fonts iki kez yükleniyor (preload + stylesheet) → küçük hız kaybı. | DÜŞÜK | <head> |
+| 12 | Ana sayfa tanıtım resimleri büyük JPG (490+373+319 KB) → mobilde yavaş. Kırık link yok (148 dosya kontrol edildi). | ORTA | img/*.jpg |
+| 13 | Hızlı test (PageSpeed) bu ortamdan çalıştırılamadı (Google kota). Kullanıcı tablette pagespeed.web.dev'de bakabilir. | ? | — |
+
+## Rakipler (sayfaları açılarak, 2026-12-11)
+| Rakip | Başlık kalıbı | Diller (hreflang) | Schema | Not |
+|---|---|---|---|---|
+| kingsworldtransfer.com | "Antalya VIP Transfer from €60 \| Mercedes S-Class, BMW 7" | tr,en,de,ru,fr,es + x-default | TravelAgency, Service, FAQPage, Breadcrumb | Fiyat başlıkta; "VIP Transfer Prices 2026"; araç sınıfları; FAQ; 2.500 kelimelik rehber blog |
+| rentotransfer.com | "Antalya VIP Transfers (2026) \| Luxury Vito & Private Chauffeur" | en | Breadcrumb, WebPage | "Why VIP instead of taxi", "Who should book" |
+| suntransfers.com | "Transfer Flughafen Antalya (AYT) – Privattaxi…" / "Transfer from Antalya airport to Belek" | 12 dil | Product, Breadcrumb | "Meistgebuchte Strecken", yorumlar, SSS |
+| daytrip.com | "Antalya Airport AYT to Belek Transfer \| Daytrip" | en,de,es,fr,pt | Product, TouristTrip | Yol üstü gezi durakları (Aspendos) |
+| kiwitaxi.com | "Taxi & Transfer from Belek to Antalya" | 12 dil (ru dahil) | TaxiService, Product | "How to get from Belek to Antalya" (otobüs/taksi/transfer karşılaştırması), çocukla/evcil hayvanla transfer |
+| sputnik8.com (RU) | "ВИП трансфер из аэропорта Анталии … цена $58, отзывы" | ru | Product, FAQPage | Başlıkta fiyat + "отзывы"; çok yorum |
+| antalyatransfer.taxi | "Side Transferi 2026 \| Apollon Tapınağı ve Plajlar" | tr,en,de,ru | LocalBusiness, TaxiService | Bölge + gezi rehberi |
+| vc.ru (RU makale) | "Трансфер из аэропорта Анталии … ТОП-10 сервисов" | — | Article | Rusça "en iyi 10 firma" listesi → listeye girilirse ziyaretçi + bağlantı |
+| ulasimtransfer.com | açılamadı (Vercel güvenlik ekranı) | — | — | Arama sonuçlarına göre otel bazlı sayfalar |
+
+Rakiplerde olup bizde olmayanlar: dil adresleri + hreflang, yorumlar, "taksi mi transfer mi" karşılaştırması, yıl içeren başlık ("2026"), başlıkta fiyat ("from €60"), rehber blog, yol üstü gezi önerileri.
+Bizim avantajımız: 49 bölge sayfası (rakiplerin çoğundan fazla), TL net fiyat, TÜRSAB doğrulama, Sprinter/midibüs, ek seçenekler (çiçek, şampanya).
 
 ## Anahtar kelimeler
 Öncelik: A = ana sayfa, B = bölge sayfası, C = SSS/blog.
 | Dil | Kelime | Öncelik | Sayfa |
 |---|---|---|---|
-| TR | antalya havalimanı vip transfer | A | ana sayfa |
-| TR | antalya havalimanı transfer / özel transfer | A | ana sayfa |
-| TR | antalya havalimanı belek / side / kemer / alanya / lara transfer | B | bölge sayfaları |
-| TR | mercedes vito vip transfer antalya | A | ana sayfa, araç bölümü |
-| TR | antalya havalimanı transfer fiyatları | A | fiyat bölümü |
-| TR | havalimanından belek'e kaç km / ne kadar sürer | C | SSS |
-| EN | antalya airport transfer | A | /en/ |
-| EN | antalya airport vip transfer / private transfer | A | /en/ |
-| EN | antalya airport to belek / side / kemer / alanya / lara | B | /en/<bölge> |
-| EN | AYT transfer, antalya airport taxi alternative | C | /en/ SSS |
-| EN | how far is side (belek, kemer, alanya) from antalya airport | C | SSS |
-| EN | meet and greet antalya airport, free cancellation | A | /en/ |
-| DE | Antalya Flughafen Transfer | A | /de/ |
-| DE | Privattransfer Flughafen Antalya, VIP Transfer Antalya | A | /de/ |
-| DE | Transfer Flughafen Antalya Belek / Side / Kemer / Alanya | B | /de/<bölge> |
-| DE | Antalya Flughafen nach Side Entfernung / Fahrzeit | C | SSS |
-| RU | трансфер аэропорт Анталья | A | /ru/ |
-| RU | индивидуальный трансфер Анталья, VIP трансфер из аэропорта Антальи | A | /ru/ |
-| RU | трансфер Анталья Кемер / Белек / Сиде / Аланья | B | /ru/<курорт> |
-| RU | сколько ехать из аэропорта Анталии до Кемера | C | SSS |
-
-Zorluk: ana kelimeler (A) zor — pazar yerleri güçlü. En hızlı kazanç: B (bölge) ve C (soru) kelimeleri + Google İşletme Profili.
-
-## Site denetimi (site kodu: [S] artifact, 2026-12-11)
-| # | Konu | Durum | Önem |
-|---|---|---|---|
-| 1 | Tek sayfa; bölge sayfası yok | eksik | yüksek |
-| 2 | EN/DE/RU sadece JavaScript ile değişiyor, ayrı adres yok → Google sadece bir dili görür | hatalı | yüksek |
-| 3 | hreflang, canonical yok | eksik | yüksek |
-| 4 | Title "Antalya Airport VIP – Havalimanı Transfer" (ana kelime eksik), meta açıklama sadece Türkçe | zayıf | yüksek |
-| 5 | Schema (JSON-LD: TravelAgency, FAQPage) yok | eksik | orta |
-| 6 | Fotoğraflar sayfanın içine gömülü (base64) → sayfa çok ağır, yavaş açılır, Google Görseller'de çıkmaz | hatalı | yüksek |
-| 7 | Resim alt metinleri kısa ("Mercedes Vito ön görünüm"), anahtar kelime yok | zayıf | düşük |
-| 8 | SSS bölümü yok | eksik | orta |
-| 9 | Onaylı güçlü vaatler sitede yazmıyor (isimle karşılama, rötar bekleme, ücretsiz iptal, ön ödeme yok, Wi-Fi, çocuk koltuğu, 7/24) | eksik | orta |
-| 10 | Yorum / puan yok | eksik | orta |
-| 11 | Footer'da Telegram, Instagram, e-posta, adres yok | eksik | düşük |
-| 12 | Sitede sadece "1–6 kişilik araçlar" var; Sprinter (7–11) ve midibüs yazmıyor | eksik | orta |
-| 13 | Open Graph (WhatsApp/Facebook paylaşım resmi) yok | eksik | düşük |
-| 14 | robots.txt / sitemap.xml / Search Console — kontrol edilemedi | ? | yüksek |
+| TR | antalya havalimanı transfer, antalya havalimanı vip transfer | A | / (var ✔) |
+| TR | antalya havalimanı <bölge> transfer | B | bölge sayfaları (var ✔) |
+| TR | antalya havalimanı transfer fiyatları 2026 | A | /populer-transferler.html başlığına "Fiyatları 2026" |
+| TR | antalya havalimanı taksi mi transfer mi, gece transfer, bebek koltuklu transfer | C | blog / SSS |
+| EN | antalya airport transfer, antalya airport vip transfer, private transfer antalya airport | A | /en/ (YOK ✘) |
+| EN | antalya airport to <belek/side/kemer/alanya/lara> | B | /en/antalya-airport-<bölge>-transfer.html (YOK ✘) |
+| EN | how far is side/belek/alanya from antalya airport; antalya airport taxi price | C | /en/ SSS |
+| DE | Antalya Flughafen Transfer, Privattransfer Flughafen Antalya | A | /de/ (YOK ✘) |
+| DE | Transfer Flughafen Antalya nach Belek/Side/Alanya/Kemer | B | /de/… (YOK ✘) |
+| RU | трансфер аэропорт Анталья, индивидуальный трансфер Анталья, VIP трансфер | A | /ru/ (YOK ✘) |
+| RU | трансфер Анталья Кемер/Белек/Сиде/Аланья | B | /ru/… (YOK ✘) |
+Zorluk: ana kelimelerde pazar yerleri güçlü; en hızlı kazanç B (bölge) kelimeleri. Türkçe bölge sayfaları hazır; EN/DE/RU bölge sayfaları açılınca rakiplerle doğrudan yarışılır.
 
 ## Yapılacaklar (sırayla)
-1. Google Search Console'a siteyi ekle + sitemap gönder (ücretsiz) — kullanıcı
-2. Google İşletme Profili aç (Haritalar'da "antalya havalimanı transfer" aramasında çıkmak için) — kullanıcı
-3. Title + meta açıklamayı değiştir (aşağıda hazır metin) — Claude
-4. Dil sürümlerini ayrı adrese taşı: /, /en/, /de/, /ru/ + hreflang — Claude
-5. Fotoğrafları ayrı WebP dosyası yap, alt metinlerini anahtar kelimeli yaz — Claude
-6. JSON-LD ekle (TravelAgency + FAQPage) — Claude
-7. SSS bölümü (8–10 soru, 4 dilde) — Claude, içerik denetçisi kontrol eder
-8. Bölge sayfaları: önce Belek, Side, Kemer, Alanya, Lara (her biri 4 dilde, km/süre/fiyat firma.md'den) — Claude
-9. Onaylı vaatleri "Neden Biz"e ekle; Sprinter/midibüs bilgisini ekle — Claude
-10. Müşterilerden Google yorumu iste (her transferden sonra WhatsApp'tan link) — kullanıcı
-11. Rusça "TOP-10 transfer" listelerine (vc.ru vb.) eklenme talebi ve Tripadvisor kaydı — kullanıcı + Claude metin hazırlar
-12. Popüler otellere kısa sayfa (otel adı + transfer) — Claude
-13. Ayda 2 blog yazısı (ör. "Antalya Havalimanı'ndan Belek'e nasıl gidilir") — Claude
-
-## Hazır başlık / açıklama önerileri
-- TR title: Antalya Havalimanı VIP Transfer | Mercedes Vito – Antalya Airport VIP
-- TR açıklama: Antalya Havalimanı'ndan Belek, Side, Kemer, Alanya ve Lara'ya özel VIP transfer. Sabit fiyat, isimle karşılama, ücretsiz iptal. TÜRSAB 13848.
-- EN title: Antalya Airport VIP Transfer | Private Mercedes Vito
-- EN açıklama: Private VIP transfers from Antalya Airport (AYT) to Belek, Side, Kemer, Alanya and Lara. Fixed price, meet & greet, free cancellation. TÜRSAB licensed.
-- DE title: Antalya Flughafen Transfer | Privat & VIP im Mercedes Vito
-- DE açıklama: Privater VIP-Transfer vom Flughafen Antalya nach Belek, Side, Kemer, Alanya und Lara. Festpreis, Abholung mit Namensschild, kostenlose Stornierung.
-- RU title: Трансфер из аэропорта Анталья | VIP Mercedes Vito
-- RU açıklama: Индивидуальный VIP трансфер из аэропорта Анталии в Белек, Сиде, Кемер, Аланью и Лару. Фиксированная цена, встреча с табличкой, бесплатная отмена.
-(Not: "ücretsiz iptal" onaylı ama süre şartı SORULACAK — bkz. yapilacaklar.md)
+SİTE KODUNDA (siteyi kuran çalışmada, talimat: `bilgi/seo-site-duzeltme.md`):
+1. /en/, /de/, /ru/ dil sayfaları + hreflang + dil sitemap'i
+2. Breadcrumb hatasını düzelt
+3. TravelAgency schema'yı tamamla; ana sayfaya SSS
+4. Bölge sayfalarına bölgeye özgü 150–250 kelime ek metin (sezon, plaj, yol üstü durak)
+5. Slayt alt metinleri, font çift yükleme
+6. Yorumlar bölümü (Google yorumlarından, izinle)
+KULLANICI:
+7. Google Search Console: site ekle, sitemap gönder, "Tarama istatistikleri"nde engellenen istek var mı bak
+8. Hosting panelinde (LiteSpeed/reCAPTCHA) Googlebot'un engellenmediğinden emin ol
+9. Google İşletme Profili + her transferden sonra yorum linki
+10. Tripadvisor kaydı; vc.ru tipi Rusça "TOP-10" listelerine eklenme talebi
+CLAUDE (içerik):
+11. Ayda 2 blog yazısı (TR+EN+DE+RU): "Antalya Havalimanı'ndan Belek'e nasıl gidilir", "Taksi mi özel transfer mi" vb.

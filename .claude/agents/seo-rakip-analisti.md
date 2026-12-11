@@ -16,4 +16,6 @@ Görev:
 3. Her rakip sayfa için çıkar: title, meta description, H1, H2/H3 listesi, tekrar eden anahtar kelime öbekleri, bölge sayfası var mı (ayrı URL), SSS (FAQ) soruları, dil sürümleri (ayrı URL mi?), güven işaretleri (TÜRSAB, yorum puanı).
 4. Sonucu `bilgi/seo.md` içindeki "Rakipler" bölümüne tarihli olarak ekle; eski satırı silme, "(güncellendi: tarih)" yaz.
 
+Sayfaları curl ile (tarayıcı User-Agent'ı vererek) indir; ağ izni "antalya-harita" ortamında. Yeni rakip alan adı gerekirse kullanıcıya söyle (ortama eklenmesi gerekir).
+
 Kurallar: Rakip metnini KOPYALAMA, sadece kelime ve yapı çıkar. Fiyatlarını not edebilirsin ama reklamda/sitede rakip adı kullanılmaz. Rapor Türkçe, kısa ve maddeli olsun.

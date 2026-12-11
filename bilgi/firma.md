@@ -23,6 +23,7 @@ Kaynaklar (kullanıcının önceki Claude çalışmaları, 2026-12-11'de okundu)
 - **Side reklamları**: Side, Çolaklı, Evrenseki, Ilıca, Kumköy — hepsi Manavgat'ın mahalleleri; ayrı reklam yapılmaz, Side reklamının altında birlikte yazılır (ör. "Side · Çolaklı · Evrenseki · Ilıca · Kumköy"). Fotoğraf: `bolge/side-*`, `bolge/evrenseki-*`, `bolge/kumkoy-*`, `bolge/manavgat-selale.jpg`.
 
 ## Fiyatlar (AYT ↔ bölge, tek yön, araç başı, € ) [S]
+**DİKKAT (2026-12-11):** Canlı site artık TL fiyat gösteriyor (ör. Belek 1–3 kişi 1.800 TL, 4–6 kişi 1.900 TL, Sprinter 2.700 TL; Lara 1.500/1.600/2.250 TL). Güncel fiyatlar sitenin yönetim panelinde (assets/data.js). Aşağıdaki € tablosu ESKİ.
 Gidiş-dönüşte toplamdan %10 indirim.
 | Bölge | 1–3 kişi | 4–6 kişi | km | dk |
 |---|---|---|---|---|
