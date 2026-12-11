@@ -1,3 +1,4 @@
 # Fotoğraf/video asılları Google Drive'da duruyor (bkz. bilgi/medya.md)
 reklam/medya/*
 !reklam/medya/.gitkeep
+__pycache__/

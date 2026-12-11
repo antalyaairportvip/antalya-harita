@@ -9,7 +9,9 @@
 - [ ] Almanca ve Rusça reklamlar (Rusça için Kiril yazı tipi dosyası eklenmeli)
 
 - [ ] Instagram/Facebook paylaşımı: hesaplar bağlı ✔, geliştirici kaydı yarıda kaldı (yukarıdaki HATIRLAT) (bilgi/paylasim.md)
-- [ ] İlk Reels "havalimani-karsilama" hazır → kullanıcı onayı ve paylaşım bekleniyor (API yoksa Meta Business Suite'ten elle)
+- [x] İlk Reels "havalimani-karsilama" → kullanıcı beğenmedi
+- [ ] "Sizi kim bekliyor?" Reels hazır (reklam/cikti/sizi-kim-bekliyor-reels.mp4) → kullanıcı onayı ve paylaşım bekleniyor
+- [ ] SORU: "İptal ücretsiz" için süre şartı var mı (ör. 24 saat önce)? Cevaba göre açıklama metni güncellenecek
 - [ ] Sıradaki içerik: Side hikayesi, bölge reklamları (Belek, Kemer, Alanya…)
 - [ ] İstenirse yuvarlak profil resmi (siyah zeminli logo)
 - [ ] 10 MB'tan büyük 4 video indirilemedi → küçültülmüş hali istendi (bilgi/medya.md)

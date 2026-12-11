@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- "Sizi kim bekliyor?" Reels — hareketli yazı katmanı. motor/katman.js her kare için window.ciz(t) çağırır. -->
+<link rel="stylesheet" href="../fontlar/fontlar.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+*{box-sizing:border-box}
+.k{position:absolute;left:0;width:1080px;text-align:center;opacity:0;will-change:transform,opacity}
+.krem{color:#F5F1E8}.altin{color:#D9B36C}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.02;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.it{font-style:italic;font-weight:500;color:#D9B36C}
+.cin{font-family:'Cinzel',serif;font-weight:700;color:#D9B36C;text-shadow:0 3px 16px rgba(0,0,0,.7)}
+.mont{font-family:'Montserrat',sans-serif}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .12em}
+.m>span{display:inline-block}
+.cizgi{position:absolute;height:3px;background:linear-gradient(90deg,rgba(217,179,108,0),#D9B36C 20%,#F3DCA4 50%,#D9B36C 80%,rgba(217,179,108,0))}
+.tam{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+</style></head><body>
+
+<!-- karartma gradyanları (okunurluk) -->
+<div id="g_s1" class="tam" style="background:radial-gradient(ellipse 760px 520px at 540px 790px,rgba(0,0,0,.62),rgba(0,0,0,.35) 55%,rgba(0,0,0,0) 85%)"></div>
+<div id="g_alt" class="tam" style="background:linear-gradient(0deg,rgba(0,0,0,0) 0,rgba(0,0,0,.72) 300px,rgba(0,0,0,.72) 640px,rgba(0,0,0,0) 860px)"></div>
+<div id="g_liste" class="tam" style="background:linear-gradient(155deg,rgba(0,0,0,.62) 0,rgba(0,0,0,.42) 38%,rgba(0,0,0,0) 62%)"></div>
+
+<!-- S1 -->
+<div id="t_ayt" class="k cin" style="top:590px;font-size:34px">ANTALYA · AYT</div>
+<div id="t_kim" class="k serif krem" style="top:668px;font-size:104px">
+  <span class="m"><span>Kapıda</span></span> <span class="m"><span>sizi</span></span><br>
+  <span class="m"><span class="it">kim</span></span> <span class="m"><span>bekliyor?</span></span>
+</div>
+<div id="flas" class="tam" style="background:#fff"></div>
+
+<!-- S2 -->
+<div id="t_biz" class="k serif krem" style="top:1290px;font-size:88px"><span class="m"><span>Biz bekliyoruz.</span></span></div>
+<div id="t_ad" class="k serif" style="top:1390px;font-size:110px"><span class="m"><span class="it">Adınızla.</span></span></div>
+<div id="c_ad" class="cizgi" style="top:1526px;left:370px;width:340px"></div>
+
+<!-- ön plan kenar çizgileri (S3,S4,S5) -->
+<div id="h1" class="cizgi" style="height:2px"></div>
+<div id="h2" class="cizgi" style="height:2px"></div>
+
+<!-- S3 -->
+<div id="t_rot" class="k serif krem" style="top:1170px;font-size:92px">
+  <span class="m"><span>Rötarda bekleme</span></span><br><span class="m"><span class="it">ücretsiz</span></span>
+</div>
+
+<!-- S4 -->
+<div id="t_gercek" class="k cin" style="top:326px;font-size:34px;letter-spacing:.16em">
+  <span id="gl" style="display:inline-block;width:60px;height:2px;background:#D9B36C;vertical-align:middle;margin-right:22px"></span>GERÇEK ARACIMIZ<span id="gr" style="display:inline-block;width:60px;height:2px;background:#D9B36C;vertical-align:middle;margin-left:22px"></span>
+</div>
+<div id="t_ozel" class="k serif krem" style="top:404px;font-size:96px">
+  <span class="m"><span id="w_ozel">Size özel.</span></span><br><span class="m"><span id="w_pay" class="it">Paylaşımsız.</span></span>
+</div>
+
+<!-- S5 -->
+<div id="t_otel" class="k serif" style="top:450px;font-size:84px"><span class="m"><span class="it">Otelinize kadar</span></span></div>
+<div id="isik" class="tam" style="mix-blend-mode:screen"></div>
+
+<!-- S6 -->
+<div id="t_kabin" class="k cin" style="top:1074px;font-size:34px;letter-spacing:.2em">VIP KABİN</div>
+<div id="t_ikram" class="k serif krem" style="top:1146px;font-size:92px">
+  <span class="m"><span id="w_ik1">İkram ve Wi-Fi</span></span><br><span class="m"><span id="w_ik2" class="it">ücretsiz</span></span>
+</div>
+
+<!-- S7 liste -->
+<div id="liste" style="position:absolute;left:120px;top:410px;opacity:1">
+  <div class="sat" style="position:relative;height:100px"><div class="d" style="position:absolute;left:0;top:44px;width:36px;height:3px;background:#D9B36C"></div><div class="y mont" style="position:absolute;left:60px;top:6px;font-weight:600;font-size:58px;color:#F5F1E8;white-space:nowrap;text-shadow:0 4px 24px rgba(0,0,0,.7)">Sabit fiyat</div></div>
+  <div class="sat" style="position:relative;height:100px"><div class="d" style="position:absolute;left:0;top:44px;width:36px;height:3px;background:#D9B36C"></div><div class="y mont" style="position:absolute;left:60px;top:6px;font-weight:600;font-size:58px;color:#F5F1E8;white-space:nowrap;text-shadow:0 4px 24px rgba(0,0,0,.7)">Ön ödeme yok</div></div>
+  <div class="sat" style="position:relative;height:100px"><div class="d" style="position:absolute;left:0;top:44px;width:36px;height:3px;background:#D9B36C"></div><div class="y mont" style="position:absolute;left:60px;top:6px;font-weight:600;font-size:58px;color:#F5F1E8;white-space:nowrap;text-shadow:0 4px 24px rgba(0,0,0,.7)">İptal ücretsiz</div></div>
+</div>
+
+<!-- küçük logo -->
+<img id="logo_k" src="../logo/logo-son-seffaf.png" style="position:absolute;left:860px;top:236px;width:170px;opacity:0;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))">
+
+<!-- geçiş 18.75–19.0: ortadan açılan altın çizgi, yukarı/aşağı siyaha silme -->
+<div id="sil_u" style="position:absolute;left:0;width:1080px;background:#0A0A0B;top:0;height:0"></div>
+<div id="sil_a" style="position:absolute;left:0;width:1080px;background:#0A0A0B;bottom:0;height:0"></div>
+<div id="sil_c" class="cizgi" style="top:959px;height:3px;left:540px;width:0"></div>
+
+<!-- KAPANIŞ -->
+<div id="kap" class="tam" style="background:#0A0A0B">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 620px 760px at 540px 700px,rgba(217,179,108,.10),rgba(217,179,108,0) 70%)"></div>
+  <div id="kap_c" class="cizgi" style="top:959px;left:0;width:1080px"></div>
+  <div id="kap_logo_k" style="position:absolute;left:305px;top:258px;width:470px;height:356px;opacity:0;overflow:hidden">
+    <img src="../logo/logo-son-seffaf.png" style="width:470px;display:block">
+    <div id="kap_parla" style="position:absolute;top:-40px;left:-200px;width:120px;height:440px;transform:skewX(-20deg);background:linear-gradient(90deg,rgba(255,240,200,0),rgba(255,240,200,.55),rgba(255,240,200,0));mix-blend-mode:screen;-webkit-mask:url(../logo/logo-son-seffaf.png)"></div>
+  </div>
+  <div id="kap_baslik" class="k serif krem" style="top:690px;font-size:88px;opacity:1">
+    <span class="m"><span>Sizi</span></span> <span class="m"><span class="it">adınızla</span></span><br><span class="m"><span>bekliyoruz.</span></span>
+  </div>
+  <div id="kap_etiket" class="k cin" style="top:900px;font-size:28px;letter-spacing:.08em">REZERVASYON</div>
+  <div id="kap_buton" style="position:absolute;left:150px;top:945px;width:780px;height:112px;border-radius:56px;background:linear-gradient(180deg,#E6C47F,#D9B36C 55%,#C79E55);opacity:0;overflow:hidden;box-shadow:0 10px 40px rgba(217,179,108,.28)">
+    <div class="mont" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:44px;color:#0A0A0B">antalyaairportvip.com</div>
+    <div id="but_parla" style="position:absolute;top:-20px;left:-200px;width:110px;height:160px;transform:skewX(-20deg);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.65),rgba(255,255,255,0))"></div>
+  </div>
+  <div id="kap_wa1" class="k mont" style="top:1120px;font-weight:500;font-size:32px;color:rgba(245,241,232,.8)">WhatsApp / Telegram</div>
+  <div id="kap_wa2" class="k mont" style="top:1168px;font-weight:700;font-size:52px;color:#F5F1E8">+90 543 344 20 72</div>
+  <div id="kap_alt" class="k cin" style="top:1290px;font-size:28px;letter-spacing:.06em;color:rgba(217,179,108,.9)">ADİNDEN TURİZM · TÜRSAB BELGE NO 13848 · 7/24</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+// cubic-bezier(.2,.8,.2,1) yaklaşık: güçlü ease-out
+function bez(x){x=cl(x);let lo=0,hi=1,u=x;for(let i=0;i<22;i++){u=(lo+hi)/2;const bx=3*u*(1-u)*(1-u)*.2+3*u*u*(1-u)*.2+u*u*u;if(bx<x)lo=u;else hi=u;}return 3*u*(1-u)*(1-u)*.8+3*u*u*(1-u)*1+u*u*u;}
+const io=(x)=>.5-.5*Math.cos(Math.PI*cl(x));
+const p=(t,a,d)=>cl((t-a)/d);
+
+// blok: görünürlük + çıkış (0.2 sn yukarı kayma)
+function blok(el,t,a,b,{giris='fade',d=.45,dy=40}={}){
+  if(t<a||t>b+.2){el.style.opacity=0;return false;}
+  let o=1,y=0;
+  if(giris==='fade'){const k=bez(p(t,a,d));o=k;y=dy*(1-k);}
+  if(t>b){const k=io(p(t,b,.2));o*=1-k;y-=60*k;}
+  el.style.opacity=o;el.style.transform=`translateY(${y}px)`;return true;
+}
+// maskeli kelime yükselmesi
+function maske(sp,t,a,d=.5){const k=bez(p(t,a,d));sp.style.transform=`translateY(${(1-k)*150}%)`;}
+
+function ciz(t){
+  // --- üst gradyan S2
+  $('g_alt').style.opacity = t<4.0?0 : t<4.3?io(p(t,4.0,.3)) : t<6.9?1 : 1-io(p(t,6.9,.25));
+
+  // --- S1
+  $('g_s1').style.opacity = t<.1?0 : t<.6?io(p(t,.1,.5)) : t<3.75?1 : 1-io(p(t,3.75,.2));
+  const ayt=$('t_ayt');
+  if(blok(ayt,t,.25,3.7,{d:.8,dy:0})) ayt.style.letterSpacing=(0.4-0.22*bez(p(t,.25,3.2)))+'em';
+  const kim=$('t_kim'); const ks=kim.querySelectorAll('.m>span');
+  if(t>=.3&&t<=3.95){kim.style.opacity=1;let y=0,o=1;if(t>3.75){const k=io(p(t,3.75,.2));y=-60*k;o=1-k;}kim.style.opacity=o;kim.style.transform=`translateY(${y}px)`;
+    [.3,.55,.8,1.05].forEach((a,i)=>maske(ks[i],t,a,.55));}else kim.style.opacity=0;
+  // beyaz flaş
+  let f=0; if(t>=3.7&&t<4.0) f=.45*io(p(t,3.7,.3)); else if(t>=4.0&&t<4.1) f=1-p(t,4.0,.1);
+  $('flas').style.opacity=f;
+
+  // --- S2
+  const biz=$('t_biz'); if(blok(biz,t,4.15,6.9,{dy:0})) maske(biz.querySelector('.m>span'),t,4.15,.6);
+  const ad=$('t_ad'); if(blok(ad,t,5.0,6.9,{dy:0})) maske(ad.querySelector('.m>span'),t,5.0,.6);
+  const ca=$('c_ad'); if(t>=5.3&&t<=7.1){const k=bez(p(t,5.3,.6));ca.style.opacity=t>6.9?1-p(t,6.9,.2):1;ca.style.width=340*k+'px';ca.style.left=(540-170*k)+'px';}else ca.style.opacity=0;
+
+  // --- ön plan kenar çizgileri
+  const H=[[7.0,9.5,300,1110],[9.5,12.5,650,1440],[12.5,13.5,700,1457]];
+  let h=null; for(const x of H) if(t>=x[0]&&t<x[1]) h=x;
+  for(const [id,i] of [['h1',2],['h2',3]]){const e=$(id);
+    if(!h){e.style.opacity=0;continue;}
+    const k=bez(p(t,h[0]+.05,.5)); e.style.opacity=.7*(1-p(t,h[1]-.15,.15)); e.style.top=(h[i]-1)+'px';
+    e.style.width=1080*k+'px'; e.style.left=(i===2?0:1080-1080*k)+'px';}
+
+  // --- S3
+  const rot=$('t_rot'); if(blok(rot,t,7.15,9.35,{dy:0})){const s=rot.querySelectorAll('.m>span');maske(s[0],t,7.15);maske(s[1],t,7.4);}
+
+  // --- S4
+  const g=$('t_gercek'); if(blok(g,t,9.65,12.4,{dy:0,d:.5})){const k=bez(p(t,9.7,.6));$('gl').style.width=$('gr').style.width=60*k+'px';}
+  const oz=$('t_ozel'); if(blok(oz,t,10.0,12.4,{dy:0})){maske($('w_ozel'),t,10.0);maske($('w_pay'),t,10.5);}
+
+  // --- S5
+  const ot=$('t_otel'); if(blok(ot,t,12.55,13.3,{dy:0})) maske(ot.querySelector('.m>span'),t,12.55,.5);
+  const is=$('isik'); if(t>=13.3&&t<=13.8){const k=p(t,13.3,.5);const x=-500+2100*io(k);
+    is.style.opacity=Math.sin(Math.PI*k);
+    is.style.background=`radial-gradient(ellipse 520px 1400px at ${x}px 900px,rgba(255,170,90,.75),rgba(200,40,30,.45) 45%,rgba(0,0,0,0) 75%)`;}else is.style.opacity=0;
+
+  // --- S6
+  const kb=$('t_kabin'); blok(kb,t,13.8,15.9,{dy:20});
+  const ik=$('t_ikram'); if(blok(ik,t,14.0,15.9,{dy:0})){maske($('w_ik1'),t,14.0);maske($('w_ik2'),t,14.25);}
+
+  // --- S7 liste
+  $('g_liste').style.opacity = t<15.9?0 : t<16.3?io(p(t,15.9,.4)) : t<18.75?1 : 1-p(t,18.75,.25);
+  const sat=document.querySelectorAll('#liste .sat');
+  [16.0,16.5,17.0].forEach((a,i)=>{const d=sat[i].querySelector('.d'),y=sat[i].querySelector('.y');
+    if(t<a||t>18.95){d.style.width='0';y.style.opacity=0;return;}
+    d.style.width=36*bez(p(t,a,.15))+'px';
+    const k=bez(p(t,a+.1,.45)); y.style.opacity=k; y.style.transform=`translateX(${-30*(1-k)}px)`;
+    if(t>18.75){const e=p(t,18.75,.2);y.style.opacity=k*(1-e);d.style.opacity=1-e;} else d.style.opacity=1;});
+
+  // --- küçük logo
+  const lg=$('logo_k');
+  if(t>=4.2&&t<=18.95){const k=bez(p(t,4.2,.6));let o=.9*k;if(t>18.75)o*=1-p(t,18.75,.2);lg.style.opacity=o;lg.style.transform=`scale(${.9+.1*k})`;lg.style.transformOrigin='50% 50%';}else lg.style.opacity=0;
+
+  // --- geçiş 18.75–19.0
+  if(t>=18.75&&t<19.0){const k=io(p(t,18.75,.25));
+    const c=$('sil_c');c.style.opacity=1;c.style.width=1080*bez(p(t,18.75,.12))+'px';c.style.left=(540-540*bez(p(t,18.75,.12)))+'px';
+    const hh=960*k; $('sil_u').style.height=hh+'px'; $('sil_a').style.height=hh+'px';}
+  else{$('sil_c').style.opacity=0;$('sil_u').style.height='0';$('sil_a').style.height='0';}
+
+  // --- KAPANIŞ
+  const kap=$('kap');
+  if(t<19.0){kap.style.opacity=0;return;}
+  kap.style.opacity=1;
+  // çizgi ortada başlayıp logonun altına (y≈640) yerleşir, sonra sönükleşir
+  const cc=$('kap_c'); const kc=bez(p(t,19.0,.7)); cc.style.top=(959-(959-640)*kc)+'px';
+  cc.style.opacity=1-.55*p(t,19.6,.6); cc.style.width=1080-(1080-560)*kc+'px'; cc.style.left=(540-(1080-(1080-560)*kc)/2)+'px';
+  const lk=$('kap_logo_k'); const kl=bez(p(t,19.25,.8)); lk.style.opacity=kl; lk.style.transform=`scale(${.88+.12*kl})`;
+  const pp=p(t,19.9,.7); $('kap_parla').style.left=(-200+800*io(pp))+'px'; $('kap_parla').style.opacity=(pp>0&&pp<1)?1:0;
+  const bs=$('kap_baslik').querySelectorAll('.m>span'); [20.0,20.18,20.36].forEach((a,i)=>maske(bs[i],t,a,.6));
+  const et=$('kap_etiket'); et.style.opacity=bez(p(t,20.5,.4));
+  const bt=$('kap_buton'); const kb2=bez(p(t,20.5,.3)); bt.style.opacity=kb2; bt.style.transform=`scale(${.9+.1*kb2})`;
+  const bp=p(t,22.0,.6); $('but_parla').style.left=(-200+1150*io(bp))+'px';
+  for(const [id,a] of [['kap_wa1',21.0],['kap_wa2',21.0],['kap_alt',21.25]]){const k=bez(p(t,a,.45));$(id).style.opacity=k;$(id).style.transform=`translateY(${20*(1-k)}px)`;}
+}
+window.ciz=ciz;
+</script>
+</body></html>

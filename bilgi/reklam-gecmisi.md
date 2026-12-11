@@ -3,7 +3,8 @@ En yenisi en üstte. Önceki Claude sohbetlerinde yapılanlar kaynak linkiyle (b
 
 | Tarih | Ne | Dil | Durum |
 |---|---|---|---|
-| 2026-12-11 | `reklam/reels/havalimani-karsilama.json` – 17,5 sn Reels: tabela → Vito → kırmızı iç mekân → Vito → kapanış (yeni logo, fiyatsız, siteye yönlendirir) | TR | Hazır, paylaşım onayı bekleniyor |
+| 2026-12-11 | `reklam/reels/havalimani-karsilama.json` – 17,5 sn Reels: tabela → Vito → kırmızı iç mekân → Vito → kapanış (yeni logo, fiyatsız, siteye yönlendirir) | TR | ❌ Kullanıcı beğenmedi (slayt gibi) → yerine "Sizi kim bekliyor?" yapıldı |
+| 2026-12-11 | **"Sizi kim bekliyor?" profesyonel Reels, 24 sn** → `reklam/cikti/sizi-kim-bekliyor-reels.mp4` (+ kapak `sizi-kim-bekliyor-kapak.jpg`). Gerçek görüntüler (dünya → AYT karşılama → tabela → Vito otel → Maybach → kırmızı kabin → iç mekân) + hareketli yazı + ORİJİNAL müzik (telifsiz, kendi bestemiz). Senarist + reklam yönetmeni + marka denetçisi ajanları onayladı. Ücretsiz araçlar: ffmpeg, Playwright, FluidSynth. Yeniden üretmek için: `reklam/reels/sizi-kim-bekliyor-*.py/.html` + `reklam/motor/` | TR | Hazır, kullanıcı onayı bekleniyor |
 | 2026-12-11 | `reklam/reels/ornek-karsilama.json` – 12 sn Reels/Story, fotoğrafsız (marka zemini) | TR | Deneme, fotoğraf bekleniyor |
 | 2026-12-11 | `reklam/reklamlar/ornek-havalimani.json` – havalimanı transferi, fiyatlı | TR | Hazır (marka stiliyle) |
 | 2026-12-11 | `reklam/reklamlar/ornek-english.json` – aynı reklam | EN | Hazır |
