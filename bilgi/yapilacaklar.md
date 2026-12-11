@@ -1,9 +1,14 @@
 # Yapılacaklar / bekleyenler
+
+## HATIRLAT (yeni çalışmanın başında kullanıcıya söyle)
+- 2026-12-11: Meta geliştirici kaydı yarıda kaldı (yeni cihaz / çok fazla deneme). 1–2 gün sonra TEKRAR denenecek → bilgi/paylasim.md "Deneme 1". Başarınca bu maddeyi sil.
+
+## Liste
 - [ ] YENİ LOGO birlikte tasarlanacak (bilgi/logo.md)
 - [x] Araç fotoğrafları geldi (bilgi/medya.md → arac/, ic-mekan/). Sprinter fotoğrafı internetten → kullanılmaz. Gerçek Sprinter fotoğrafı istenebilir
 - [ ] Almanca ve Rusça reklamlar (Rusça için Kiril yazı tipi dosyası eklenmeli)
 
-- [ ] Instagram/Facebook paylaşımı: hesaplar bağlı ✔, kullanıcı Meta anahtarını alacak (bilgi/paylasim.md)
+- [ ] Instagram/Facebook paylaşımı: hesaplar bağlı ✔, geliştirici kaydı yarıda kaldı (yukarıdaki HATIRLAT) (bilgi/paylasim.md)
 - [ ] Logo: kullanıcı A/B/C/D seçecek (bilgi/logo.md)
 - [ ] 10 MB'tan büyük 4 video indirilemedi → küçültülmüş hali istendi (bilgi/medya.md)
 

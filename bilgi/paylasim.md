@@ -13,6 +13,14 @@ Kullanıcı yetki verdi: Claude etiketleri + reklam metnini hazırlar, ONAY iste
 Şifre İSTENMEZ, sohbete yazdırılmaz; sadece erişim anahtarı (token) güvenli formla kaydedilir.
 Sıradaki: kullanıcı anahtarı alacak (adımlar aşağıda), sonra Claude: ayrı bir ortam (environment) önerir + request_credential(graph.facebook.com).
 
+## Deneme 1 (2026-12-11, 18:14) — YARIDA KALDI
+- developers.facebook.com geliştirici kaydı, "İletişim bilgileri" adımında takıldı:
+  - Yeni açılan Gmail ile: "Şu anda bu değişikliği yapamazsınız" (Meta yeni/alışılmamış cihaz güvenliği).
+  - Eski Gmail ile: "çok fazla deneme, daha sonra deneyin" / "E-posta gönderilemiyor".
+- Sonraki denemede: en az 1–2 gün bekle, arka arkaya deneme yapma. Facebook hesabında ZATEN kayıtlı olan e-postayı seç
+  (yeni e-posta ekleme) veya telefonla doğrula. Tabletle Facebook'u normal kullanmaya devam etmek "tanıdık cihaz" yapar.
+- Kurulum bitene kadar: Claude dosya + açıklama + etiket hazırlar, kullanıcı Meta Business Suite uygulamasından paylaşır.
+
 ## Anahtar alma adımları (tabletten, tarayıcıda)
 1. developers.facebook.com → Facebook hesabıyla giriş → "Uygulamalarım" → "Uygulama oluştur" → kullanım: "Diğer" → tür: "İşletme" → ad: Antalya Airport VIP Paylasim.
 2. Araçlar → "Graph API Gezgini" → sağda uygulamayı seç → "Kullanıcı erişim anahtarı al".

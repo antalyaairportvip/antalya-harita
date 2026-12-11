@@ -10,6 +10,8 @@
 - İletişim bilgileri SABİT: WhatsApp/Telegram +90 543 344 20 72, Telegram @Antalyaairportvip, Instagram @antalyaairportv.i.p, antalyaairportvip.com. Başka numara kullanma.
 - `betik/` ve `.github/workflows/harita.yml` sitenin harita verisidir; reklam işleri için dokunma.
 
+- Her yeni çalışmanın BAŞINDA `bilgi/yapilacaklar.md` içindeki "HATIRLAT" maddelerini kullanıcıya kısaca hatırlat.
+
 ## Bilgi dizini (her şeyi aramak yerine önce buraya bak)
 Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki başlıklı dosyalardan doğru olanına yaz; yeni bir konu çıkarsa `bilgi/` içine yeni dosya aç ve bu listeye ekle.
 
