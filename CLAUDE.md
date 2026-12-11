@@ -25,3 +25,4 @@ Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki ba�
 | Logo çalışması ve taslaklar | `bilgi/logo.md` |
 | Instagram/Facebook'a paylaşım (hikaye, reels) kurulumu | `bilgi/paylasim.md` |
 | Reklamdaki renk/iletişim ayarları | `reklam/marka.json` |
+| SEO: rakipler, anahtar kelimeler, site denetimi, yapılacaklar | `bilgi/seo.md` (ajanlar `.claude/agents/seo-*`, akış `.claude/skills/seo-analiz`) |
