@@ -1,12 +1,13 @@
 {
-  "_not": "BU DOSYAYI SİZ DOLDURUN. Tırnak işaretlerinin arasındaki yazıları değiştirin, tırnakları silmeyin.",
+  "_not": "Reklamda görünen bilgiler. Kaynak ve durum: bilgi/firma.md",
   "firma": "Antalya Airport VIP",
-  "slogan": "Havalimanından otelinize konforlu VIP transfer",
-  "telefon": "+90 5XX XXX XX XX",
+  "alt_firma": "Adinden Turizm · TÜRSAB 13848",
+  "slogan": "Havalimanından otelinize konforlu, güvenli ve sabit fiyatlı özel transfer.",
+  "telefon": "+90 543 344 20 72",
   "web": "antalyaairportvip.com",
   "instagram": "@antalyaairportv.i.p",
-  "renk_ana": "#0E1B2C",
-  "renk_vurgu": "#C9A24A",
-  "renk_yazi": "#FFFFFF",
+  "renk_ana": "#0A0A0B",
+  "renk_vurgu": "#D9B36C",
+  "renk_yazi": "#F5F1E8",
   "logo": ""
 }

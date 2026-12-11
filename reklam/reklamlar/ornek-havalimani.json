@@ -1,9 +1,9 @@
 {
-  "ust_yazi": "ANTALYA HAVALİMANI",
-  "baslik": "Otelinize VIP Transfer",
-  "alt_baslik": "Uçaktan iner inmez sizi isminizle karşılıyoruz.",
-  "maddeler": ["7/24 hizmet", "Sabit fiyat, sürpriz yok", "Bebek koltuğu ücretsiz"],
-  "fiyat": "",
-  "buton": "Hemen rezervasyon yap",
+  "ust_yazi": "AYT · ÖZEL TRANSFER",
+  "baslik": "Antalya Havalimanı VIP Transfer",
+  "alt_baslik": "Kapıdan çıktığınız anda şoförünüz isminizle orada.",
+  "maddeler": ["Sabit fiyat, araç başı", "Rötarda bekleme ücretsiz", "Ödeme araçta, ön ödeme yok"],
+  "fiyat": "Lara 40 € · Belek 50 € · Side 55 €",
+  "buton": "WhatsApp ile rezervasyon",
   "gorsel": ""
 }

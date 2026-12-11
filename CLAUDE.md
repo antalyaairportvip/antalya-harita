@@ -14,8 +14,8 @@ Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki ba�
 
 | Ne arıyorsun? | Dosya |
 |---|---|
-| Firma, telefon, Instagram, logo, fotoğraf durumu | `bilgi/firma.md` |
+| Firma, telefon, Instagram, logo, renkler, FİYAT TABLOSU, önceki çalışmaların linkleri | `bilgi/firma.md` |
 | Reklamda hangi vaatler kullanılabilir | `bilgi/onaylar.md` |
-| Daha önce hangi reklamlar yapıldı | `bilgi/reklam-gecmisi.md` |
+| Daha önce hangi reklamlar yapıldı, Instagram/Facebook paylaşım kuralları, etiketler | `bilgi/reklam-gecmisi.md` |
 | Bekleyen işler ve kullanıcı kararları | `bilgi/yapilacaklar.md` |
 | Reklamdaki renk/iletişim ayarları | `reklam/marka.json` |
