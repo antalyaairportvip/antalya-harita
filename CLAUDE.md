@@ -19,5 +19,5 @@ Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki ba�
 | Reklamda hangi vaatler kullanılabilir | `bilgi/onaylar.md` |
 | Daha önce hangi reklamlar yapıldı, Instagram/Facebook paylaşım kuralları, etiketler | `bilgi/reklam-gecmisi.md` |
 | Bekleyen işler ve kullanıcı kararları | `bilgi/yapilacaklar.md` |
-| Fotoğraf/video listesi, Drive klasörü | `bilgi/medya.md` |
+| Fotoğraf/video listesi (anlamlı adlar ↔ Drive ID, başlıklara göre: araç, iç mekân, bölge, video…), Drive klasörü | `bilgi/medya.md` |
 | Reklamdaki renk/iletişim ayarları | `reklam/marka.json` |
