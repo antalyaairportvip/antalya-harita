@@ -4,8 +4,18 @@
 - Kullanıcının bilgisayarı yok, tabletten (Claude uygulaması) çalışıyor. Asla "bilgisayarında şunu aç/kur/çalıştır" deme. Her işi sen burada yap; sonuçları SendUserFile ile gönder ki kullanıcı resme basılı tutup galerisine kaydedebilsin. Kullanıcıdan bilgi/resim istemen gerekirse sohbete yazmasını veya resim eklemesini iste.
 - Amaç: sosyal medya reklamlarıyla daha çok müşteriye ulaşmak (Antalya havalimanı VIP transfer).
 - Sadece ücretsiz araçlar kullan. Ücretli bir şey gerekirse önce sor, ücretsiz alternatif öner.
-- Hafızaya (memory) not yazma; bilgileri bu depodaki dosyalarda tut (bu dosya, `reklam/marka.json`, `reklam/README.md`).
 - Reklamda, kullanıcının onaylamadığı vaat (fiyat, ücretsiz hizmet vb.) kullanma; emin değilsen sor.
 - Her çalışmanın sonunda değişiklikleri commit edip GitHub'a gönder (yedek): `.claude/skills/yedekle/SKILL.md`.
 - Reklam üretimi: `.claude/skills/reklam-olustur/SKILL.md`.
 - `betik/` ve `.github/workflows/harita.yml` sitenin harita verisidir; reklam işleri için dokunma.
+
+## Bilgi dizini (her şeyi aramak yerine önce buraya bak)
+Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki başlıklı dosyalardan doğru olanına yaz; yeni bir konu çıkarsa `bilgi/` içine yeni dosya aç ve bu listeye ekle.
+
+| Ne arıyorsun? | Dosya |
+|---|---|
+| Firma, telefon, Instagram, logo, fotoğraf durumu | `bilgi/firma.md` |
+| Reklamda hangi vaatler kullanılabilir | `bilgi/onaylar.md` |
+| Daha önce hangi reklamlar yapıldı | `bilgi/reklam-gecmisi.md` |
+| Bekleyen işler ve kullanıcı kararları | `bilgi/yapilacaklar.md` |
+| Reklamdaki renk/iletişim ayarları | `reklam/marka.json` |
