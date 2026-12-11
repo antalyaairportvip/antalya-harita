@@ -20,5 +20,16 @@ Kullanıcının seçimi: **D · Karşılama tabelası** (2026-12-11)
 | D1 | Eğik altın tabela + uçağın noktalı rotası |
 | D2 | Tabela + biniş kartı (kenar kesikleri, yırtma çizgisi, uçak) |
 | D3 | Yuvarlak altın halka içinde tabela, üstte uçak |
-Alt yazı: ANTALYA AIRPORT / VIP TRANSFER. Seçim: (bekleniyor)
+Alt yazı: ANTALYA AIRPORT / VIP TRANSFER.
+
+## Eski Canva logosu (kullanıcının tarifi, 2026-12-11)
+Altın renkli "VIP", üstünde TAÇ, altında dekupe "TÜRSAB 13848". Canva'da 25 tasarıma bakıldı (logo, VIP, 13848, Türsab aramaları + tüm liste), BULUNAMADI
+— Canva "yüklemeler"inde ya da başka hesapta olabilir. Kullanıcı bulursa ekran görüntüsü gönderecek.
+
+## 4. tur (`reklam/logo/logo-taslak-4.png`, kaynak `taslaklar-4.js`)
+| | Fikir |
+|---|---|
+| E1 | Taç + büyük altın VIP + altın bantta TÜRSAB 13848 (eski logonun tarifi) |
+| E2 | Karşılama tabelası (D) + üstte taç + tabelada TÜRSAB 13848 |
+Seçim: (bekleniyor — D1/D2/D3/E1/E2)
 Seçildikten sonra: ince ayar → yazılar çizgiye çevrilmiş son SVG + PNG (şeffaf, siyah zemin, profil yuvarlağı) → `reklam/marka.json` "logo" alanı.
