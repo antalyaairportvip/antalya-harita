@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: var(--w); height: var(--h); }
+  body {
+    font-family: "Inter", "DejaVu Sans", sans-serif;
+    color: var(--yazi);
+    background: var(--ana);
+    overflow: hidden;
+  }
+  .kart {
+    position: relative; width: 100%; height: 100%;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 80px;
+    background:
+      linear-gradient(180deg, color-mix(in srgb, var(--ana) 35%, transparent) 0%, var(--ana) 78%),
+      var(--gorsel, radial-gradient(circle at 80% 10%, color-mix(in srgb, var(--vurgu) 35%, var(--ana)) 0%, var(--ana) 60%));
+    background-size: cover; background-position: center;
+  }
+  .ust { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .marka { font-size: 34px; font-weight: 700; letter-spacing: 0.02em; }
+  .marka img { height: 90px; display: block; }
+  .etiket { font-size: 26px; font-weight: 600; letter-spacing: 0.18em; color: var(--vurgu);
+            border: 2px solid var(--vurgu); padding: 12px 22px; border-radius: 999px; white-space: nowrap; }
+  .orta { display: flex; flex-direction: column; gap: 28px; }
+  h1 { font-size: 92px; line-height: 1.02; font-weight: 800; letter-spacing: -0.02em; text-wrap: balance; }
+  .alt { font-size: 38px; line-height: 1.3; opacity: 0.88; text-wrap: pretty; max-width: 22em; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+  li { font-size: 34px; font-weight: 500; display: flex; align-items: center; gap: 18px; }
+  li::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: var(--vurgu); flex: none; }
+  .fiyat { font-size: 40px; font-weight: 700; color: var(--vurgu); }
+  .alt-bant { display: flex; flex-direction: column; gap: 26px; }
+  .buton { align-self: flex-start; background: var(--vurgu); color: var(--ana);
+           font-size: 38px; font-weight: 800; padding: 26px 48px; border-radius: 18px; }
+  .iletisim { display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 30px; font-weight: 500; opacity: 0.9; }
+  /* Hikaye (dikey) boyutu */
+  .hikaye .kart { padding: 120px 80px 200px; }
+  .hikaye h1 { font-size: 112px; }
+  .hikaye .alt { font-size: 44px; }
+  .hikaye li { font-size: 40px; }
+</style>
+</head>
+<body>
+<div class="kart">
+  <div class="ust">
+    <div class="marka" id="marka"></div>
+    <div class="etiket" id="ust_yazi"></div>
+  </div>
+  <div class="orta">
+    <h1 id="baslik"></h1>
+    <p class="alt" id="alt_baslik"></p>
+    <ul id="maddeler"></ul>
+    <div class="fiyat" id="fiyat"></div>
+  </div>
+  <div class="alt-bant">
+    <div class="buton" id="buton"></div>
+    <div class="iletisim" id="iletisim"></div>
+  </div>
+</div>
+<script>
+  // uret.js bu fonksiyonu marka ve reklam bilgileriyle çağırır.
+  window.doldur = (m, r, boyut) => {
+    const s = document.documentElement.style;
+    s.setProperty('--w', boyut.w + 'px');
+    s.setProperty('--h', boyut.h + 'px');
+    s.setProperty('--ana', m.renk_ana);
+    s.setProperty('--vurgu', m.renk_vurgu);
+    s.setProperty('--yazi', m.renk_yazi);
+    if (r.gorsel) s.setProperty('--gorsel', `url("${r.gorsel}")`);
+    document.body.className = boyut.ad;
+    const yaz = (id, t) => { const e = document.getElementById(id); e.textContent = t || ''; if (!t) e.style.display = 'none'; };
+    const marka = document.getElementById('marka');
+    if (m.logo) { const i = new Image(); i.src = m.logo; marka.appendChild(i); } else marka.textContent = m.firma;
+    yaz('ust_yazi', r.ust_yazi); yaz('baslik', r.baslik); yaz('alt_baslik', r.alt_baslik);
+    yaz('fiyat', r.fiyat); yaz('buton', r.buton);
+    const ul = document.getElementById('maddeler');
+    (r.maddeler || []).forEach(t => { const li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+    if (!(r.maddeler || []).length) ul.style.display = 'none';
+    const il = document.getElementById('iletisim');
+    [m.telefon, m.web, m.instagram].filter(Boolean).forEach(t => { const sp = document.createElement('span'); sp.textContent = t; il.appendChild(sp); });
+  };
+</script>
+</body>
+</html>

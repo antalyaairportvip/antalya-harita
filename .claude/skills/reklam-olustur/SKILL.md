@@ -1,0 +1,19 @@
+---
+name: reklam-olustur
+description: Antalya Airport VIP için Instagram/Facebook/TikTok reklam görseli (kare, dikey, hikaye PNG) üretir. Kullanıcı "reklam yap", "gönderi hazırla", "story hazırla", "kampanya görseli" dediğinde kullan.
+---
+
+# Reklam görseli oluşturma (ücretsiz)
+
+1. `reklam/marka.json` dosyasını oku. Telefon hâlâ `5XX` gibi yer tutucuysa kullanıcıyı uyar ve gerçek numarayı iste.
+2. Kullanıcıdan şunları kısaca öğren (bilmiyorsa sen öner, onaya sun): hedef kitle ve dil (TR, EN, DE, RU...), ana mesaj, varsa fiyat/kampanya. Onaylanmamış vaat yazma.
+3. `reklam/reklamlar/<kisa-ad>.json` dosyası oluştur (örnek: `reklam/reklamlar/ornek-havalimani.json`). Alanlar: ust_yazi, baslik (en fazla ~6 kelime), alt_baslik, maddeler (en fazla 3), fiyat (boş bırakılabilir), buton, gorsel (`gorseller/` içindeki dosya veya boş).
+4. Çalıştır: `node reklam/uret.js <kisa-ad>` → `reklam/cikti/` altına `-kare` (1080x1080), `-dikey` (1080x1350), `-hikaye` (1080x1920) PNG'leri çıkar.
+5. En az bir görseli Read ile açıp kontrol et (taşan yazı, Türkçe karakter). Sorun varsa metni kısalt, yeniden üret.
+6. Görselleri SendUserFile ile kullanıcıya gönder. Yanına hazır gönderi metni (caption) ve 5-10 hashtag yaz, istenen dillerde.
+7. Yedekle skill'i ile GitHub'a gönder.
+
+Notlar:
+- Birden çok dil istenirse her dil için ayrı JSON (ör. `yaz-kampanya-en.json`, `yaz-kampanya-de.json`).
+- Fotoğraf gerekiyorsa: kullanıcının kendi araç fotoğrafları en iyisi; yoksa ücretsiz ve ticari kullanıma izinli kaynaklar (Pexels, Unsplash) öner, lisansını belirt.
+- Tasarım değişikliği gerekirse `reklam/sablon/reklam.html` düzenlenir.
