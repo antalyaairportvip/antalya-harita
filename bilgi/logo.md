@@ -50,3 +50,17 @@ Durum: kullanıcı F1'i seçti (bkz. 6. tur). Sonra: şeffaf PNG, siyah/beyaz ze
 Kullanıcı: F1 (Cinzel Decorative) seçildi. TÜRSAB numarası silindi, kırmızı banda site adresi yazıldı (ANTALYAAIRPORTVIP.COM). Arka plan yok (şeffaf). Alt yazılar da altın renginde (her zeminde görünsün diye).
 Dosyalar: `reklam/logo/logo-F1-seffaf.png` (şeffaf), `logo-F1-seffaf.svg`, önizleme `logo-taslak-6.png`, betik `taslaklar-6.js`.
 Durum: kullanıcının onayı bekleniyor. Onaydan sonra: profil resmi dosyası, `reklam/marka.json` logo alanı, reklam şablonlarına ekleme.
+
+## 7. tur (2026-12-11) — F1'e benzer seçenekler
+Kullanıcı seçebilmek için F1'e benzer kombinasyonlar istedi. Dosya: `reklam/logo/logo-taslak-7.png` (betik `taslaklar-7.js`).
+
+| Kod | Fark |
+|---|---|
+| V1 | Mevcut F1 (karşılaştırma) |
+| V2 | Kurdele bant (uçları çatallı) |
+| V3 | Yeni taç: kırmızı taşlı, haçlı |
+| V4 | Defne dalları |
+| V5 | Yeni taç + kurdele + defne |
+| V6 | Kabartma parlak altın + yeni taç + kurdele |
+
+Durum: kullanıcının seçimi bekleniyor.
