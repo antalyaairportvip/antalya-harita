@@ -64,3 +64,8 @@ Kullanıcı seçebilmek için F1'e benzer kombinasyonlar istedi. Dosya: `reklam/
 | V6 | Kabartma parlak altın + yeni taç + kurdele |
 
 Durum: kullanıcının seçimi bekleniyor.
+
+## 8. tur (2026-12-11) — alt yazı kaldırıldı
+Kullanıcı: üstteki görsel (taç + VIP + bant) güzel; altına "Antalya Airport VIP Transfer" yazmaya gerek yok; farklı kombinasyonlar denemeye devam.
+Dosya: `reklam/logo/logo-taslak-8.png` (betik `taslaklar-8.js`). W1 sade · W2 kurdele+yeni taç · W3 defne+kurdele · W4 parlak kabartma · W5 kırmızı taşlı taç+çift çizgi bant · W6 yeni taç+defne · W7 hepsi (en gösterişli) · W8 kırmızı taşlı taç+kurdele+çift çizgi.
+Durum: kullanıcının seçimi bekleniyor.
