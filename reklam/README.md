@@ -9,3 +9,5 @@ Tamamen ücretsiz: görseller bilgisayarda bir tarayıcıyla çizilip PNG olarak
 - `cikti/` → hazır PNG'ler (GitHub'dan indirilebilir)
 
 Üretmek için: `node reklam/uret.js` (hepsi) veya `node reklam/uret.js ornek-havalimani` (tek reklam).
+
+Video (Reels/Story): `node reklam/video.js ornek-karsilama` → `reels/` içindeki tarifi okur, `cikti/` içine MP4 yazar. Fotoğraf/videolar `medya/` içinde (asılları Google Drive'da).

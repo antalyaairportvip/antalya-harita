@@ -8,8 +8,8 @@ Kaynaklar (kullanıcının önceki Claude çalışmaları, 2026-12-11'de okundu)
 - Firma: Antalya Airport VIP — Adinden Turizm, TÜRSAB No: 13848 [S][T]
 - Site: antalyaairportvip.com (rezervasyon formu WhatsApp mesajı açar) [S]
 - Instagram: @antalyaairportv.i.p (kullanıcı onayladı) [T]
-- WhatsApp: +90 543 344 20 72 [S][V]  — DİKKAT: [T] görselinde +90 507 208 32 33 yazıyor. Hangisi doğru, kullanıcıya SORULDU (2026-12-11).
-- Telegram: bulunamadı, kullanıcıya soruldu.
+- WhatsApp VE Telegram numarası (tek numara): +90 543 344 20 72 — TÜM reklamlarda bu kullanılır, başka numara YOK (kullanıcı kararı 2026-12-11)
+- Telegram kullanıcı adı: @Antalyaairportvip (kullanıcı verdi 2026-12-11)
 - Diller: TR, EN, DE, RU [S]
 - Araçlar: Mercedes Vito (1–6 kişi), Mercedes Sprinter (7–11), midibüs (12–20, fiyat sorulur) [V]; deri koltuk, ambiyans ışığı, ekran [S]
 - Logo: taslaklar var [L], kesin seçilmiş logo dosyası yok.

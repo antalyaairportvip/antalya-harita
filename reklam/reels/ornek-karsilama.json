@@ -1,0 +1,9 @@
+{
+  "_not": "Örnek: henüz fotoğraf yok, marka zemini kullanılıyor. Fotoğraflar gelince 'medya' alanına medya/dosya.jpg yazılır.",
+  "sahneler": [
+    { "medya": "", "sure": 3, "baslik": "Antalya'ya *hoş geldiniz*", "alt": "Kapıdan çıktığınız anda şoförünüz isminizle orada." },
+    { "medya": "", "sure": 3, "baslik": "Fiyat *araç başı*", "alt": "Lara 40 € · Belek 50 € · Side 55 €" },
+    { "medya": "", "sure": 3, "baslik": "Rötarda bekleme *ücretsiz*", "alt": "Ödeme araçta, ön ödeme yok." },
+    { "kapanis": true, "sure": 3.5, "baslik": "Antalya Havalimanı *VIP Transfer*", "buton": "WhatsApp ile rezervasyon" }
+  ]
+}

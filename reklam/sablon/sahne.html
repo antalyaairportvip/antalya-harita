@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../fontlar/fontlar.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; background: transparent; overflow: hidden; }
+  body { font-family: "Montserrat", sans-serif; color: var(--yazi); }
+  /* Video sahnesinin üstüne binen yazı katmanı (arkası saydam) */
+  .katman { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 150px 80px 300px; }
+  .katman::before { content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, transparent 22%, transparent 48%, rgba(0,0,0,.82) 100%); }
+  .marka { font-size: 26px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+  .marka small { display: block; font-size: 15px; letter-spacing: .26em; opacity: .75; margin-top: 6px; }
+  .yazi { display: flex; flex-direction: column; gap: 22px; }
+  h1 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 120px; line-height: .98; text-wrap: balance; text-shadow: 0 4px 24px rgba(0,0,0,.5); }
+  h1 em { font-style: normal; color: var(--vurgu); }
+  p { font-size: 44px; line-height: 1.3; font-weight: 500; text-shadow: 0 2px 14px rgba(0,0,0,.6); text-wrap: pretty; }
+  /* Kapanış kartı: arka plan dolu */
+  .kapanis { background: radial-gradient(circle at 80% 8%, color-mix(in srgb, var(--vurgu) 30%, var(--ana)) 0%, var(--ana) 55%); }
+  .kapanis .katman { justify-content: center; align-items: center; text-align: center; gap: 60px; padding: 150px 80px 300px; }
+  .kapanis .katman::before { display: none; }
+  .kapanis .cerceve { position: absolute; inset: 24px; border: 1px solid color-mix(in srgb, var(--vurgu) 40%, transparent); border-radius: 4px; }
+  .kapanis h1 { font-size: 104px; }
+  .kapanis .yazi { align-items: center; }
+  .buton { align-self: center; margin-top: 20px; background: var(--vurgu); color: var(--ana); font-size: 40px; font-weight: 800; padding: 28px 52px; border-radius: 18px; }
+  .ilet { display: flex; flex-direction: column; gap: 14px; font-size: 38px; font-weight: 500; }
+  .ilet b { color: var(--vurgu); font-weight: 700; display: block; font-size: 28px; letter-spacing: .2em; }
+  .ilet .kucuk { font-size: 30px; opacity: .85; }
+</style>
+</head>
+<body>
+<div class="katman" id="k">
+  <div class="marka" id="marka" lang="en"></div>
+  <div class="yazi"><h1 id="baslik"></h1><p id="alt"></p></div>
+</div>
+<script>
+  window.doldur = (m, s) => {
+    const st = document.documentElement.style;
+    st.setProperty('--ana', m.renk_ana); st.setProperty('--vurgu', m.renk_vurgu); st.setProperty('--yazi', m.renk_yazi);
+    const marka = document.getElementById('marka');
+    marka.textContent = m.firma;
+    const sm = document.createElement('small'); sm.lang = 'tr'; sm.textContent = m.alt_firma || ''; marka.appendChild(sm);
+    // *kelime* yazılırsa altın renkte gösterilir
+    const vurgula = (el, t) => { (t || '').split(/(\*[^*]+\*)/).forEach(p => { if (/^\*.+\*$/.test(p)) { const e = document.createElement('em'); e.textContent = p.slice(1, -1); el.appendChild(e); } else el.append(p); }); };
+    vurgula(document.getElementById('baslik'), s.baslik);
+    const alt = document.getElementById('alt'); alt.textContent = s.alt || ''; if (!s.alt) alt.style.display = 'none';
+    if (s.kapanis) {
+      document.body.className = 'kapanis';
+      const k = document.getElementById('k');
+      k.insertAdjacentHTML('afterbegin', '<div class="cerceve"></div>');
+      const b = document.createElement('div'); b.className = 'buton'; b.textContent = s.buton || 'Rezervasyon'; k.querySelector('.yazi').appendChild(b);
+      const il = document.createElement('div'); il.className = 'ilet';
+      const tel = document.createElement('div'); const bb = document.createElement('b'); bb.textContent = 'WHATSAPP · TELEGRAM'; tel.append(bb, m.telefon);
+      il.append(tel);
+      [m.web, 'Instagram ' + m.instagram, 'Telegram ' + m.telegram].forEach(t => { const d = document.createElement('div'); d.className = 'kucuk'; d.textContent = t; il.appendChild(d); }); k.appendChild(il);
+    }
+  };
+</script>
+</body>
+</html>

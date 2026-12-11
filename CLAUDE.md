@@ -6,7 +6,8 @@
 - Sadece ücretsiz araçlar kullan. Ücretli bir şey gerekirse önce sor, ücretsiz alternatif öner.
 - Reklamda, kullanıcının onaylamadığı vaat (fiyat, ücretsiz hizmet vb.) kullanma; emin değilsen sor.
 - Her çalışmanın sonunda değişiklikleri commit edip GitHub'a gönder (yedek): `.claude/skills/yedekle/SKILL.md`.
-- Reklam üretimi: `.claude/skills/reklam-olustur/SKILL.md`.
+- Reklam üretimi (resim): `.claude/skills/reklam-olustur/SKILL.md`; Reels/Story videosu: `.claude/skills/reels-olustur/SKILL.md`.
+- İletişim bilgileri SABİT: WhatsApp/Telegram +90 543 344 20 72, Telegram @Antalyaairportvip, Instagram @antalyaairportv.i.p, antalyaairportvip.com. Başka numara kullanma.
 - `betik/` ve `.github/workflows/harita.yml` sitenin harita verisidir; reklam işleri için dokunma.
 
 ## Bilgi dizini (her şeyi aramak yerine önce buraya bak)
@@ -18,4 +19,5 @@ Claude hafızasına (memory) not yazma. Öğrenilen her bilgiyi aşağıdaki ba�
 | Reklamda hangi vaatler kullanılabilir | `bilgi/onaylar.md` |
 | Daha önce hangi reklamlar yapıldı, Instagram/Facebook paylaşım kuralları, etiketler | `bilgi/reklam-gecmisi.md` |
 | Bekleyen işler ve kullanıcı kararları | `bilgi/yapilacaklar.md` |
+| Fotoğraf/video listesi, Drive klasörü | `bilgi/medya.md` |
 | Reklamdaki renk/iletişim ayarları | `reklam/marka.json` |

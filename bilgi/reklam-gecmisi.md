@@ -3,6 +3,7 @@ En yenisi en üstte. Önceki Claude sohbetlerinde yapılanlar kaynak linkiyle (b
 
 | Tarih | Ne | Dil | Durum |
 |---|---|---|---|
+| 2026-12-11 | `reklam/reels/ornek-karsilama.json` – 12 sn Reels/Story, fotoğrafsız (marka zemini) | TR | Deneme, fotoğraf bekleniyor |
 | 2026-12-11 | `reklam/reklamlar/ornek-havalimani.json` – havalimanı transferi, fiyatlı | TR | Hazır (marka stiliyle) |
 | 2026-12-11 | `reklam/reklamlar/ornek-english.json` – aynı reklam | EN | Hazır |
 | 2026-12-11 | 6 valiz videosu için Instagram+Facebook metinleri ve paylaşım takvimi (14–25 Aralık) [V] | TR+EN satır | Önceki sohbet |

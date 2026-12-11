@@ -38,7 +38,19 @@
   .alt-bant { display: flex; flex-direction: column; gap: 26px; }
   .buton { align-self: flex-start; background: var(--vurgu); color: var(--ana);
            font-size: 38px; font-weight: 800; padding: 26px 48px; border-radius: 18px; }
-  .iletisim { display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 30px; font-weight: 500; opacity: 0.9; }
+  .iletisim { display: flex; flex-direction: column; gap: 8px; font-size: 30px; font-weight: 500; opacity: 0.9; }
+  .iletisim b { font-weight: 700; color: var(--vurgu); }
+  .iletisim .kucuk { font-size: 24px; opacity: 0.85; }
+  /* Kare boyut: yer dar, her şey biraz küçük */
+  .kare .kart { padding: 64px 72px; }
+  .kare h1 { font-size: 88px; }
+  .kare .orta { gap: 18px; }
+  .kare .alt { font-size: 32px; }
+  .kare li { font-size: 30px; }
+  .kare ul { gap: 8px; }
+  .kare .fiyat { font-size: 34px; }
+  .kare .buton { font-size: 32px; padding: 20px 40px; }
+  .kare .alt-bant { gap: 18px; }
   /* Hikaye (dikey) boyutu */
   .hikaye .kart { padding: 120px 80px 200px; }
   .hikaye h1 { font-size: 136px; }
@@ -83,7 +95,9 @@
     (r.maddeler || []).forEach(t => { const li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
     if (!(r.maddeler || []).length) ul.style.display = 'none';
     const il = document.getElementById('iletisim');
-    [m.telefon && ('WhatsApp ' + m.telefon), m.web, m.instagram].filter(Boolean).forEach(t => { const sp = document.createElement('span'); sp.textContent = t; il.appendChild(sp); });
+    const satir = (t, cls, vurgu) => { const d = document.createElement('div'); if (cls) d.className = cls; if (vurgu) { const b = document.createElement('b'); b.textContent = vurgu; d.appendChild(b); d.append(' '); } d.append(t); il.appendChild(d); };
+    if (m.telefon) satir(m.telefon, '', 'WhatsApp · Telegram');
+    satir([m.web, m.instagram && ('IG ' + m.instagram), m.telegram && ('TG ' + m.telegram)].filter(Boolean).join('   ·   '), 'kucuk');
   };
 </script>
 </body>
