@@ -6,7 +6,7 @@ description: Antalya Airport VIP için Instagram/Facebook/TikTok reklam görseli
 # Reklam görseli oluşturma (ücretsiz)
 
 1. `bilgi/firma.md`, `bilgi/onaylar.md` ve `reklam/marka.json` dosyalarını oku. Sadece ONAYLI vaatleri kullan. Telefon hâlâ `5XX` gibi yer tutucuysa kullanıcıyı uyar ve gerçek numarayı iste.
-2. Kullanıcıdan şunları kısaca öğren (bilmiyorsa sen öner, onaya sun): hedef kitle ve dil (TR, EN, DE, RU...), ana mesaj, varsa fiyat/kampanya. Onaylanmamış vaat yazma.
+2. Kullanıcıdan şunları kısaca öğren (bilmiyorsa sen öner, onaya sun): hedef kitle ve dil (TR, EN, DE, RU...), ana mesaj, varsa kampanya. FİYAT: her reklam için kullanıcıya sor (bilgi/firma.md tablosunu öneri olarak gösterebilirsin); cevap yoksa `fiyat` alanını boş bırak. Üzerinde fiyat yazan görseli (bilgi/medya.md → hazır ilan) fiyatlı haliyle kullanma: aynı bölgenin yazısız fotoğrafını seç veya fiyatı kırp. Onaylanmamış vaat yazma.
 3. `reklam/reklamlar/<kisa-ad>.json` dosyası oluştur (örnek: `reklam/reklamlar/ornek-havalimani.json`). Alanlar: ust_yazi, baslik (en fazla ~6 kelime), alt_baslik, maddeler (en fazla 3), fiyat (boş bırakılabilir), buton, gorsel (`gorseller/` içindeki dosya veya boş).
 4. Çalıştır: `node reklam/uret.js <kisa-ad>` → `reklam/cikti/` altına `-kare` (1080x1080), `-dikey` (1080x1350), `-hikaye` (1080x1920) PNG'leri çıkar.
 5. En az bir görseli Read ile açıp kontrol et (taşan yazı, Türkçe karakter). Sorun varsa metni kısalt, yeniden üret.

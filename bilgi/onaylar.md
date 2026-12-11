@@ -17,3 +17,5 @@ Listede olmayan bir vaadi reklamda kullanmadan önce kullanıcıya sor.
 | Şoförler Türkçe ve İngilizce konuşur | ONAYLI | V |
 | TÜRSAB kayıtlı acenta (13848) | ONAYLI | S |
 | Günlük tur fiyatı / rotası | SORULACAK | V'de fiyat yazılmadı |
+
+**Fiyat kuralı (2026-12-11):** Reklamdaki fiyatı her reklam için kullanıcı verir. Görsellerdeki eski fiyatlar ve fiyat tablosu otomatik kullanılmaz; tablo sadece öneri olarak gösterilip onaylatılır. Fiyat gelmezse reklam fiyatsız yapılır.

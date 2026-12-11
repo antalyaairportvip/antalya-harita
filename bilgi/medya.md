@@ -1,5 +1,7 @@
 # Medya kataloğu (fotoğraf ve videolar)
 
+**FİYAT KURALI (kullanıcı kararı, 2026-12-11):** Görsellerin üzerinde yazan fiyatlar reklamda KULLANILMAZ; o fiyatlar silinir/kırpılır ya da aynı bölgenin yazısız fotoğrafı (`bolge/`) kullanılır. Her yeni reklamın fiyatını kullanıcı o reklam için yeniden verir; fiyat verilmezse reklam fiyatsız hazırlanır.
+
 ## Nerede?
 - **Asıllar Google Drive'da** (kullanıcının klasörü): "Antalya Airport VIP - Reklam Medya"
   - Klasör ID: `1BCk54_Z_N8Y0iMx3bNcnQTgYKH7_CwE0`
@@ -59,7 +61,7 @@ Not: Drive'da 2019–2020'den kişisel fotoğraflar da var; bunlar reklamda KULL
 | `video/KULLANMA-cizgi-film-tom-jerry-8sn.mp4` | `1EaAKi4L_0VMdlgaJsNl-cSATkJ2ZFsJ8` | 2025-05-23 (video) | VİDEO 8 sn: Tom & Jerry çizgi filmi + kırmızı iç mekân — TELİF: reklamda KULLANMA |
 | `video/KULLANMA-pixar-tarzi-cocuk-7sn.mp4` | `1XXuzQgWVGzhZufHvRu6SbKaEdD0jBBJu` | lv_7448… (video) | VİDEO 7 sn: Pixar tarzı çocuk karakter, tablette Vito — TELİF riski: KULLANMA |
 
-## Hazır ilanlar (üzerinde yazı/fiyat VAR — olduğu gibi paylaşmadan önce fiyatı kontrol et) — 11 dosya
+## Hazır ilanlar (üzerinde yazı/fiyat VAR — fiyatlı haliyle KULLANMA, aşağıdaki fiyat kuralına bak) — 11 dosya
 
 | Ad (`reklam/medya/`) | Drive ID | Drive'daki adı | Ne gösteriyor / not |
 |---|---|---|---|
@@ -147,8 +149,7 @@ Drive bağlantısı en fazla 10 MB indirebiliyor. Kullanıcıdan daha küçük (
 | `1a0h_7wrcscpDSVYsRX4K1k5Ve_YOtclT` | 2025-05-18-135441 | 11.8 MB |
 
 ## Dikkat edilecekler (kullanıcıya soruldu)
-- Hazır ilanlardaki fiyatlar fiyat tablosuyla (bilgi/firma.md) karşılaştırılmalı: **Alanya ilanında 100 €, tabloda 85/90 €**.
-- **Evrenseki** fiyat tablosunda yok (ilanda "50 €'dan başlayan").
+- Hazır ilanlardaki fiyatlar kullanılmaz (fiyat kuralı). Fiyatlı bölge ilanları yerine `bolge/` klasöründeki yazısız fotoğrafları kullan.
 - `hazir-ilan/havalimani-aile-vito-wifi.jpg`: "ücretsiz WiFi, içecek ve atıştırmalık" yazıyor — bilgi/onaylar.md'de ONAYLI DEĞİL.
 - `arac/sprinter-vip-bej-koltuk.jpg`: internetten alınmış olabilir; firmanın kendi aracı mı belli değil.
 - Bölge fotoğrafları internetten; ikisinde başka sitenin filigranı var (olimpos, merkez). Bunlarda filigranlı köşeyi kırp ya da kullanma.
