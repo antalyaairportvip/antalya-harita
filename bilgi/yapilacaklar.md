@@ -4,12 +4,14 @@
 - 2026-12-11: Meta geliştirici kaydı yarıda kaldı (yeni cihaz / çok fazla deneme). 1–2 gün sonra TEKRAR denenecek → bilgi/paylasim.md "Deneme 1". Başarınca bu maddeyi sil.
 
 ## Liste
-- [ ] YENİ LOGO birlikte tasarlanacak (bilgi/logo.md)
+- [x] YENİ LOGO tamamlandı ve onaylandı (2026-12-11) → `reklam/logo/logo-son-seffaf.png`; tüm reklam ve reels'te otomatik kullanılır (bilgi/logo.md)
 - [x] Araç fotoğrafları geldi (bilgi/medya.md → arac/, ic-mekan/). Sprinter fotoğrafı internetten → kullanılmaz. Gerçek Sprinter fotoğrafı istenebilir
 - [ ] Almanca ve Rusça reklamlar (Rusça için Kiril yazı tipi dosyası eklenmeli)
 
 - [ ] Instagram/Facebook paylaşımı: hesaplar bağlı ✔, geliştirici kaydı yarıda kaldı (yukarıdaki HATIRLAT) (bilgi/paylasim.md)
-- [ ] Logo: kullanıcı A/B/C/D seçecek (bilgi/logo.md)
+- [ ] İlk Reels "havalimani-karsilama" hazır → kullanıcı onayı ve paylaşım bekleniyor (API yoksa Meta Business Suite'ten elle)
+- [ ] Sıradaki içerik: Side hikayesi, bölge reklamları (Belek, Kemer, Alanya…)
+- [ ] İstenirse yuvarlak profil resmi (siyah zeminli logo)
 - [ ] 10 MB'tan büyük 4 video indirilemedi → küçültülmüş hali istendi (bilgi/medya.md)
 
 # Kullanıcının verdiği kararlar
@@ -22,4 +24,5 @@
 - Side, Çolaklı, Evrenseki, Ilıca, Kumköy → hepsi "Side" reklamında (2026-12-11)
 - Araçta ücretsiz Wi-Fi, içecek ve atıştırmalık var, reklamda kullanılabilir (2026-12-11)
 - Reklamlar Instagram ve Facebook'ta HİKAYE ve REELS olarak paylaşılacak; Claude metin+etiket hazırlar, onay alır, onaydan sonra paylaşır (2026-12-11)
+- Yeni logo (taçlı altın VIP + kırmızı bantta küçük harfle site adresi, şeffaf) bundan sonraki BÜTÜN tasarımlarda kullanılır (2026-12-11)
 - Tüm reklamlarda iletişim: WhatsApp/Telegram +90 543 344 20 72, Telegram @Antalyaairportvip, Instagram @antalyaairportv.i.p, antalyaairportvip.com (2026-12-11)

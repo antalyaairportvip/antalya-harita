@@ -3,6 +3,7 @@ En yenisi en üstte. Önceki Claude sohbetlerinde yapılanlar kaynak linkiyle (b
 
 | Tarih | Ne | Dil | Durum |
 |---|---|---|---|
+| 2026-12-11 | `reklam/reels/havalimani-karsilama.json` – 17,5 sn Reels: tabela → Vito → kırmızı iç mekân → Vito → kapanış (yeni logo, fiyatsız, siteye yönlendirir) | TR | Hazır, paylaşım onayı bekleniyor |
 | 2026-12-11 | `reklam/reels/ornek-karsilama.json` – 12 sn Reels/Story, fotoğrafsız (marka zemini) | TR | Deneme, fotoğraf bekleniyor |
 | 2026-12-11 | `reklam/reklamlar/ornek-havalimani.json` – havalimanı transferi, fiyatlı | TR | Hazır (marka stiliyle) |
 | 2026-12-11 | `reklam/reklamlar/ornek-english.json` – aynı reklam | EN | Hazır |

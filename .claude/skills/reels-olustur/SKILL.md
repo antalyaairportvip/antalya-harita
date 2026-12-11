@@ -17,3 +17,4 @@ Notlar:
 - Story = 1080x1920, en fazla 60 sn/parça. Reels = aynı boyut; ilk 2 saniye en dikkat çekici sahne olsun.
 - Yazılar alt üçte birde; üst 150 px ve alt 300 px'e önemli yazı koyma (Instagram düğmeleri orada).
 - GitHub'a sadece `cikti/` içindeki bitmiş videolar gider; 100 MB'ı geçen dosya gönderilemez (geçerse CRF'yi yükselt).
+- LOGO: Bütün tasarımlarda yeni logo kullanılır (`reklam/logo/logo-son-seffaf.png`, reklam boyu `logo-son-reklam.png`). `reklam/marka.json` "logo" alanı dolu olduğu için şablonlar onu kendiliğinden koyar; elle başka logo/yazı ekleme. Ayrıntı: `bilgi/logo.md`.

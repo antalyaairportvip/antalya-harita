@@ -13,6 +13,8 @@
     background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, transparent 22%, transparent 48%, rgba(0,0,0,.82) 100%); }
   .marka { font-size: 26px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
   .marka small { display: block; font-size: 15px; letter-spacing: .26em; opacity: .75; margin-top: 6px; }
+  .marka img { height: 170px; display: block; filter: drop-shadow(0 4px 14px rgba(0,0,0,.6)); }
+  .kapanis .marka img { height: 300px; }
   .yazi { display: flex; flex-direction: column; gap: 22px; }
   h1 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 120px; line-height: .98; text-wrap: balance; text-shadow: 0 4px 24px rgba(0,0,0,.5); }
   h1 em { font-style: normal; color: var(--vurgu); }
@@ -40,8 +42,9 @@
     const st = document.documentElement.style;
     st.setProperty('--ana', m.renk_ana); st.setProperty('--vurgu', m.renk_vurgu); st.setProperty('--yazi', m.renk_yazi);
     const marka = document.getElementById('marka');
-    marka.textContent = m.firma;
-    const sm = document.createElement('small'); sm.lang = 'tr'; sm.textContent = m.alt_firma || ''; marka.appendChild(sm);
+    let resim = null;
+    if (m.logo) { resim = new Image(); resim.src = /^(data:|https?:|file:)/.test(m.logo) ? m.logo : '../' + m.logo; resim.alt = m.firma; marka.appendChild(resim); }
+    else { marka.textContent = m.firma; const sm = document.createElement('small'); sm.lang = 'tr'; sm.textContent = m.alt_firma || ''; marka.appendChild(sm); }
     // *kelime* yazılırsa altın renkte gösterilir
     const vurgula = (el, t) => { (t || '').split(/(\*[^*]+\*)/).forEach(p => { if (/^\*.+\*$/.test(p)) { const e = document.createElement('em'); e.textContent = p.slice(1, -1); el.appendChild(e); } else el.append(p); }); };
     vurgula(document.getElementById('baslik'), s.baslik);
@@ -50,12 +53,14 @@
       document.body.className = 'kapanis';
       const k = document.getElementById('k');
       k.insertAdjacentHTML('afterbegin', '<div class="cerceve"></div>');
+      if (resim) k.insertBefore(marka, k.querySelector('.yazi'));
       const b = document.createElement('div'); b.className = 'buton'; b.textContent = s.buton || 'Rezervasyon'; k.querySelector('.yazi').appendChild(b);
       const il = document.createElement('div'); il.className = 'ilet';
       const tel = document.createElement('div'); const bb = document.createElement('b'); bb.textContent = 'WHATSAPP · TELEGRAM'; tel.append(bb, m.telefon);
       il.append(tel);
       [m.web, 'Instagram ' + m.instagram, 'Telegram ' + m.telegram].forEach(t => { const d = document.createElement('div'); d.className = 'kucuk'; d.textContent = t; il.appendChild(d); }); k.appendChild(il);
     }
+    return resim ? resim.decode().catch(() => {}) : null;
   };
 </script>
 </body>

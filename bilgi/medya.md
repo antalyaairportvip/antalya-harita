@@ -156,5 +156,8 @@ Drive bağlantısı en fazla 10 MB indirebiliyor. Kullanıcıdan daha küçük (
 ## Nerede kullanıldı
 | Dosya | Reklam |
 |---|---|
-| (henüz yok) | |
+| `havalimani/welcome-to-antalya-tabela-gece.jpg` | Reels havalimani-karsilama (2026-12-11) |
+| `video/vito-otel-onu-aksam-8sn-yatay.mp4` | Reels havalimani-karsilama |
+| `ic-mekan/vito-kirmizi-isik-ekran-su.jpg` | Reels havalimani-karsilama |
+| `arac/vito-maybach-dag-nehir-yatay.jpg` | Reels havalimani-karsilama |
 

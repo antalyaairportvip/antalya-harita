@@ -17,3 +17,4 @@ Notlar:
 - Birden çok dil istenirse her dil için ayrı JSON (ör. `yaz-kampanya-en.json`, `yaz-kampanya-de.json`).
 - Fotoğraf gerekiyorsa: kullanıcının kendi araç fotoğrafları en iyisi; yoksa ücretsiz ve ticari kullanıma izinli kaynaklar (Pexels, Unsplash) öner, lisansını belirt.
 - Tasarım değişikliği gerekirse `reklam/sablon/reklam.html` düzenlenir.
+- LOGO: Bütün tasarımlarda yeni logo kullanılır (`reklam/logo/logo-son-seffaf.png`, reklam boyu `logo-son-reklam.png`). `reklam/marka.json` "logo" alanı dolu olduğu için şablonlar onu kendiliğinden koyar; elle başka logo/yazı ekleme. Ayrıntı: `bilgi/logo.md`.

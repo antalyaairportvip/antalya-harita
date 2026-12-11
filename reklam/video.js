@@ -30,7 +30,7 @@ const ff = (args) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args
     // 1) Yazı katmanını saydam PNG olarak çiz
     const sayfa = await tarayici.newPage({ viewport: { width: W, height: H } });
     await sayfa.goto('file://' + path.join(KOK, 'sablon', 'sahne.html'));
-    await sayfa.evaluate(([m, ss]) => window.doldur(m, ss), [marka, s]);
+    await sayfa.evaluate(async ([m, ss]) => { await window.doldur(m, ss); }, [marka, s]);
     await sayfa.evaluate(() => document.fonts.ready);
     const katman = path.join(gecici, `k${i}.png`);
     await sayfa.screenshot({ path: katman, omitBackground: !s.kapanis });

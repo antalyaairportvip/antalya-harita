@@ -1,0 +1,36 @@
+{
+  "_not": "İlk gerçek Reels (2026-12-11): havalimanında karşılama. Fiyatsız, siteye yönlendirir. Sadece ONAYLI vaatler.",
+  "sahneler": [
+    {
+      "medya": "medya/havalimani/welcome-to-antalya-tabela-gece.jpg",
+      "sure": 3,
+      "baslik": "Antalya'ya *hoş geldiniz*",
+      "alt": "Kapıdan çıktığınız anda şoförünüz isminizle orada."
+    },
+    {
+      "medya": "medya/video/vito-otel-onu-aksam-8sn-yatay.mp4",
+      "baslangic": 1,
+      "sure": 3.5,
+      "baslik": "Özel araç, *paylaşımsız*",
+      "alt": "Siyah Mercedes Vito ile otelinizin kapısına kadar."
+    },
+    {
+      "medya": "medya/ic-mekan/vito-kirmizi-isik-ekran-su.jpg",
+      "sure": 3.5,
+      "baslik": "Araçta *ücretsiz* ikram",
+      "alt": "Wi-Fi, içecek ve atıştırmalık bizden."
+    },
+    {
+      "medya": "medya/arac/vito-maybach-dag-nehir-yatay.jpg",
+      "sure": 3.5,
+      "baslik": "Rötarda bekleme *ücretsiz*",
+      "alt": "Sabit fiyat, ön ödeme yok, ödeme araçta."
+    },
+    {
+      "kapanis": true,
+      "sure": 4,
+      "baslik": "Antalya Havalimanı *VIP Transfer*",
+      "buton": "Rezervasyon: antalyaairportvip.com"
+    }
+  ]
+}
