@@ -76,5 +76,5 @@ Kullanıcı: W1 tasarımı + W7'deki taç şekli (taçtaki artı/haç işareti Y
 - Reklam boyu (800 px): `reklam/logo/logo-son-reklam.png` → `reklam/marka.json` "logo" alanında, şablonda 150 px yüksekliğinde.
 - SVG: `reklam/logo/logo-son.svg` (yazılar Cinzel / Cinzel Decorative fontuyla; font yoksa PNG kullan)
 - Önizleme: `reklam/logo/logo-son-onizleme.png`; betik: `reklam/logo/logo-son.js`
-- Yapı: kırmızı taşlı taç (I harfinin noktası gibi) + altın "VIP" (Cinzel Decorative 900) + bitişik kırmızı bant, içinde altın "ANTALYAAIRPORTVIP.COM". Alt yazı yok.
+- Yapı: kırmızı taşlı taç (I harfinin noktası gibi) + altın "VIP" (Cinzel Decorative 900) + bitişik kırmızı bant, içinde altın "antalyaairportvip.com" (küçük harf, Cormorant Garamond 600; kullanıcı isteği). Alt yazı yok.
 - Henüz yok: yuvarlak profil resmi (istenirse siyah zeminli ayrı dosya yapılır).

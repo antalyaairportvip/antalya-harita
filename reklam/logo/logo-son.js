@@ -1,7 +1,7 @@
 // SON LOGO (2026-12-11): W1 tasarımı + W7'nin kırmızı taşlı tacı (haçsız), şeffaf zemin, bantta site adresi.
 // Çıktı: logo-son-seffaf.png (şeffaf, yüksek çözünürlük), logo-son.svg, önizleme (argv[2]).
 const fs=require('fs'),path=require('path');
-const SITE='ANTALYAAIRPORTVIP.COM';
+const SITE='antalyaairportvip.com';
 const tac=(id)=>`<path d="M-52 16 L-60 -26 L-36 -4 L-26 -36 L-12 -8 L0 -44 L12 -8 L26 -36 L36 -4 L60 -26 L52 16 Z"/><rect x="-54" y="16" width="108" height="15" rx="3"/>
 <circle cx="-60" cy="-30" r="5.5"/><circle cx="-26" cy="-40" r="5.5"/><circle cx="26" cy="-40" r="5.5"/><circle cx="60" cy="-30" r="5.5"/><circle cx="0" cy="-49" r="6.5"/>
 <g fill="url(#r${id})" stroke="#F6DFA6" stroke-width="1"><circle cx="-34" cy="23.5" r="4.5"/><circle cx="0" cy="23.5" r="5"/><circle cx="34" cy="23.5" r="4.5"/><ellipse cx="0" cy="-14" rx="5" ry="7"/></g>`;
@@ -13,14 +13,14 @@ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 70 310 232" data-s="
 <g class="tac" fill="${g}">${tac(id)}</g>
 <text class="vip" x="250" y="250" text-anchor="middle" font-family="Cinzel Decorative" font-weight="900" font-size="140" fill="${g}">VIP</text>
 <rect class="bant" x="150" y="250" width="200" height="40" fill="url(#r${id})" stroke="${g}" stroke-width="2"/>
-<text class="bantyazi" x="250" y="277" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="14" fill="${g}" letter-spacing="1.5">${SITE}</text></svg>`};
+<text class="bantyazi" x="250" y="277" text-anchor="middle" font-family="Cormorant Garamond" font-weight="600" font-size="14" fill="${g}" letter-spacing="1">${SITE}</text></svg>`};
 const duzenle=`for(const s of document.querySelectorAll('svg[data-s]')){
  const t=s.querySelector('.vip'); const bb=t.getBBox(); const iE=t.getExtentOfChar(1);
  const base=250; const ix=iE.x+iE.width/2; const stem=iE.width;
  const capTop=base-140*0.70; const sc=Math.max(0.42,stem*1.6/112);
  s.querySelector('.tac').setAttribute('transform','translate('+ix+' '+(capTop-5-31*sc)+') scale('+sc+')');
  const bw=bb.width+16; const bant=s.querySelector('.bant'); bant.setAttribute('x',250-bw/2); bant.setAttribute('width',bw); bant.setAttribute('y',base);
- const by=s.querySelector('.bantyazi'); const L=by.getComputedTextLength(); const f=14*(bw-18)/L; by.setAttribute('font-size',f); by.setAttribute('letter-spacing',1.5*f/14); by.setAttribute('y',base+20+f*0.36);
+ const by=s.querySelector('.bantyazi'); const L=by.getComputedTextLength(); const f=Math.min(30,14*(bw-22)/L); by.setAttribute('font-size',f); by.setAttribute('letter-spacing',f/14); by.setAttribute('y',base+20+f*0.27);
  const b=s.getBBox(),p=6; s.setAttribute('viewBox',(b.x-p)+' '+(b.y-p)+' '+(b.width+2*p)+' '+(b.height+2*p));}`;
 const dama='background-color:#fff;background-image:linear-gradient(45deg,#ccc 25%,transparent 25%,transparent 75%,#ccc 75%),linear-gradient(45deg,#ccc 25%,transparent 25%,transparent 75%,#ccc 75%);background-size:24px 24px;background-position:0 0,12px 12px';
 const kutu=(st,e)=>`<div><div class="kt" style="${st}">${svg()}</div><div class="e">${e}</div></div>`;
