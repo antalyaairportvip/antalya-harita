@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92.1593017578125 54.840660095214844 315.681396484375 253.23944091796875" data-s="1">
+<defs><linearGradient id="gS4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DFA6"></stop><stop offset=".5" stop-color="#D9B36C"></stop><stop offset="1" stop-color="#A9823F"></stop></linearGradient>
+<linearGradient id="rS4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A32626"></stop><stop offset="1" stop-color="#6E1212"></stop></linearGradient></defs>
+<g class="tac" fill="url(#gS4)" transform="translate(249.29923248291016 116.12208709716796) scale(0.9960617065429689)"><path d="M-52 16 L-60 -26 L-36 -4 L-26 -36 L-12 -8 L0 -44 L12 -8 L26 -36 L36 -4 L60 -26 L52 16 Z"></path><rect x="-54" y="16" width="108" height="15" rx="3"></rect>
+<circle cx="-60" cy="-30" r="5.5"></circle><circle cx="-26" cy="-40" r="5.5"></circle><circle cx="26" cy="-40" r="5.5"></circle><circle cx="60" cy="-30" r="5.5"></circle><circle cx="0" cy="-49" r="6.5"></circle>
+<g fill="url(#rS4)" stroke="#F6DFA6" stroke-width="1"><circle cx="-34" cy="23.5" r="4.5"></circle><circle cx="0" cy="23.5" r="5"></circle><circle cx="34" cy="23.5" r="4.5"></circle><ellipse cx="0" cy="-14" rx="5" ry="7"></ellipse></g></g>
+<text class="vip" x="250" y="250" text-anchor="middle" font-family="Cinzel Decorative" font-weight="900" font-size="140" fill="url(#gS4)">VIP</text>
+<rect class="bant" x="98.1593017578125" y="250" width="303.681396484375" height="40" fill="url(#rS4)" stroke="url(#gS4)" stroke-width="2"></rect>
+<text class="bantyazi" x="250" y="276.34438198485793" text-anchor="middle" font-family="Cinzel" font-weight="700" font-size="17.623283291272095" fill="url(#gS4)" letter-spacing="1.8882089240648674">ANTALYAAIRPORTVIP.COM</text></svg>

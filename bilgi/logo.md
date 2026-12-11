@@ -69,3 +69,12 @@ Durum: kullanıcının seçimi bekleniyor.
 Kullanıcı: üstteki görsel (taç + VIP + bant) güzel; altına "Antalya Airport VIP Transfer" yazmaya gerek yok; farklı kombinasyonlar denemeye devam.
 Dosya: `reklam/logo/logo-taslak-8.png` (betik `taslaklar-8.js`). W1 sade · W2 kurdele+yeni taç · W3 defne+kurdele · W4 parlak kabartma · W5 kırmızı taşlı taç+çift çizgi bant · W6 yeni taç+defne · W7 hepsi (en gösterişli) · W8 kırmızı taşlı taç+kurdele+çift çizgi.
 Durum: kullanıcının seçimi bekleniyor.
+
+## ✅ SON LOGO (2026-12-11) — ONAYLANDI
+Kullanıcı: W1 tasarımı + W7'deki taç şekli (taçtaki artı/haç işareti YOK) + zemin rengi YOK (logo reklamın içine şeffaf olarak yerleştirilecek).
+- Şeffaf, yüksek çözünürlük: `reklam/logo/logo-son-seffaf.png` (2966×2248)
+- Reklam boyu (800 px): `reklam/logo/logo-son-reklam.png` → `reklam/marka.json` "logo" alanında, şablonda 150 px yüksekliğinde.
+- SVG: `reklam/logo/logo-son.svg` (yazılar Cinzel / Cinzel Decorative fontuyla; font yoksa PNG kullan)
+- Önizleme: `reklam/logo/logo-son-onizleme.png`; betik: `reklam/logo/logo-son.js`
+- Yapı: kırmızı taşlı taç (I harfinin noktası gibi) + altın "VIP" (Cinzel Decorative 900) + bitişik kırmızı bant, içinde altın "ANTALYAAIRPORTVIP.COM". Alt yazı yok.
+- Henüz yok: yuvarlak profil resmi (istenirse siyah zeminli ayrı dosya yapılır).

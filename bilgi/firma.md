@@ -12,7 +12,7 @@ Kaynaklar (kullanıcının önceki Claude çalışmaları, 2026-12-11'de okundu)
 - Telegram kullanıcı adı: @Antalyaairportvip (kullanıcı verdi 2026-12-11)
 - Diller: TR, EN, DE, RU [S]
 - Araçlar: Mercedes Vito (1–6 kişi), Mercedes Sprinter (7–11), midibüs (12–20, fiyat sorulur) [V]; deri koltuk, ambiyans ışığı, ekran [S]
-- Logo: "AVA konum iğnesi" taslağı geçici olarak kullanıldı ama kullanıcının içine sinmedi; YENİ LOGO birlikte tasarlanacak (bkz. bilgi/logo.md).
+- Logo: YENİ LOGO onaylandı (2026-12-11): taçlı altın VIP + kırmızı bantta site adresi, şeffaf. Dosya `reklam/logo/logo-son-seffaf.png`, ayrıntı bilgi/logo.md. (Eski "AVA konum iğnesi" artık kullanılmaz.)
 
 ## Marka stili (tanıtım görseli [T])
 - Renkler: siyah #0A0A0B, altın #D9B36C, krem yazı #F5F1E8
