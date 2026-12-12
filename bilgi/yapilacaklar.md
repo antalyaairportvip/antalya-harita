@@ -4,6 +4,14 @@
 - 2026-12-11: Meta geliştirici kaydı yarıda kaldı (yeni cihaz / çok fazla deneme). 1–2 gün sonra TEKRAR denenecek → bilgi/paylasim.md "Deneme 1". Başarınca bu maddeyi sil.
 
 ## Liste
+- [ ] SEO/SATIŞ SORULARI (2026-12-12, cevap bekleniyor):
+  1. Avrupalılar için sitede € (ve £) fiyat gösterelim mi? Sabit € fiyat listesi mi, yoksa TL fiyat günlük kurla çevrilip yuvarlansın mı?
+  2. Araçta ödeme: € / £ nakit kabul ediliyor mu? Kartla ödeme (POS) var mı?
+  3. Ücretsiz iptal kaç saat öncesine kadar? (ör. 24 saat)
+  4. Lehçe ve Hollandaca site sürümü eklensin mi? (bkz. bilgi/avrupa-pazari.md)
+  5. Transfer pazar yerlerine (Suntransfers, Holiday Taxis, GetTransfer, KiwiTaxi, Welcome Pickups) tedarikçi olarak kaydolalım mı? Komisyonla müşteri getirirler (bkz. bilgi/seo-dis.md)
+- [ ] Siteyi kuran çalışmaya `bilgi/seo-site-duzeltme.md` → "2. TUR" bölümü yapıştırılacak
+- [ ] Google Search Console + Bing Webmaster + Yandex Webmaster kaydı (site 2026-12-12'de hiçbir arama dizininde yoktu)
 - [x] YENİ LOGO tamamlandı ve onaylandı (2026-12-11) → `reklam/logo/logo-son-seffaf.png`; tüm reklam ve reels'te otomatik kullanılır (bilgi/logo.md)
 - [x] Araç fotoğrafları geldi (bilgi/medya.md → arac/, ic-mekan/). Sprinter fotoğrafı internetten → kullanılmaz. Gerçek Sprinter fotoğrafı istenebilir
 - [ ] Almanca ve Rusça reklamlar (Rusça için Kiril yazı tipi dosyası eklenmeli)

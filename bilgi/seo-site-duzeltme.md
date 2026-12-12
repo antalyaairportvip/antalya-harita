@@ -51,6 +51,23 @@ Gerçek Google/Tripadvisor yorumlarından izinli 3–6 tanesini göster; Aggrega
 - Bölge sayfalarında "render-blocking" CSS: kritik CSS'i satır içine al, kalanını ertele (puan zaten 99, acil değil).
 - JS küçültme (minify).
 
+## I. DÖNÜŞÜM — Avrupalı müşteri siteye gelince rezervasyon yapsın (denetim 2026-12-12)
+Mevcut iyi yanlar ✔: anlık fiyat hesaplama, araç seçimi, uçuş no, gidiş-dönüş, bebek koltuğu, e-postaya PDF voucher, TÜRSAB.
+Eksikler (önem sırasıyla):
+1. **Fiyat sadece TL** (EN/DE/RU sayfalarında da). Avrupalı € / £ ile düşünür, TL rakamı (1.800 TL) ona "pahalı mı ucuz mu" bilgisini vermez; rakiplerin hepsi € gösteriyor. → Para birimi seçici (EUR / GBP / TRY; RU sayfasında EUR/RUB/TRY). EN/DE varsayılan EUR, İngiltere ziyaretçisinde GBP. Hangi € fiyatların kullanılacağı KULLANICI KARARI (sabit € fiyat listesi mi, günlük kurla TL'den çevrilip yuvarlanmış mı) — `bilgi/yapilacaklar.md` SORU maddesine bakın. Schema Offer'a da EUR fiyatı ekleyin.
+2. **Rezervasyon WhatsApp'a bağlı.** WhatsApp açılmazsa / müşteri "Gönder"e basmazsa rezervasyon kaybolur. → Form gönderilince rezervasyon ÖNCE sunucuya kaydedilsin (rezervasyon.php), müşteriye anında e-posta onayı + voucher gitsin, firmaya bildirim düşsün; WhatsApp sadece ek kanal olsun ("WhatsApp'sız rezervasyonu tamamla" düğmesi). Teşekkür sayfası ayrı adreste olsun (/en/thank-you.html) → Google Ads dönüşüm takibi için gerekli.
+3. **Ödeme bilgisi belirsiz:** "pay the driver" yazıyor ama hangi para birimi? Avrupalı "€ nakit / kart kabul ediliyor mu" diye sorar. → Kullanıcının onayına göre "Ödeme: araçta €, £, ₺ nakit veya kart" satırı (SORULACAK).
+4. **Güven bloğu** formun hemen üstünde: "Ücretsiz iptal", "Uçuşunuz takip edilir, rötarda ücretsiz bekleme", "İsim tabelasıyla karşılama", "Ön ödeme yok", "TÜRSAB 13848", gerçek araç fotoğrafı, (yorumlar gelince) Google puanı.
+5. **Form çok uzun görünüyor** (6 yolcu adı + ekstralar ilk ekranda). → Adım adım: 1) nereden-nereye-tarih-kişi → fiyat görünür, 2) iletişim + uçuş, 3) ekstralar (kapalı açılır bölüm). Mobilde daha çok rezervasyon getirir.
+6. **İptal kuralı süresi** (ör. 24 saat öncesine kadar ücretsiz) net yazılsın — kullanıcıdan cevap bekleniyor.
+7. Her sayfada sabit (sticky) alt çubuk mobilde: "Fiyat al / Book now" + WhatsApp.
+8. Dil seçici + Lehçe (PL) ve Hollandaca (NL) sürümleri: `bilgi/avrupa-pazari.md`'deki öneriye göre.
+
+## J. Otel sayfaları (en hızlı kazanılan "uzun kuyruk" aramalar)
+Avrupalı çoğunlukla otelinin adıyla arar: "Antalya airport to Rixos Premium Belek", "Transfer Flughafen Antalya Maxx Royal". Bölge sayfalarında otel listesi var ama ayrı sayfa yok.
+- En bilinen 40 otel için 4 dilde ayrı sayfa: /en/antalya-airport-to-<otel-slug>-transfer.html vb. Her sayfada: otelin bölgesi, havalimanına km/dk (sitenin harita verisinden gerçek hesap), o otele ait fiyat, otelin bölge sayfasına link, 3–4 otel-özel soru (otel girişinde nereden alınırım, gece varış). "Resmi bağlantımız yoktur" notu korunsun.
+- 40'tan fazlasını AÇMAYIN (ince içerik riski); performansa göre genişletin.
+
 ---
 # 1. TUR (2026-12-11) — TAMAMLANDI ✔ (kayıt için duruyor)
 ## 1. Dil sürümleri (EN/DE/RU) — EN ÖNEMLİSİ
