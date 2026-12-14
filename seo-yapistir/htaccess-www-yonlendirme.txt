@@ -1,0 +1,6 @@
+# --- Antalya Airport VIP: www adresini www'siz adrese yönlendir (301) ---
+# Bu 4 satırı .htaccess dosyasının EN ÜSTÜNE yapıştırın, mevcut satırları silmeyin.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.antalyaairportvip\.com$ [NC]
+RewriteRule ^(.*)$ https://antalyaairportvip.com/$1 [R=301,L]
+# --- bitti ---

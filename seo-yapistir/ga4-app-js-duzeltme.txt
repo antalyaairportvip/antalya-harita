@@ -1,0 +1,14 @@
+GA4 DÜZELTMESİ (isteğe bağlı, G- ile başlayan "Ölçüm Kimliği" gerekir)
+Dosya: public_html/assets/app.js  (Düzenle > Ctrl+F ile arayın)
+
+1) ŞUNU BUL:
+gtag("consent","update",{ad_storage:s,ad_user_data:s,ad_personalization:s});
+ŞUNUNLA DEĞİŞTİR:
+gtag("consent","update",{ad_storage:s,ad_user_data:s,ad_personalization:s,analytics_storage:s});
+
+2) ŞUNU BUL:
+gtag("js",new Date());gtag("config",ADS.id);
+ŞUNUNLA DEĞİŞTİR (G-XXXXXXXXXX yerine kendi Ölçüm Kimliğinizi yazın):
+gtag("js",new Date());gtag("config",ADS.id);gtag("config","G-XXXXXXXXXX");
+
+Not: Site çerez onayı olmadan Google etiketini yüklemiyor. Bu yüzden onay vermeyen ziyaretçiler GA4'te görünmez, bu doğru ve yasal davranıştır.
