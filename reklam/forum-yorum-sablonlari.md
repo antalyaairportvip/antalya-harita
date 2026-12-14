@@ -1,5 +1,6 @@
 # Forum / Grup Yorum Şablonları (elle kullanım)
 
+Fiyatlar için bilgi/fiyatlar.md dosyasına bak; fiyat vermeden önce siteyi kontrol et.
 Kural: Sadece transfer, havalimanı veya Antalya ulaşımı soran birine cevap ver. Önce soruyu cevapla, sonra iletişim satırını ekle.
 Grup kurallarına bak, reklam yasaksa iletişimi sadece istenirse ver.
 Aynı metni art arda farklı yerlere yapıştırma, her cevabı soruya göre uyarla.

@@ -1,0 +1,9 @@
+/* antalyaairportvip.com tasarım değişkenleri (canlı siteden, 2026-12-14) */
+:root{
+--bg:#e8def8;--surface:#faf7ff;--text:#1f1536;--muted:#5a4c79;--line:#cdbfe8;--bd:#b7a3de;
+--gold:#d4af37;--gl:#6f4d00;--gt:#7a5800;--ink:#1a1100;--field:#fff;--hd:#f4effd;--alt:#f1eafc;
+--grad:linear-gradient(135deg,#f8e19b,#d4af37 48%,#a37a05);
+--gtx:linear-gradient(135deg,#946a00,#6f4d00);
+}
+body{font-family:"Barlow",sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Barlow",sans-serif}
