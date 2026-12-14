@@ -7,8 +7,8 @@
 - [x] 2026-12-13: Search Console'da sayfalar için dizin isteği kullanıcı tarafından yapıldı.
 - [x] 2026-12-14: GA4 kuruldu (G-2TH6YSXYTF), çerez onayı doğru çalışıyor.
 - [ ] Google İşletme Profili onay bekliyor (2026-12-14) → onaylanınca schema sameAs/hasMap + yorumlar (seo-site-duzeltme.md D, G).
-- [ ] 2026-12-14: başlık/açıklama zip'i (yukle/antalya-baslik-aciklama-duzeltme.zip) kullanıcı yükleyecek → yüklenince canlıda doğrula.
-- [ ] 2026-12-14: .htaccess güvenlik başlıkları (bilgi/site-teknik.md) kullanıcı ekleyecek → sonra başlıkları doğrula.
+- [x] 2026-12-14: başlık/açıklama zip'i yüklendi; canlıda 216/216 doğrulandı (başlık ≤60, açıklama ≤160, 56 dosya zip ile birebir aynı).
+- [x] 2026-12-14: .htaccess güvenlik başlıkları canlıda görünüyor (HSTS, nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy).
 - [ ] Derleyiciye "3. TUR" (seo-site-duzeltme.md) yapıştırılacak, yoksa kısaltmalar derlemede geri döner.
 - [ ] SEO/SATIŞ SORULARI (2026-12-12, cevap bekleniyor):
   1. Avrupalılar için sitede € (ve £) fiyat gösterelim mi? Sabit € fiyat listesi mi, yoksa TL fiyat günlük kurla çevrilip yuvarlansın mı?
