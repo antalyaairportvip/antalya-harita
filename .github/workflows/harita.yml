@@ -36,6 +36,7 @@ jobs:
         run: |
           set -e
           python3 betik/antalya_veri.py "$PBF" cikti/antalya-veri
+          python3 betik/otel_ek.py cikti/antalya-veri
           python3 betik/ag_matris.py "$PBF" cikti/antalya-veri cikti/site-veri 1000
       - name: Doğrula
         run: python3 betik/dogrula.py cikti/site-veri

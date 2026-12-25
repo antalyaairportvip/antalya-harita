@@ -124,11 +124,20 @@ adresler = []                     # (sokak, no, ad, point)
 hata = collections.Counter()
 
 
+DIGER_AD = ('alt_name', 'old_name', 'official_name', 'short_name', 'name:tr', 'name:en', 'name:de')
+KONAK = {'Otel', 'Tatil köyü', 'Apart', 'Pansiyon', 'Hostel', 'Motel', 'Bungalov'}
+diger_adlar = {}  # otel_ek.py için: konaklama yerinin haritadaki eski / diğer adları
+
+
 def kaydet_yer(t, geom, ref):
     ad = ad_al(t)
     k = kategori(t) if ad else None
     if ad and k:
         yerler.append((ad, k, geom, ref))
+        if k in KONAK:
+            d = [x.strip() for a in DIGER_AD for x in (t.get(a) or '').split(';') if x.strip() and norm(x) != norm(ad)]
+            if d:
+                diger_adlar['%s|%.5f|%.5f' % (norm(ad), geom.y, geom.x)] = d
     if 'addr:housenumber' in t and ('addr:street' in t or 'addr:place' in t):
         adresler.append((t.get('addr:street') or t.get('addr:place'), t['addr:housenumber'], ad, geom))
 
@@ -332,6 +341,9 @@ with open(os.path.join(CIKTI, 'arama.csv'), 'w', encoding='utf-8-sig', newline='
     w.writerow(['Ad', 'Tür', 'İlçe', 'Mahalle', 'Enlem', 'Boylam', 'Mahalle kaynağı', 'Ek', 'Harita'])
     for r in KAYIT:
         w.writerow(r + ['https://www.google.com/maps?q=%s,%s' % (r[4], r[5])])
+
+with open(os.path.join(CIKTI, 'diger_adlar.json'), 'w', encoding='utf-8') as f:
+    json.dump(diger_adlar, f, ensure_ascii=False)
 
 # özet
 ozet = {'uretim': time.strftime('%Y-%m-%d %H:%M'), 'girdi': os.path.basename(GIRDI), 'toplam_kayit': len(KAYIT),

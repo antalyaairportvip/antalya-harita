@@ -1,0 +1,1793 @@
+{
+ "aciklama": "Elle doğrulanan otel adları. \"adlar\": haritada kayıtlı otelin güncel/diğer adı (konum haritadan). \"yeni\": haritada olmayan otel. Otel haritaya sonradan eklenirse çift kayıt olmaz.",
+ "adlar": [
+  {
+   "harita": [
+    "Titanic"
+   ],
+   "ad": "Titanic Deluxe Lara",
+   "eski": [
+    "Titanic Beach Lara",
+    "Titanik",
+    "Titanic Deluxe Kundu"
+   ],
+   "lat": 36.854233,
+   "lon": 30.862049
+  },
+  {
+   "harita": [
+    "Mardan Palace"
+   ],
+   "ad": "Titanic Mardan Palace",
+   "eski": [
+    "Titanik"
+   ],
+   "lat": 36.857479,
+   "lon": 30.919932
+  },
+  {
+   "harita": [
+    "Titanic Luxury Collection Belek"
+   ],
+   "ad": "Titanic Luxury Collection Belek",
+   "eski": [
+    "Titanic Deluxe Golf Belek",
+    "Titanik"
+   ],
+   "lat": 36.868747,
+   "lon": 30.97474
+  },
+  {
+   "harita": [
+    "Ela Quality Resort"
+   ],
+   "ad": "Ela Excellence Resort Belek",
+   "eski": [
+    "Ela Quality Resort"
+   ],
+   "lat": 36.85489,
+   "lon": 31.041844
+  },
+  {
+   "harita": [
+    "Adam Eve"
+   ],
+   "ad": "Royal Adam & Eve Belek",
+   "eski": [
+    "Adam Eve"
+   ],
+   "lat": 36.850328,
+   "lon": 31.069117
+  },
+  {
+   "harita": [
+    "Barut-Lara"
+   ],
+   "ad": "Lara Barut Collection",
+   "eski": [
+    "Barut Lara"
+   ],
+   "lat": 36.854346,
+   "lon": 30.856378
+  },
+  {
+   "harita": [
+    "Royal Diva Resort"
+   ],
+   "ad": "Mövenpick Resort Antalya Tekirova",
+   "eski": [
+    "Royal Diwa Tekirova Resort",
+    "Royal Diva",
+    "Movenpick",
+    "Moevenpick"
+   ],
+   "lat": 36.489647,
+   "lon": 30.524248
+  },
+  {
+   "harita": [
+    "Amara Luxury Resort"
+   ],
+   "ad": "FashionTV Luxe Resort (Amara Luxury Resort)",
+   "eski": [
+    "Fashion TV Luxe"
+   ],
+   "lat": 36.674433,
+   "lon": 30.566392
+  },
+  {
+   "harita": [
+    "Rixos Tekirova"
+   ],
+   "ad": "Rixos Premium Tekirova",
+   "eski": [],
+   "lat": 36.50895,
+   "lon": 30.537849
+  },
+  {
+   "harita": [
+    "Arcanus Side Resort"
+   ],
+   "ad": "Arcanus Side Resort (Asteria Sorgun)",
+   "eski": [
+    "Arcanus Hotels Sorgun",
+    "Asteria Sorgun Resort"
+   ],
+   "lat": 36.75736,
+   "lon": 31.421643
+  },
+  {
+   "harita": [
+    "Kirman Calyptus Resort & SPA"
+   ],
+   "ad": "Calyptus Kirman Premium",
+   "eski": [
+    "Kirman Calyptus"
+   ],
+   "lat": 36.798502,
+   "lon": 31.370035
+  },
+  {
+   "harita": [
+    "Kirman Sidemarin"
+   ],
+   "ad": "Sidemarin Kirman Premium",
+   "eski": [
+    "Kirman Sidemarin"
+   ],
+   "lat": 36.794319,
+   "lon": 31.371345
+  },
+  {
+   "harita": [
+    "Kirman Leodikya Resort"
+   ],
+   "ad": "Leodikya Kirman Premium",
+   "eski": [
+    "Kirman Leodikya"
+   ],
+   "lat": 36.65099,
+   "lon": 31.673277
+  },
+  {
+   "harita": [
+    "Kirman Arycanda de Luxe"
+   ],
+   "ad": "Arycanda Kirman Premium",
+   "eski": [
+    "Kirman Arycanda Deluxe"
+   ],
+   "lat": 36.651358,
+   "lon": 31.672305
+  },
+  {
+   "harita": [
+    "Club Hotel Sidera"
+   ],
+   "ad": "Sidera Kirman Premium",
+   "eski": [
+    "Club Hotel Sidera"
+   ],
+   "lat": 36.663267,
+   "lon": 31.652125
+  },
+  {
+   "harita": [
+    "Aydibey queen's palace & spa"
+   ],
+   "ad": "Aydınbey Queen's Palace & Spa",
+   "eski": [],
+   "lat": 36.873343,
+   "lon": 30.998346
+  },
+  {
+   "harita": [
+    "Siıdemare Hotel"
+   ],
+   "ad": "Side Mare Resort & Spa",
+   "eski": [
+    "Sidemare"
+   ],
+   "lat": 36.799777,
+   "lon": 31.370618
+  },
+  {
+   "harita": [
+    "TUI Magic Live Masmavi"
+   ],
+   "ad": "TUI Magic Life Masmavi",
+   "eski": [],
+   "lat": 36.859673,
+   "lon": 31.014529
+  },
+  {
+   "harita": [
+    "Club Med Palmyie - Hotel"
+   ],
+   "ad": "Club Med Palmiye",
+   "eski": [],
+   "lat": 36.634489,
+   "lon": 30.554498
+  },
+  {
+   "harita": [
+    "Club Mega Saray"
+   ],
+   "ad": "Megasaray Club Belek",
+   "eski": [
+    "Club Mega Saray"
+   ],
+   "lat": 36.859328,
+   "lon": 30.979114
+  },
+  {
+   "harita": [
+    "Hotel Barut Arum"
+   ],
+   "ad": "Arum Barut Collection",
+   "eski": [
+    "Hotel Barut Arum",
+    "Barut Hotels Arum"
+   ],
+   "lat": 36.789396,
+   "lon": 31.376252
+  },
+  {
+   "harita": [
+    "Barut Hemera"
+   ],
+   "ad": "Barut Hemera",
+   "eski": [
+    "Hemera Barut Collection"
+   ],
+   "lat": 36.787569,
+   "lon": 31.38126
+  },
+  {
+   "harita": [
+    "Grand Art Side"
+   ],
+   "ad": "Adalya Art Side (Grand Art Side)",
+   "eski": [],
+   "lat": 36.812168,
+   "lon": 31.337212
+  },
+  {
+   "harita": [
+    "Side Sungate Hotel"
+   ],
+   "ad": "Side Sunport (Side Sungate)",
+   "eski": [],
+   "lat": 36.810483,
+   "lon": 31.337234
+  },
+  {
+   "harita": [
+    "Dobedan World Palace"
+   ],
+   "ad": "Dobedan World Palace (Alva Donna)",
+   "eski": [
+    "Alva Donna World Palace"
+   ],
+   "lat": 36.572853,
+   "lon": 30.581153
+  },
+  {
+   "harita": [
+    "Dobedan Exclusive Hotel & Spa"
+   ],
+   "ad": "Dobedan Exclusive Hotel & Spa (Alva Donna)",
+   "eski": [
+    "Alva Donna Exclusive Belek"
+   ],
+   "lat": 36.834375,
+   "lon": 31.143532
+  },
+  {
+   "harita": [
+    "Gypsophila Club Marine"
+   ],
+   "ad": "Gypsophila Club Marine (Amara Club Marine)",
+   "eski": [],
+   "lat": 36.704851,
+   "lon": 30.572138
+  },
+  {
+   "harita": [
+    "Sherwood Club Kemer"
+   ],
+   "ad": "Sherwood Exclusive Kemer (Sherwood Club)",
+   "eski": [],
+   "lat": 36.652932,
+   "lon": 30.554719
+  },
+  {
+   "harita": [
+    "Side Valentine Resort"
+   ],
+   "ad": "Seaden Valentine Resort & Spa",
+   "eski": [
+    "Side Valentine Resort"
+   ],
+   "lat": 36.790227,
+   "lon": 31.375112
+  },
+  {
+   "harita": [
+    "Sea World"
+   ],
+   "ad": "Seaden Sea World Resort & Spa",
+   "eski": [],
+   "lat": 36.71994,
+   "lon": 31.546301
+  },
+  {
+   "harita": [
+    "Sea Planet Resort & Spa"
+   ],
+   "ad": "Seaden Sea Planet Resort & Spa",
+   "eski": [],
+   "lat": 36.709893,
+   "lon": 31.567364
+  },
+  {
+   "harita": [
+    "Heaven Beach Resort & Spa"
+   ],
+   "ad": "Heaven Beach Resort & Spa (Asteria Bloom Side)",
+   "eski": [],
+   "lat": 36.721208,
+   "lon": 31.542378
+  },
+  {
+   "harita": [
+    "Seaphoria Beach Resort"
+   ],
+   "ad": "Seaphoria Beach Resort (Maya World Beach)",
+   "eski": [],
+   "lat": 36.651623,
+   "lon": 31.667349
+  },
+  {
+   "harita": [
+    "Portobello Hotel"
+   ],
+   "ad": "Porto Bello Hotel Resort & Spa",
+   "eski": [
+    "Portobello"
+   ],
+   "lat": 36.851333,
+   "lon": 30.622821
+  },
+  {
+   "harita": [
+    "Himeros"
+   ],
+   "ad": "Himeros Beach Hotel",
+   "eski": [],
+   "lat": 36.603411,
+   "lon": 30.563648
+  },
+  {
+   "harita": [
+    "Olimpos Beach"
+   ],
+   "ad": "Olimpos Beach Hotel by RRH&R",
+   "eski": [
+    "River Rock",
+    "Olympos Beach"
+   ],
+   "lat": 36.601432,
+   "lon": 30.567344
+  },
+  {
+   "harita": [
+    "Palmet Turkiz"
+   ],
+   "ad": "Palmet Türkiz (Queen's Park Türkiz Kemer)",
+   "eski": [
+    "Imperial Turkiz Resort",
+    "Turkiz Kemer"
+   ],
+   "lat": 36.599576,
+   "lon": 30.569457
+  },
+  {
+   "harita": [
+    "Limak Lara"
+   ],
+   "ad": "Limak Lara",
+   "eski": [
+    "Limak Lara Deluxe Hotel Resort",
+    "Limak Lara De Luxe Hotel & Resort"
+   ],
+   "lat": 36.854927,
+   "lon": 30.880946
+  },
+  {
+   "harita": [
+    "Rose Resort"
+   ],
+   "ad": "Rose Resort",
+   "eski": [
+    "DG Hotels Rose Resort"
+   ],
+   "lat": 36.614866,
+   "lon": 30.555664
+  },
+  {
+   "harita": [
+    "Crystal Aura Beach"
+   ],
+   "ad": "Crystal Aura Beach",
+   "eski": [
+    "Crystal Aura Aqua Collection"
+   ],
+   "lat": 36.61196,
+   "lon": 30.558575
+  },
+  {
+   "harita": [
+    "TUI FUN&SUN Club Saphire"
+   ],
+   "ad": "TUI FUN&SUN Club Saphire",
+   "eski": [
+    "Fun Sun Family Club Saphire"
+   ],
+   "lat": 36.507951,
+   "lon": 30.536981
+  },
+  {
+   "harita": [
+    "Phaselis Rose"
+   ],
+   "ad": "Phaselis Rose",
+   "eski": [
+    "Club Hotel Phaselis Rose"
+   ],
+   "lat": 36.494722,
+   "lon": 30.525563
+  },
+  {
+   "harita": [
+    "Larissa Phaselis Princess"
+   ],
+   "ad": "Larissa Phaselis Princess",
+   "eski": [
+    "Zen Phaselis Princess"
+   ],
+   "lat": 36.497052,
+   "lon": 30.529983
+  },
+  {
+   "harita": [
+    "Queen's Park Goynuk Hotel"
+   ],
+   "ad": "Queen's Park Goynuk Hotel",
+   "eski": [
+    "QPR Queens Park Resort"
+   ],
+   "lat": 36.658165,
+   "lon": 30.556275
+  },
+  {
+   "harita": [
+    "Eldar Resort Hotel"
+   ],
+   "ad": "Eldar Resort Hotel",
+   "eski": [
+    "Alder Resort"
+   ],
+   "lat": 36.65904,
+   "lon": 30.554408
+  },
+  {
+   "harita": [
+    "Green Wood Resort"
+   ],
+   "ad": "Green Wood Resort",
+   "eski": [
+    "Greenwood Resort",
+    "Sherwood Greenwood"
+   ],
+   "lat": 36.661268,
+   "lon": 30.55664
+  },
+  {
+   "harita": [
+    "Pacco"
+   ],
+   "ad": "Pacco",
+   "eski": [
+    "Pacco Sea City Hotel"
+   ],
+   "lat": 36.873772,
+   "lon": 30.656095
+  },
+  {
+   "harita": [
+    "Sea Life family Resort Hotel"
+   ],
+   "ad": "Sea Life family Resort Hotel",
+   "eski": [
+    "Sealife Family Resort"
+   ],
+   "lat": 36.861425,
+   "lon": 30.636245
+  },
+  {
+   "harita": [
+    "Megasaray Westbeach"
+   ],
+   "ad": "Megasaray Westbeach",
+   "eski": [
+    "Harrington Park Resort"
+   ],
+   "lat": 36.859871,
+   "lon": 30.633523
+  },
+  {
+   "harita": [
+    "Ant Royal"
+   ],
+   "ad": "Ant Royal",
+   "eski": [
+    "Antroyal"
+   ],
+   "lat": 36.891289,
+   "lon": 30.694859
+  },
+  {
+   "harita": [
+    "Ramada Resort Lara"
+   ],
+   "ad": "Ramada Resort Lara",
+   "eski": [
+    "Ramada Resort by Wyndham Lara"
+   ],
+   "lat": 36.857813,
+   "lon": 30.872121
+  },
+  {
+   "harita": [
+    "Delphin Imperial Hotel"
+   ],
+   "ad": "Delphin Imperial Hotel",
+   "eski": [
+    "Delphin Imperial Luxury Resort"
+   ],
+   "lat": 36.855364,
+   "lon": 30.872343
+  },
+  {
+   "harita": [
+    "Green Palace"
+   ],
+   "ad": "Green Palace",
+   "eski": [
+    "IC Hotels Green Palace"
+   ],
+   "lat": 36.85701,
+   "lon": 30.907041
+  },
+  {
+   "harita": [
+    "Sirene Belek Hotel"
+   ],
+   "ad": "Sirene Belek Hotel",
+   "eski": [
+    "Sirene Belek Golf Wellness"
+   ],
+   "lat": 36.860787,
+   "lon": 30.995672
+  },
+  {
+   "harita": [
+    "Sueno Golf Delux"
+   ],
+   "ad": "Sueno Golf Delux",
+   "eski": [
+    "Sueno Hotels Deluxe Belek"
+   ],
+   "lat": 36.856698,
+   "lon": 31.033787
+  },
+  {
+   "harita": [
+    "Maxx Royal Belek"
+   ],
+   "ad": "Maxx Royal Belek",
+   "eski": [
+    "Maxx Royal Belek Golf Resort"
+   ],
+   "lat": 36.849198,
+   "lon": 31.071271
+  },
+  {
+   "harita": [
+    "Pine Beach Belek"
+   ],
+   "ad": "Pine Beach Belek",
+   "eski": [
+    "Maritim Pine Beach Resort"
+   ],
+   "lat": 36.843976,
+   "lon": 31.08653
+  },
+  {
+   "harita": [
+    "Armas Life Belek"
+   ],
+   "ad": "Armas Life Belek",
+   "eski": [
+    "Fun Sun Family Life Belek"
+   ],
+   "lat": 36.834001,
+   "lon": 31.149764
+  },
+  {
+   "harita": [
+    "SideStar Resort"
+   ],
+   "ad": "SideStar Resort",
+   "eski": [
+    "Side Star Resort"
+   ],
+   "lat": 36.820956,
+   "lon": 31.284142
+  },
+  {
+   "harita": [
+    "Side Coast Hotel"
+   ],
+   "ad": "Side Coast Hotel",
+   "eski": [
+    "Club Side Coast"
+   ],
+   "lat": 36.81659,
+   "lon": 31.325862
+  },
+  {
+   "harita": [
+    "Hotel Fulya"
+   ],
+   "ad": "Hotel Fulya",
+   "eski": [
+    "Kamelya Collection Fulya"
+   ],
+   "lat": 36.810782,
+   "lon": 31.333693
+  },
+  {
+   "harita": [
+    "Hotel Selin"
+   ],
+   "ad": "Hotel Selin",
+   "eski": [
+    "Kamelya Collection Selin Luxury Resort"
+   ],
+   "lat": 36.809608,
+   "lon": 31.334974
+  },
+  {
+   "harita": [
+    "Adalya Bliss"
+   ],
+   "ad": "Adalya Bliss",
+   "eski": [
+    "Adalya Resort Spa"
+   ],
+   "lat": 36.809166,
+   "lon": 31.336921
+  },
+  {
+   "harita": [
+    "Evren Beach"
+   ],
+   "ad": "Evren Beach",
+   "eski": [
+    "Sunis Hotels Evren Beach Resort"
+   ],
+   "lat": 36.807239,
+   "lon": 31.342472
+  },
+  {
+   "harita": [
+    "Kumköy Beach"
+   ],
+   "ad": "Kumköy Beach",
+   "eski": [
+    "Sunis Hotels Kumkoy Beach Resort"
+   ],
+   "lat": 36.800958,
+   "lon": 31.361851
+  },
+  {
+   "harita": [
+    "Commodore Elite"
+   ],
+   "ad": "Commodore Elite",
+   "eski": [
+    "Commodore Elite Suites"
+   ],
+   "lat": 36.808021,
+   "lon": 31.339318
+  },
+  {
+   "harita": [
+    "Armas Bella Sun"
+   ],
+   "ad": "Armas Bella Sun",
+   "eski": [
+    "Club Bella Sun"
+   ],
+   "lat": 36.792879,
+   "lon": 31.375263
+  },
+  {
+   "harita": [
+    "Marvida Family Eco"
+   ],
+   "ad": "Marvida Family Eco",
+   "eski": [
+    "Otium Eco Club Side"
+   ],
+   "lat": 36.756768,
+   "lon": 31.452499
+  },
+  {
+   "harita": [
+    "Riolavitas Hotel"
+   ],
+   "ad": "Riolavitas Hotel",
+   "eski": [
+    "Riolavitas Resort"
+   ],
+   "lat": 36.753726,
+   "lon": 31.461095
+  },
+  {
+   "harita": [
+    "Palm Garden"
+   ],
+   "ad": "Palm Garden",
+   "eski": [
+    "TUI Blue Palm Garden"
+   ],
+   "lat": 36.724491,
+   "lon": 31.535228
+  },
+  {
+   "harita": [
+    "SENTIDO Flora Garden"
+   ],
+   "ad": "SENTIDO Flora Garden",
+   "eski": [
+    "Flora Garden Beach"
+   ],
+   "lat": 36.695365,
+   "lon": 31.591339
+  },
+  {
+   "harita": [
+    "Casa Fora Beach Resort"
+   ],
+   "ad": "Casa Fora Beach Resort",
+   "eski": [
+    "Laphetos Beach Side"
+   ],
+   "lat": 36.680954,
+   "lon": 31.622286
+  },
+  {
+   "harita": [
+    "Throne Nilbahir Resort & Spa"
+   ],
+   "ad": "Throne Nilbahir Resort & Spa",
+   "eski": [
+    "Throne Beach Resort"
+   ],
+   "lat": 36.673916,
+   "lon": 31.639709
+  },
+  {
+   "harita": [
+    "Yetkin"
+   ],
+   "ad": "Yetkin",
+   "eski": [
+    "Yetkin Club Hotel"
+   ],
+   "lat": 36.591293,
+   "lon": 31.853172
+  },
+  {
+   "harita": [
+    "OZ Hotel Incekum"
+   ],
+   "ad": "OZ Hotel Incekum",
+   "eski": [
+    "OZ Hotels Incekum Beach Resort"
+   ],
+   "lat": 36.640089,
+   "lon": 31.726831
+  },
+  {
+   "harita": [
+    "Grand Park Kemer Hotel(ex.Yelken Blue Life)"
+   ],
+   "ad": "Grand Park Kemer Hotel(ex.Yelken Blue Life)",
+   "eski": [
+    "Yelken Blue Life Spa Wellness"
+   ],
+   "lat": 36.687532,
+   "lon": 30.570763
+  },
+  {
+   "harita": [
+    "Xeno Eftalia resort"
+   ],
+   "ad": "Xeno Eftalia resort",
+   "eski": [
+    "Eftalia Resort Hotel"
+   ],
+   "lat": 36.584207,
+   "lon": 31.874848
+  },
+  {
+   "harita": [
+    "Nox Inn Club Hotel"
+   ],
+   "ad": "Nox Inn Club Hotel",
+   "eski": [
+    "Noxinn Club"
+   ],
+   "lat": 36.579485,
+   "lon": 31.89048
+  },
+  {
+   "harita": [
+    "Raw"
+   ],
+   "ad": "Raw",
+   "eski": [
+    "Raw Beach Hotel"
+   ],
+   "lat": 36.849211,
+   "lon": 30.818552
+  },
+  {
+   "harita": [
+    "Sun Hotel by En Vie Beach"
+   ],
+   "ad": "Sun Hotel by En Vie Beach",
+   "eski": [
+    "En Vie Beach Boutique Hotel"
+   ],
+   "lat": 36.543514,
+   "lon": 32.007729
+  },
+  {
+   "harita": [
+    "Anjeliq House"
+   ],
+   "ad": "Anjeliq House",
+   "eski": [
+    "Anjeliq House Boutique Hotel"
+   ],
+   "lat": 36.543469,
+   "lon": 32.010587
+  },
+  {
+   "harita": [
+    "Modern Saraylar Hotel Halal All Inclusive"
+   ],
+   "ad": "Modern Saraylar Hotel Halal All Inclusive",
+   "eski": [
+    "Modern Saraylar Luxury Hotel"
+   ],
+   "lat": 36.636223,
+   "lon": 31.775865
+  },
+  {
+   "harita": [
+    "L'Oceanica"
+   ],
+   "ad": "L'Oceanica",
+   "eski": [
+    "L'Oceanica Beach Resort Hotel"
+   ],
+   "lat": 36.555946,
+   "lon": 30.566629
+  },
+  {
+   "harita": [
+    "Fame Beach Hotel"
+   ],
+   "ad": "Fame Beach Hotel",
+   "eski": [
+    "Fame Residence Göynük"
+   ],
+   "lat": 36.662861,
+   "lon": 30.557752
+  },
+  {
+   "harita": [
+    "Amara Comfort Resort"
+   ],
+   "ad": "Fun & Sun Family Comfort Beach (Amara Comfort)",
+   "eski": [
+    "Fun & Sun Family Comfort Beach"
+   ],
+   "lat": 36.656613,
+   "lon": 30.556145
+  },
+  {
+   "harita": [
+    "Erendiz Kemer Resort"
+   ],
+   "ad": "Erendiz Kemer Resort",
+   "eski": [
+    "Erendiz Garden Hotel"
+   ],
+   "lat": 36.592635,
+   "lon": 30.537651
+  },
+  {
+   "harita": [
+    "Melissa Residence"
+   ],
+   "ad": "Melissa Residence",
+   "eski": [
+    "Rich Melissa Hotel"
+   ],
+   "lat": 36.599753,
+   "lon": 30.557228
+  },
+  {
+   "harita": [
+    "Adalya Hotel"
+   ],
+   "ad": "Adalya Hotel",
+   "eski": [
+    "Adalya Port Hotel"
+   ],
+   "lat": 36.88575,
+   "lon": 30.702297
+  },
+  {
+   "harita": [
+    "Alp Paşa Hotel"
+   ],
+   "ad": "Alp Paşa Hotel",
+   "eski": [
+    "Alp Paşa Boutique Hotel"
+   ],
+   "lat": 36.883887,
+   "lon": 30.706781
+  },
+  {
+   "harita": [
+    "Adin Resort Hotel"
+   ],
+   "ad": "Adin Resort Hotel",
+   "eski": [
+    "Adin Beach Hotel"
+   ],
+   "lat": 36.607623,
+   "lon": 31.785166
+  },
+  {
+   "harita": [
+    "Asrin"
+   ],
+   "ad": "Asrin",
+   "eski": [
+    "Asrın Beach Hotel"
+   ],
+   "lat": 36.601107,
+   "lon": 31.803023
+  },
+  {
+   "harita": [
+    "Hotel Kahya Resort & Spa"
+   ],
+   "ad": "Hotel Kahya Resort & Spa",
+   "eski": [
+    "Kahya Aqua Resort and Spa"
+   ],
+   "lat": 36.598151,
+   "lon": 31.829942
+  },
+  {
+   "harita": [
+    "Sentido Gold Island"
+   ],
+   "ad": "Gold Island Selected (Sentido Gold Island)",
+   "eski": [
+    "Gold Island Selected"
+   ],
+   "lat": 36.606219,
+   "lon": 31.77347
+  },
+  {
+   "harita": [
+    "Mermaid Club"
+   ],
+   "ad": "Mermaid Club",
+   "eski": [
+    "Club Mermaid Village"
+   ],
+   "lat": 36.602377,
+   "lon": 31.812189
+  }
+ ],
+ "yeni": [
+  {
+   "ad": "Le Marden Hotel Spa",
+   "lat": 36.50159,
+   "lon": 30.5229
+  },
+  {
+   "ad": "Tekirova Millennium Hotel",
+   "lat": 36.50193,
+   "lon": 30.52532
+  },
+  {
+   "ad": "Bova Rooms",
+   "lat": 36.4984,
+   "lon": 30.52705
+  },
+  {
+   "ad": "Residence Garden Hotel",
+   "lat": 36.49824,
+   "lon": 30.52783
+  },
+  {
+   "ad": "Mysa Kemer",
+   "lat": 36.6155,
+   "lon": 30.5538
+  },
+  {
+   "ad": "Sofia Residence",
+   "lat": 36.56797,
+   "lon": 30.55559
+  },
+  {
+   "ad": "Alkoclar Exclusive Kemer",
+   "lat": 36.61328,
+   "lon": 30.55724
+  },
+  {
+   "ad": "Çamyuva Motel",
+   "lat": 36.56191,
+   "lon": 30.55961
+  },
+  {
+   "ad": "Adalin Resort",
+   "lat": 36.6048,
+   "lon": 30.5603
+  },
+  {
+   "ad": "Club Hotel Beldiana",
+   "lat": 36.7276,
+   "lon": 30.561
+  },
+  {
+   "ad": "Arda Apart Hotel",
+   "lat": 36.5987,
+   "lon": 30.56102
+  },
+  {
+   "ad": "Las Palmeras Hotel",
+   "lat": 36.55783,
+   "lon": 30.56144
+  },
+  {
+   "ad": "Latino Hotel",
+   "lat": 36.5972,
+   "lon": 30.56196
+  },
+  {
+   "ad": "Lime Tree Houses Bungalov",
+   "lat": 36.71638,
+   "lon": 30.56342
+  },
+  {
+   "ad": "Juju Premier Palace",
+   "lat": 36.7423,
+   "lon": 30.5642
+  },
+  {
+   "ad": "Beso Beach Hotel",
+   "lat": 36.55532,
+   "lon": 30.56436
+  },
+  {
+   "ad": "Otel Meşe",
+   "lat": 36.59854,
+   "lon": 30.56522
+  },
+  {
+   "ad": "Liman Boutique Otel",
+   "lat": 36.59991,
+   "lon": 30.56709
+  },
+  {
+   "ad": "Miarosa Kemer Beach",
+   "lat": 36.5663,
+   "lon": 30.5746
+  },
+  {
+   "ad": "Miramor Garden Resort",
+   "lat": 36.5702,
+   "lon": 30.5759
+  },
+  {
+   "ad": "Flamingo Residence",
+   "lat": 36.85854,
+   "lon": 30.59747
+  },
+  {
+   "ad": "The Suites Antalya",
+   "lat": 36.85275,
+   "lon": 30.61308
+  },
+  {
+   "ad": "Royal Loft Suit",
+   "lat": 36.86092,
+   "lon": 30.63252
+  },
+  {
+   "ad": "Sky Luxe Hotel Konyaaltı",
+   "lat": 36.86415,
+   "lon": 30.63579
+  },
+  {
+   "ad": "LOS Suites",
+   "lat": 36.87616,
+   "lon": 30.64086
+  },
+  {
+   "ad": "Alea Hotel Apartments",
+   "lat": 36.87488,
+   "lon": 30.64517
+  },
+  {
+   "ad": "Nashira City Resort Hotel",
+   "lat": 36.8871,
+   "lon": 30.671
+  },
+  {
+   "ad": "Exporoyal Hotel",
+   "lat": 36.89698,
+   "lon": 30.6987
+  },
+  {
+   "ad": "Grand Temel Butik Hotel",
+   "lat": 36.8917,
+   "lon": 30.69954
+  },
+  {
+   "ad": "Linda Star Palace Otel",
+   "lat": 36.89599,
+   "lon": 30.69983
+  },
+  {
+   "ad": "Ahsen Hotel",
+   "lat": 36.89775,
+   "lon": 30.7061
+  },
+  {
+   "ad": "Delight Deluxe Hotel",
+   "lat": 36.88469,
+   "lon": 30.70672
+  },
+  {
+   "ad": "Elips Royal Hotel & Spa",
+   "lat": 36.89966,
+   "lon": 30.70693
+  },
+  {
+   "ad": "City Moonlight Hotel",
+   "lat": 36.89673,
+   "lon": 30.70795
+  },
+  {
+   "ad": "Audo Local Hotel",
+   "lat": 36.8819,
+   "lon": 30.70953
+  },
+  {
+   "ad": "Leslion Luxury Spa",
+   "lat": 36.8881,
+   "lon": 30.71023
+  },
+  {
+   "ad": "Residence Inn by Marriott Antalya",
+   "lat": 36.88019,
+   "lon": 30.71718
+  },
+  {
+   "ad": "Wolf Of The City Hotel & Spa",
+   "lat": 36.88835,
+   "lon": 30.71773
+  },
+  {
+   "ad": "Ella Suites Hotel",
+   "lat": 36.85348,
+   "lon": 30.76146
+  },
+  {
+   "ad": "Şato Otel Lara",
+   "lat": 36.85072,
+   "lon": 30.76719
+  },
+  {
+   "ad": "Nebilux Hotel",
+   "lat": 36.84797,
+   "lon": 30.76726
+  },
+  {
+   "ad": "Moon Suites",
+   "lat": 36.84945,
+   "lon": 30.76792
+  },
+  {
+   "ad": "Laren Family Hotel Spa",
+   "lat": 36.85025,
+   "lon": 30.76985
+  },
+  {
+   "ad": "Teos Otel",
+   "lat": 36.85055,
+   "lon": 30.77014
+  },
+  {
+   "ad": "Avion Hotel",
+   "lat": 36.85445,
+   "lon": 30.77842
+  },
+  {
+   "ad": "Keyla Hotel",
+   "lat": 36.8537,
+   "lon": 30.79051
+  },
+  {
+   "ad": "Bayou Lara Luxury Villas",
+   "lat": 36.8576,
+   "lon": 30.85516
+  },
+  {
+   "ad": "Lavia Hotels Lara",
+   "lat": 36.86124,
+   "lon": 30.89262
+  },
+  {
+   "ad": "Aska Lara Resort & Spa",
+   "lat": 36.859,
+   "lon": 30.8956,
+   "eski": [
+    "Aska Lara Deluxe"
+   ]
+  },
+  {
+   "ad": "Ducale Lara",
+   "lat": 36.8582,
+   "lon": 30.9087
+  },
+  {
+   "ad": "The Land of Legends Kingdom Hotel",
+   "lat": 36.874407,
+   "lon": 31.000335,
+   "eski": [
+    "Kingdom Hotel",
+    "Rixos Land of Legends"
+   ]
+  },
+  {
+   "ad": "Nickelodeon Hotels & Resorts Antalya",
+   "lat": 36.874407,
+   "lon": 31.000335,
+   "eski": [
+    "Nickelodeon Hotel Land of Legends Belek"
+   ]
+  },
+  {
+   "ad": "Maya World Belek",
+   "lat": 36.8711,
+   "lon": 31.0113
+  },
+  {
+   "ad": "The X Belek",
+   "lat": 36.8706,
+   "lon": 31.0149
+  },
+  {
+   "ad": "Belek Altos Apart Otel",
+   "lat": 36.86485,
+   "lon": 31.05338
+  },
+  {
+   "ad": "Odyssey Park Belek",
+   "lat": 36.86185,
+   "lon": 31.06509
+  },
+  {
+   "ad": "Granada Luxury Belek",
+   "lat": 36.8569,
+   "lon": 31.0721
+  },
+  {
+   "ad": "Club Privé by Rixos Belek",
+   "lat": 36.8433,
+   "lon": 31.0931,
+   "eski": [
+    "Club Prive Rixos"
+   ]
+  },
+  {
+   "ad": "Selectum Noa Belek",
+   "lat": 36.8427,
+   "lon": 31.1012
+  },
+  {
+   "ad": "Kirman Belazur Belek",
+   "lat": 36.8341,
+   "lon": 31.156,
+   "eski": [
+    "Belazur Kirman Premium"
+   ]
+  },
+  {
+   "ad": "Royal Atlantis Icon",
+   "lat": 36.82307,
+   "lon": 31.28831
+  },
+  {
+   "ad": "Diamond Excellence Resort & Spa",
+   "lat": 36.8211,
+   "lon": 31.2934
+  },
+  {
+   "ad": "Dream World Palace",
+   "lat": 36.8218,
+   "lon": 31.3007
+  },
+  {
+   "ad": "Mary Palace Resort & Spa",
+   "lat": 36.8221,
+   "lon": 31.3054
+  },
+  {
+   "ad": "Club Grand Aqua",
+   "lat": 36.8186,
+   "lon": 31.3158
+  },
+  {
+   "ad": "Club Grand Side",
+   "lat": 36.8175,
+   "lon": 31.32
+  },
+  {
+   "ad": "Sunthalia Hotels & Resorts",
+   "lat": 36.8183,
+   "lon": 31.3224
+  },
+  {
+   "ad": "Side Story Resort & Spa",
+   "lat": 36.8086,
+   "lon": 31.341
+  },
+  {
+   "ad": "Side Stella Elite Resort & Spa",
+   "lat": 36.8055,
+   "lon": 31.3546
+  },
+  {
+   "ad": "Side Mira Palace",
+   "lat": 36.84221,
+   "lon": 31.3557
+  },
+  {
+   "ad": "Meryam Suit Deluxe",
+   "lat": 36.8024,
+   "lon": 31.36384
+  },
+  {
+   "ad": "Smile Park Hotel",
+   "lat": 36.78902,
+   "lon": 31.38322
+  },
+  {
+   "ad": "Carpe Diem Boutique Hotel",
+   "lat": 36.76689,
+   "lon": 31.38608
+  },
+  {
+   "ad": "Bayou Acanthus",
+   "lat": 36.78138,
+   "lon": 31.38786
+  },
+  {
+   "ad": "Alchemy Rooms Side",
+   "lat": 36.7663,
+   "lon": 31.3892
+  },
+  {
+   "ad": "Beach House Hotel Side",
+   "lat": 36.7659,
+   "lon": 31.3902
+  },
+  {
+   "ad": "Side Saygılı Beach Hotel",
+   "lat": 36.7787,
+   "lon": 31.3906
+  },
+  {
+   "ad": "Alexia Resort & Spa",
+   "lat": 36.7819,
+   "lon": 31.391
+  },
+  {
+   "ad": "Kalia Beach Hotel Side",
+   "lat": 36.7764,
+   "lon": 31.3914
+  },
+  {
+   "ad": "Sunprime Doğan Side Beach",
+   "lat": 36.7744,
+   "lon": 31.3915,
+   "eski": [
+    "Dogan Hotel Side"
+   ]
+  },
+  {
+   "ad": "Side Beach Club Hotel",
+   "lat": 36.7739,
+   "lon": 31.392
+  },
+  {
+   "ad": "Side Elis Beach Hotel",
+   "lat": 36.7745,
+   "lon": 31.3928
+  },
+  {
+   "ad": "Aura Boutique Hotel",
+   "lat": 36.77339,
+   "lon": 31.39372
+  },
+  {
+   "ad": "Catty Cats Garden Hotels",
+   "lat": 36.78004,
+   "lon": 31.3969
+  },
+  {
+   "ad": "Hotel Dream Of Side",
+   "lat": 36.7752,
+   "lon": 31.3995
+  },
+  {
+   "ad": "Dolunaydın Hotel",
+   "lat": 36.77754,
+   "lon": 31.4012
+  },
+  {
+   "ad": "Akayda Butik Hotel",
+   "lat": 36.77304,
+   "lon": 31.40529
+  },
+  {
+   "ad": "Green Side Leon Hotel",
+   "lat": 36.78337,
+   "lon": 31.40766
+  },
+  {
+   "ad": "Derin Ma Hotel Sorgun",
+   "lat": 36.78299,
+   "lon": 31.42922
+  },
+  {
+   "ad": "Maya World Side",
+   "lat": 36.7685,
+   "lon": 31.4391
+  },
+  {
+   "ad": "Berry Blue Hotel",
+   "lat": 36.75735,
+   "lon": 31.44552
+  },
+  {
+   "ad": "River Suite Hotel",
+   "lat": 36.77976,
+   "lon": 31.44596
+  },
+  {
+   "ad": "River Boutique Hotel",
+   "lat": 36.78929,
+   "lon": 31.44678
+  },
+  {
+   "ad": "Asteria Collection Side",
+   "lat": 36.7569,
+   "lon": 31.449,
+   "eski": [
+    "Labranda Excelsior Side"
+   ]
+  },
+  {
+   "ad": "Manavgatım Pansiyon",
+   "lat": 36.78746,
+   "lon": 31.45261
+  },
+  {
+   "ad": "Lago Hotel",
+   "lat": 36.75088,
+   "lon": 31.45596
+  },
+  {
+   "ad": "Seaden De Mar Resort & Spa",
+   "lat": 36.721,
+   "lon": 31.544
+  },
+  {
+   "ad": "Deniz Kızı Apart Pansiyon",
+   "lat": 36.70711,
+   "lon": 31.57317
+  },
+  {
+   "ad": "Çenger Blue Collection",
+   "lat": 36.6837,
+   "lon": 31.61874
+  },
+  {
+   "ad": "Palemon Resort & Spa",
+   "lat": 36.6813,
+   "lon": 31.62172
+  },
+  {
+   "ad": "Lofts Alanya Lina",
+   "lat": 36.65093,
+   "lon": 31.67505
+  },
+  {
+   "ad": "Miarosa İncekum West Resort",
+   "lat": 36.6383,
+   "lon": 31.7403
+  },
+  {
+   "ad": "Wome Deluxe",
+   "lat": 36.6305,
+   "lon": 31.7569
+  },
+  {
+   "ad": "Annabella Park Hotel",
+   "lat": 36.63149,
+   "lon": 31.75736
+  },
+  {
+   "ad": "Incekum Su Hotel",
+   "lat": 36.62399,
+   "lon": 31.76391
+  },
+  {
+   "ad": "Yucesan Suit Otel",
+   "lat": 36.62452,
+   "lon": 31.76502
+  },
+  {
+   "ad": "Ramira Beach Hotel",
+   "lat": 36.62089,
+   "lon": 31.76617
+  },
+  {
+   "ad": "Granada Luxury Red",
+   "lat": 36.6215,
+   "lon": 31.7671
+  },
+  {
+   "ad": "Odessa Otel",
+   "lat": 36.62127,
+   "lon": 31.76797
+  },
+  {
+   "ad": "Ali Ünal Apart Hotel",
+   "lat": 36.62414,
+   "lon": 31.76908
+  },
+  {
+   "ad": "Lion Akarsu Apart Hotel",
+   "lat": 36.622,
+   "lon": 31.77
+  },
+  {
+   "ad": "Rubi Platinum Sign",
+   "lat": 36.606,
+   "lon": 31.77644
+  },
+  {
+   "ad": "Adenya Resort Hotels & Spa",
+   "lat": 36.60579,
+   "lon": 31.77724
+  },
+  {
+   "ad": "Raina Beach Hotel",
+   "lat": 36.60973,
+   "lon": 31.77726
+  },
+  {
+   "ad": "Senza The Inn Resort & Spa",
+   "lat": 36.601,
+   "lon": 31.8122
+  },
+  {
+   "ad": "Xoria Deluxe",
+   "lat": 36.5949,
+   "lon": 31.8364
+  },
+  {
+   "ad": "Mandarin Bungalow",
+   "lat": 36.59583,
+   "lon": 31.83895
+  },
+  {
+   "ad": "Insula Resort & Spa",
+   "lat": 36.592,
+   "lon": 31.8462
+  },
+  {
+   "ad": "Grand Kolibri Prestige & Spa",
+   "lat": 36.5929,
+   "lon": 31.8463
+  },
+  {
+   "ad": "Kardeşler Apart Otel",
+   "lat": 36.59256,
+   "lon": 31.8571
+  },
+  {
+   "ad": "Toross Han Otel",
+   "lat": 36.59205,
+   "lon": 31.85827
+  },
+  {
+   "ad": "Blue Marlin Deluxe Spa & Resort",
+   "lat": 36.5875,
+   "lon": 31.8669
+  },
+  {
+   "ad": "MC Beach Park Resort",
+   "lat": 36.58544,
+   "lon": 31.86937
+  },
+  {
+   "ad": "Days Inn by Wyndham Alanya",
+   "lat": 36.58792,
+   "lon": 31.87175
+  },
+  {
+   "ad": "MC Mahberi Beach Hotel",
+   "lat": 36.584,
+   "lon": 31.8719
+  },
+  {
+   "ad": "Miarosa Konaklı Garden",
+   "lat": 36.58329,
+   "lon": 31.88534
+  },
+  {
+   "ad": "Ada Port Hotel",
+   "lat": 36.55978,
+   "lon": 31.95
+  },
+  {
+   "ad": "Kleopatra Life Hotel",
+   "lat": 36.55476,
+   "lon": 31.97186
+  },
+  {
+   "ad": "Larsen's Suit Hotel",
+   "lat": 36.54989,
+   "lon": 31.98086
+  },
+  {
+   "ad": "Sunprime Alanya Beach",
+   "lat": 36.5486,
+   "lon": 31.9814
+  },
+  {
+   "ad": "Tac Premier Hotel & Spa",
+   "lat": 36.5489,
+   "lon": 31.9816
+  },
+  {
+   "ad": "Elysee Beach Hotel",
+   "lat": 36.54802,
+   "lon": 31.98217
+  },
+  {
+   "ad": "Aysev Hotel",
+   "lat": 36.5452,
+   "lon": 31.98648
+  },
+  {
+   "ad": "Kleopatra Suit Hotel",
+   "lat": 36.54551,
+   "lon": 31.9872
+  },
+  {
+   "ad": "Hotel Bavyera",
+   "lat": 36.5444,
+   "lon": 31.98798
+  },
+  {
+   "ad": "Kleopatra Bebek Otel",
+   "lat": 36.54456,
+   "lon": 31.98802
+  },
+  {
+   "ad": "İnci Otel Alanya",
+   "lat": 36.54657,
+   "lon": 31.99096
+  },
+  {
+   "ad": "Harmony Butik Hotel & Cafe",
+   "lat": 36.53432,
+   "lon": 31.99776
+  },
+  {
+   "ad": "MC Beach Resort Hotel",
+   "lat": 36.5392,
+   "lon": 31.998
+  },
+  {
+   "ad": "Karikatur Bi Hotel",
+   "lat": 36.54311,
+   "lon": 32.00125
+  },
+  {
+   "ad": "De'Manor Hotel",
+   "lat": 36.54358,
+   "lon": 32.00594
+  },
+  {
+   "ad": "Aydogar Hotel",
+   "lat": 36.54514,
+   "lon": 32.00648
+  },
+  {
+   "ad": "Grand Barhan Hotel",
+   "lat": 36.53622,
+   "lon": 32.03972
+  },
+  {
+   "ad": "Antique Roman Palace Museum Hotel",
+   "lat": 36.53185,
+   "lon": 32.04018
+  },
+  {
+   "ad": "Kaila City Hotel",
+   "lat": 36.53303,
+   "lon": 32.04045
+  },
+  {
+   "ad": "Sey Beach Hotel & Spa",
+   "lat": 36.50911,
+   "lon": 32.07296
+  },
+  {
+   "ad": "The Nora Hotels Family Club",
+   "lat": 36.4854,
+   "lon": 32.0969
+  }
+ ],
+ "diger_yerler": [
+  {
+   "harita": "Titanic",
+   "tur": "Restoran",
+   "ad": "Restaurant Titanic",
+   "lat": 36.534634,
+   "lon": 32.038471
+  }
+ ]
+}

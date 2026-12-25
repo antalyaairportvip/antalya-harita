@@ -31,6 +31,21 @@ for ad, tur, ilce, a, b in BEKLENEN:
     km = v[15] / 10.0
     print("%-8s %6.1f km" % (ad, km))
     if not (a <= km <= b): hata.append("%s mesafesi beklenmedik: %.1f km" % (ad, km))
+# otel_ek.py: güncel adlar aranınca bulunuyor mu, elle eklenen otellerin mesafesi komşularıyla uyumlu mu
+from norm_tr import norm
+KONAK = {"Otel", "Tatil köyü", "Apart", "Pansiyon", "Hostel", "Motel", "Bungalov"}
+kayit = [s.rstrip("\n").split("\t") for s in open(os.path.join(D, "ara.tsv"), encoding="utf-8")]
+otel = [p for p in kayit if p[2] in KONAK]
+def ara(q): return [p for p in otel if all(any(w.startswith(t) for w in (p[8] + " " + p[9]).split()) for t in norm(q).split())]
+for q in ("titanic deluxe", "titanik", "titanic mardan palace", "mardan palace hotel", "ela excellence", "aska lara", "nickelodeon", "maxx royal hotel"):
+    if not ara(q): hata.append("aramada yok: " + q)
+def ap_km(i): return struct.unpack_from("<%dH" % alan, nb, int(i) * alan * 2)[15] / 10.0
+for y in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "oteller.json"), encoding="utf-8"))["yeni"]:
+    for p in otel:
+        if p[1] != y["ad"] or abs(float(p[5]) - y["lat"]) > 1e-5 or abs(float(p[6]) - y["lon"]) > 1e-5: continue
+        kom = sorted((((float(q[5]) - y["lat"]) * 111) ** 2 + ((float(q[6]) - y["lon"]) * 89) ** 2, ap_km(q[0])) for q in otel if q is not p)[:5]
+        orta = sorted(k for _, k in kom)[2]
+        if abs(ap_km(p[0]) - orta) > max(4.0, orta * 0.12): print("DİKKAT mesafe komşulardan farklı:", y["ad"], ap_km(p[0]), "km, komşular", orta)
 if str(m.get("havalimani", "")) == "" : hata.append("havalimanı yok")
 if hata:
     print("HATA:", "; ".join(hata)); sys.exit(1)

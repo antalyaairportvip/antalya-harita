@@ -246,7 +246,8 @@ with open(os.path.join(CIKTI, 'ara.tsv'), 'wb') as fa, open(os.path.join(CIKTI, 
         temiz = lambda s: str(s or '').replace('\t', ' ').replace('\n', ' ').replace('\r', ' ').strip()
         sev = 'bolge' if r[1] in BOLGE_TUR else 'tam'
         satir = '\t'.join([str(i), temiz(r[0]), temiz(r[1]), temiz(r[2]), temiz(r[3]), '%.6f' % r[4], '%.6f' % r[5], sev,
-                           norm(r[0]), norm('%s %s' % (r[3], r[2]))]) + '\n'
+                           (norm(r[0]) + ' ' + (r[9] if len(r) > 9 else '')).strip(),       # otel_ek.py: diğer adlar
+                           (norm('%s %s' % (r[3], r[2])) + ' ' + (r[10] if len(r) > 10 else '')).strip()]) + '\n'
         fa.write(satir.encode('utf-8'))
 
 
