@@ -1,0 +1,28 @@
+{
+ "surum": 3,
+ "nokta_alan": 20,
+ "tarih": "2026-12-25",
+ "kaynak": "antalya-2026-12-25.osm.pbf",
+ "kayit": 31402,
+ "capa": 998,
+ "havalimani": 28458,
+ "lisans": "© OpenStreetMap katkıda bulunanları, ODbL 1.0",
+ "dosyalar": {
+  "ara.tsv": {
+   "boyut": 3871883,
+   "sha256": "280170df33bc3600948e87447ccea04f83cca4103594128103a18440e1c56bde"
+  },
+  "ara.idx": {
+   "boyut": 125608,
+   "sha256": "889c06e11676273e007a0b95c0fdbe9c3ec7e05a44588e2bc700aaad6cf5f109"
+  },
+  "nokta.bin": {
+   "boyut": 1256080,
+   "sha256": "8a44c394a4efde8e35cc1e4d8b2271c6ec3a2a6618c67610eb7783006032f226"
+  },
+  "matris.bin": {
+   "boyut": 7968032,
+   "sha256": "bfb7419b3848069f6f439ce36c2b8c71d8fc9b0fa3d3d094831f5e24a72ebf9b"
+  }
+ }
+}
