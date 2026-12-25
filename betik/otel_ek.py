@@ -23,9 +23,11 @@ GENEL = {'Otel': 'otel oteli hotel hotels resort resorts spa', 'Tatil köyü': '
 BOLGE = {'guzeloba mahalle': 'lara', 'kemeragzi mahalle': 'lara kundu', 'kundu mahalle': 'lara kundu', 'sirinyali mahalle': 'lara', 'fener mahalle': 'lara',
          'caglayan mahalle': 'lara', 'kadriye mahalle': 'belek', 'bogazkent mahalle': 'belek', 'belek mahalle': 'belek',
          'kumkoy': 'side', 'yali': 'side', 'selimiye': 'side', 'side': 'side', 'colakli': 'side', 'sorgun': 'side', 'kizilagac': 'side', 'kizilot': 'side',
-         'evrenseki': 'side', 'gundogdu': 'side', 'kemer': 'side'}
+         'evrenseki': 'side', 'gundogdu': 'side', 'kemer': 'side',
+         'incebel': 'kalkan', 'ulugol': 'kalkan', 'akbel': 'kalkan', 'gelemis': 'patara'}
 BOLGE_ILCE = {'kemer': {'Manavgat'}, 'yali': {'Manavgat'}, 'side': {'Manavgat'}, 'selimiye': {'Manavgat'}, 'kumkoy': {'Manavgat'}, 'sorgun': {'Manavgat'},
-              'caglayan mahalle': {'Muratpaşa'}, 'fener mahalle': {'Muratpaşa'}}
+              'caglayan mahalle': {'Muratpaşa'}, 'fener mahalle': {'Muratpaşa'},
+              'incebel': {'Kaş'}, 'ulugol': {'Kaş'}, 'akbel': {'Kaş'}, 'gelemis': {'Kaş'}}
 
 
 def km(a, b, c, d):
@@ -94,9 +96,10 @@ def uygula(kay, liste, diger=None):
                     adi(r, a)
             continue
         yk = min((r for r in kay if r[2]), key=lambda r: km(r[4], r[5], y['lat'], y['lon']))
-        r = [y['ad'], 'Otel', yk[2], yk[3], y['lat'], y['lon'], 'yakin', '', norm(y['ad'])]
+        tur = y.get('tur', 'Otel')
+        r = [y['ad'], tur, yk[2], yk[3], y['lat'], y['lon'], 'yakin', '', norm(y['ad'])]
         kay.append(r); kon.append(r)
-        koy(r, GENEL['Otel'] + ORTAK); yazim(r, koy); m = norm(r[3])
+        koy(r, GENEL[tur] + ORTAK); yazim(r, koy); m = norm(r[3])
         if m in BOLGE and r[2] in BOLGE_ILCE.get(m, {r[2]}):
             koy(r, BOLGE[m])
         for a in y.get('eski', []):

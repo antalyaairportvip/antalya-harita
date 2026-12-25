@@ -1779,6 +1779,752 @@
    "ad": "The Nora Hotels Family Club",
    "lat": 36.4854,
    "lon": 32.0969
+  },
+  {
+   "ad": "True Blue Boutique Hotel Kalkan",
+   "lat": 36.26425,
+   "lon": 29.3992
+  },
+  {
+   "ad": "3oda Kaş Konuk Evi",
+   "lat": 36.22563,
+   "lon": 29.65888
+  },
+  {
+   "ad": "Payava Hotel by True Blue",
+   "lat": 36.26608,
+   "lon": 29.40241
+  },
+  {
+   "ad": "Mekvin Hotels Deniz Feneri Lighthouse",
+   "lat": 36.19012,
+   "lon": 29.5876
+  },
+  {
+   "ad": "Patara Prince Hotel and Resort",
+   "lat": 36.25471,
+   "lon": 29.4173
+  },
+  {
+   "ad": "Kaş Joy Glamping",
+   "lat": 36.18852,
+   "lon": 29.65695
+  },
+  {
+   "ad": "Erdem City Hotel",
+   "lat": 36.19931,
+   "lon": 29.63847
+  },
+  {
+   "ad": "Aqua Princess Hotel",
+   "lat": 36.1963,
+   "lon": 29.64614
+  },
+  {
+   "ad": "Kalkan Regency Hotel",
+   "lat": 36.26369,
+   "lon": 29.40654
+  },
+  {
+   "ad": "Villa Hotel Tamara",
+   "lat": 36.1861,
+   "lon": 29.59143
+  },
+  {
+   "ad": "Hotel Marsala",
+   "lat": 36.18678,
+   "lon": 29.592
+  },
+  {
+   "ad": "Kaş Marin Hotel",
+   "lat": 36.20805,
+   "lon": 29.6153
+  },
+  {
+   "ad": "Gardenia Hotel",
+   "lat": 36.19727,
+   "lon": 29.64466
+  },
+  {
+   "ad": "Suna Sun Hotel",
+   "lat": 36.19434,
+   "lon": 29.59425
+  },
+  {
+   "ad": "Elit Hotel Kas",
+   "lat": 36.20879,
+   "lon": 29.58328
+  },
+  {
+   "ad": "Blanca Beach Hotel",
+   "lat": 36.1971,
+   "lon": 29.61202
+  },
+  {
+   "ad": "Narr Hotel",
+   "lat": 36.19689,
+   "lon": 29.64525
+  },
+  {
+   "ad": "Luvi Kaş",
+   "lat": 36.19955,
+   "lon": 29.64319
+  },
+  {
+   "ad": "Lale Hotel",
+   "lat": 36.19808,
+   "lon": 29.64393
+  },
+  {
+   "ad": "Elixir Boutique Hotel",
+   "lat": 36.26582,
+   "lon": 29.40383
+  },
+  {
+   "ad": "Hideaway Hotel",
+   "lat": 36.20013,
+   "lon": 29.63674
+  },
+  {
+   "ad": "Lycia Hotel",
+   "lat": 36.1853,
+   "lon": 29.58966
+  },
+  {
+   "ad": "Pirat Hotel",
+   "lat": 36.26355,
+   "lon": 29.41411
+  },
+  {
+   "ad": "Çınar Butik Hotel",
+   "lat": 36.1991,
+   "lon": 29.64258
+  },
+  {
+   "ad": "Zinbad Hotel",
+   "lat": 36.2636,
+   "lon": 29.41445
+  },
+  {
+   "ad": "Hotel Villa Mahal",
+   "lat": 36.25281,
+   "lon": 29.41692
+  },
+  {
+   "ad": "Hera Hotel",
+   "lat": 36.19644,
+   "lon": 29.64587
+  },
+  {
+   "ad": "Sea View Otel Kaş",
+   "lat": 36.19693,
+   "lon": 29.6451
+  },
+  {
+   "ad": "Enda Boutique Hotel",
+   "lat": 36.26573,
+   "lon": 29.41585
+  },
+  {
+   "ad": "Lures Hotel and Beach Club",
+   "lat": 36.26253,
+   "lon": 29.3976
+  },
+  {
+   "ad": "Oasis Boutique Hotel",
+   "lat": 36.26568,
+   "lon": 29.41088
+  },
+  {
+   "ad": "Mare Nostrum Apart",
+   "tur": "Apart",
+   "lat": 36.20114,
+   "lon": 29.63838
+  },
+  {
+   "ad": "Kulube Hotel",
+   "lat": 36.26476,
+   "lon": 29.39627
+  },
+  {
+   "ad": "Joyy Suit & Apart",
+   "tur": "Apart",
+   "lat": 36.20215,
+   "lon": 29.63842
+  },
+  {
+   "ad": "Nirvana Apartments",
+   "tur": "Apart",
+   "lat": 36.20492,
+   "lon": 29.63662
+  },
+  {
+   "ad": "Sulo Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.27444,
+   "lon": 29.3162
+  },
+  {
+   "ad": "Korsan Ada Hotel",
+   "lat": 36.19429,
+   "lon": 29.5939
+  },
+  {
+   "ad": "Saray Hotel",
+   "lat": 36.20087,
+   "lon": 29.63872
+  },
+  {
+   "ad": "Lykia Flora Villas",
+   "tur": "Apart",
+   "lat": 36.18884,
+   "lon": 29.594
+  },
+  {
+   "ad": "Aphrodite Hotel Kaş",
+   "lat": 36.20382,
+   "lon": 29.63974
+  },
+  {
+   "ad": "Umut Apart",
+   "tur": "Apart",
+   "lat": 36.20415,
+   "lon": 29.64125
+  },
+  {
+   "ad": "Villa Dündar Kas Apartments",
+   "tur": "Apart",
+   "lat": 36.18869,
+   "lon": 29.65303
+  },
+  {
+   "ad": "Meis Exclusive Hotel",
+   "lat": 36.18505,
+   "lon": 29.58961
+  },
+  {
+   "ad": "Kalkan Han Hotel",
+   "lat": 36.26404,
+   "lon": 29.41572
+  },
+  {
+   "ad": "Mekvin Suites & Villas",
+   "tur": "Apart",
+   "lat": 36.1901,
+   "lon": 29.5953
+  },
+  {
+   "ad": "Durupduru",
+   "lat": 36.20185,
+   "lon": 29.63687
+  },
+  {
+   "ad": "Alley Prime Hotel",
+   "lat": 36.19433,
+   "lon": 29.59357
+  },
+  {
+   "ad": "Soothe Hotel",
+   "lat": 36.2643,
+   "lon": 29.39894
+  },
+  {
+   "ad": "Payam Hotel",
+   "lat": 36.19991,
+   "lon": 29.63697
+  },
+  {
+   "ad": "Hamarat Pension",
+   "tur": "Pansiyon",
+   "lat": 36.19808,
+   "lon": 29.61128
+  },
+  {
+   "ad": "Arnna Hotel",
+   "lat": 36.19833,
+   "lon": 29.64377
+  },
+  {
+   "ad": "Çakıl Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.19712,
+   "lon": 29.64482
+  },
+  {
+   "ad": "Patara Hotel Pataros",
+   "lat": 36.27574,
+   "lon": 29.31652
+  },
+  {
+   "ad": "Hotel Asiyan",
+   "lat": 36.26682,
+   "lon": 29.41218
+  },
+  {
+   "ad": "Piccolo Kaş",
+   "lat": 36.22669,
+   "lon": 29.65932
+  },
+  {
+   "ad": "Likya Gardens Hotel",
+   "lat": 36.26064,
+   "lon": 29.40687
+  },
+  {
+   "ad": "Villa Lycian City",
+   "tur": "Apart",
+   "lat": 36.26729,
+   "lon": 29.40976
+  },
+  {
+   "ad": "The Luxury Shelters",
+   "lat": 36.19093,
+   "lon": 29.65189
+  },
+  {
+   "ad": "Kalkan Dream Hotel",
+   "lat": 36.26646,
+   "lon": 29.41464
+  },
+  {
+   "ad": "Kuytu Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.19983,
+   "lon": 29.64237
+  },
+  {
+   "ad": "Upper House Boutique Hotel",
+   "lat": 36.20003,
+   "lon": 29.64122
+  },
+  {
+   "ad": "Casa Bi Otel",
+   "lat": 36.19122,
+   "lon": 29.59029
+  },
+  {
+   "ad": "Stone Hill Kaş",
+   "lat": 36.18293,
+   "lon": 29.65896
+  },
+  {
+   "ad": "Ambar Evleri",
+   "lat": 36.25284,
+   "lon": 29.47331
+  },
+  {
+   "ad": "Uğurkan Otel",
+   "lat": 36.3046,
+   "lon": 29.3284
+  },
+  {
+   "ad": "White House Pansiyon Kalkan",
+   "tur": "Pansiyon",
+   "lat": 36.26312,
+   "lon": 29.41655
+  },
+  {
+   "ad": "Hotel Sonne",
+   "lat": 36.19949,
+   "lon": 29.63829
+  },
+  {
+   "ad": "Fidanka Hotel",
+   "lat": 36.24956,
+   "lon": 29.4169
+  },
+  {
+   "ad": "Şirinevler Apart",
+   "tur": "Apart",
+   "lat": 36.20954,
+   "lon": 29.61942
+  },
+  {
+   "ad": "Diva Residence All Suite Hotel",
+   "lat": 36.18815,
+   "lon": 29.59466
+  },
+  {
+   "ad": "Doria Hotel & Yacht Club",
+   "lat": 36.20625,
+   "lon": 29.62908
+  },
+  {
+   "ad": "Lantana Aparts",
+   "tur": "Apart",
+   "lat": 36.19732,
+   "lon": 29.64542
+  },
+  {
+   "ad": "Baynur Villas",
+   "tur": "Apart",
+   "lat": 36.2719,
+   "lon": 29.41847
+  },
+  {
+   "ad": "Green Beach Hotel",
+   "lat": 36.25027,
+   "lon": 29.41496
+  },
+  {
+   "ad": "Miramar Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.20997,
+   "lon": 29.58772
+  },
+  {
+   "ad": "Kaş Lime Soda Apart",
+   "tur": "Apart",
+   "lat": 36.20804,
+   "lon": 29.59648
+  },
+  {
+   "ad": "Olympos Mocamp Kaş",
+   "lat": 36.20748,
+   "lon": 29.61786
+  },
+  {
+   "ad": "Ataç Apart",
+   "tur": "Apart",
+   "lat": 36.19994,
+   "lon": 29.63795
+  },
+  {
+   "ad": "Villa Lucia Kalkan",
+   "tur": "Apart",
+   "lat": 36.27014,
+   "lon": 29.41644
+  },
+  {
+   "ad": "New Apart Hotel",
+   "lat": 36.20116,
+   "lon": 29.64128
+  },
+  {
+   "ad": "Papermoon Hotel & Apartments",
+   "lat": 36.26554,
+   "lon": 29.40498
+  },
+  {
+   "ad": "Cobanoglu Hotel",
+   "lat": 36.19981,
+   "lon": 29.63949
+  },
+  {
+   "ad": "Livia Hotel Kaş",
+   "lat": 36.1982,
+   "lon": 29.64387
+  },
+  {
+   "ad": "The Bay View Hotel Kalkan",
+   "lat": 36.26575,
+   "lon": 29.39966
+  },
+  {
+   "ad": "Paydos Otel",
+   "lat": 36.19094,
+   "lon": 29.59958
+  },
+  {
+   "ad": "Kasaba Apart Kaş",
+   "tur": "Apart",
+   "lat": 36.30688,
+   "lon": 29.73926
+  },
+  {
+   "ad": "Hillcity Hotel",
+   "lat": 36.1899,
+   "lon": 29.58909
+  },
+  {
+   "ad": "Jasmine House Kaş",
+   "lat": 36.20645,
+   "lon": 29.62777
+  },
+  {
+   "ad": "Derya Beach Apartment",
+   "tur": "Apart",
+   "lat": 36.19489,
+   "lon": 29.65285
+  },
+  {
+   "ad": "Mavi Kıyı Konak",
+   "lat": 36.20004,
+   "lon": 29.64169
+  },
+  {
+   "ad": "The Nix Hotel Patara Beach",
+   "lat": 36.27505,
+   "lon": 29.31228
+  },
+  {
+   "ad": "Likya Pavilion Hotel",
+   "lat": 36.26227,
+   "lon": 29.41009
+  },
+  {
+   "ad": "Mimosa Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.20404,
+   "lon": 29.63617
+  },
+  {
+   "ad": "Villa Ahsen",
+   "tur": "Apart",
+   "lat": 36.28827,
+   "lon": 29.40821
+  },
+  {
+   "ad": "The Mediteran Hotel",
+   "lat": 36.26781,
+   "lon": 29.41836
+  },
+  {
+   "ad": "Villa Kamelya, Kalkan",
+   "tur": "Apart",
+   "lat": 36.26488,
+   "lon": 29.41191
+  },
+  {
+   "ad": "Mavi Kıyı Suites",
+   "tur": "Apart",
+   "lat": 36.20131,
+   "lon": 29.64223
+  },
+  {
+   "ad": "Villa Ocean Pearl Kalkan",
+   "tur": "Apart",
+   "lat": 36.27254,
+   "lon": 29.41413
+  },
+  {
+   "ad": "Villa Hatice Sultan Kalkan",
+   "tur": "Apart",
+   "lat": 36.26883,
+   "lon": 29.41298
+  },
+  {
+   "ad": "Santorin Luxury Homes",
+   "tur": "Apart",
+   "lat": 36.19943,
+   "lon": 29.64274
+  },
+  {
+   "ad": "Tuğçe Apart",
+   "tur": "Apart",
+   "lat": 36.20344,
+   "lon": 29.63984
+  },
+  {
+   "ad": "Carruba Boutique Hotel",
+   "lat": 36.20355,
+   "lon": 29.63935
+  },
+  {
+   "ad": "Villa Lalhal, Kalkan",
+   "tur": "Apart",
+   "lat": 36.26842,
+   "lon": 29.41144
+  },
+  {
+   "ad": "Lizo Hotel",
+   "lat": 36.26534,
+   "lon": 29.40545
+  },
+  {
+   "ad": "Laurel Hotel",
+   "lat": 36.19756,
+   "lon": 29.64504
+  },
+  {
+   "ad": "Kaş Sanisu Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.19899,
+   "lon": 29.64476
+  },
+  {
+   "ad": "Bahçe Apart Otel",
+   "tur": "Apart",
+   "lat": 36.1989,
+   "lon": 29.65353
+  },
+  {
+   "ad": "Villa Valo Kalkan",
+   "tur": "Apart",
+   "lat": 36.26713,
+   "lon": 29.41955
+  },
+  {
+   "ad": "InSight Kaş Villas",
+   "tur": "Apart",
+   "lat": 36.18621,
+   "lon": 29.58945
+  },
+  {
+   "ad": "Kasinn Apart Hotel",
+   "lat": 36.20132,
+   "lon": 29.64104
+  },
+  {
+   "ad": "Old Kalamaki Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.26322,
+   "lon": 29.41533
+  },
+  {
+   "ad": "Korsan Apartment",
+   "tur": "Apart",
+   "lat": 36.26542,
+   "lon": 29.41249
+  },
+  {
+   "ad": "Hotel Kale Lodge",
+   "lat": 36.18113,
+   "lon": 29.67641
+  },
+  {
+   "ad": "Villa Bliss 74",
+   "tur": "Apart",
+   "lat": 36.2744,
+   "lon": 29.41608
+  },
+  {
+   "ad": "Kaya Apartments",
+   "tur": "Apart",
+   "lat": 36.26556,
+   "lon": 29.41313
+  },
+  {
+   "ad": "Mandalina Luxury Suites",
+   "tur": "Apart",
+   "lat": 36.18811,
+   "lon": 29.58535
+  },
+  {
+   "ad": "Paradise Villas - Kalkan",
+   "tur": "Apart",
+   "lat": 36.26879,
+   "lon": 29.41294
+  },
+  {
+   "ad": "Aimee's House",
+   "lat": 36.2632,
+   "lon": 29.39807
+  },
+  {
+   "ad": "Mojo Boutique Otel",
+   "lat": 36.18445,
+   "lon": 29.65856
+  },
+  {
+   "ad": "Baharat Apartment",
+   "tur": "Apart",
+   "lat": 36.26627,
+   "lon": 29.41223
+  },
+  {
+   "ad": "Jackey Butik Otel",
+   "lat": 36.18728,
+   "lon": 29.58722
+  },
+  {
+   "ad": "Serenity Pearl",
+   "lat": 36.19508,
+   "lon": 29.65237
+  },
+  {
+   "ad": "Un Amor Hotel",
+   "lat": 36.19702,
+   "lon": 29.65347
+  },
+  {
+   "ad": "Melisa Boutique Hotel",
+   "lat": 36.20052,
+   "lon": 29.64148
+  },
+  {
+   "ad": "Marine Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.20016,
+   "lon": 29.64151
+  },
+  {
+   "ad": "Katana Suites",
+   "tur": "Apart",
+   "lat": 36.1992,
+   "lon": 29.64801
+  },
+  {
+   "ad": "Hill Villas Kalkan",
+   "tur": "Apart",
+   "lat": 36.27943,
+   "lon": 29.41315
+  },
+  {
+   "ad": "Patara Ranch Hotel",
+   "lat": 36.27405,
+   "lon": 29.32097
+  },
+  {
+   "ad": "Villa Kibele",
+   "tur": "Apart",
+   "lat": 36.19329,
+   "lon": 29.59718
+  },
+  {
+   "ad": "Kaleli Deluxe Homes",
+   "tur": "Apart",
+   "lat": 36.21212,
+   "lon": 29.58331
+  },
+  {
+   "ad": "Sekiz Pansiyon",
+   "tur": "Pansiyon",
+   "lat": 36.20002,
+   "lon": 29.64236
+  },
+  {
+   "ad": "Loft Country Kas",
+   "lat": 36.23719,
+   "lon": 29.66456
+  },
+  {
+   "ad": "Aquapark Hotel",
+   "lat": 36.19456,
+   "lon": 29.6018
+  },
+  {
+   "ad": "Villa Serra",
+   "tur": "Apart",
+   "lat": 36.26374,
+   "lon": 29.40786
+  },
+  {
+   "ad": "Patara Evleri",
+   "lat": 36.28159,
+   "lon": 29.31275
+  },
+  {
+   "ad": "Villa Safira Patara",
+   "tur": "Apart",
+   "lat": 36.28228,
+   "lon": 29.32483
+  },
+  {
+   "ad": "Villa Fera",
+   "tur": "Apart",
+   "lat": 36.31976,
+   "lon": 29.40778
+  },
+  {
+   "ad": "Amphora Hotel",
+   "lat": 36.18921,
+   "lon": 29.59538
+  },
+  {
+   "ad": "Çınarlar Apart Hotel",
+   "lat": 36.19778,
+   "lon": 29.64505
   }
  ],
  "diger_yerler": [
